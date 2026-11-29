@@ -2316,6 +2316,12 @@
  ],
  "news": [
   {
+   "date": "2026-11-29",
+   "title": "نتائج ولوائح: إدارة السجون: نُشرت اللوائح الأولية يوم 28 نونبر؛ طلبات التوضيح لمن لم يرد اسمه فيها عبر البريد الإلكتروني ( [email prot",
+   "body": "maroc-concour",
+   "link": "https://www.maroc-concour.com/ar/concours/dgapr/"
+  },
+  {
    "date": "2026-11-28",
    "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Université Cadi Ayyad",
    "body": "1 منصب — آخر أجل: 2026-12-13",
@@ -2548,16 +2554,11 @@
    "title": "مباراة جديدة: Avis de concours de recrutement de COMPTABLE SOREAD 2M",
    "body": "1 منصب — آخر أجل: 2026-12-11",
    "link": "https://www.emploi-public.ma/fr/concours/details/673a767e-628c-43ab-85fd-28006e7c0e31"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "مباراة جديدة: Avis de concours de recrutement de CONSEILLER DES PROGRAMMES SOREAD 2M",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/3fcaf635-0b72-4891-98f1-ed6ccd560de5"
   }
  ],
  "updated": "2026-11-29",
  "sources_seen": [
+  "https://www.maroc-concour.com/ar/concours/dgapr/",
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
   "https://www.recrutements.ma/resultats-concours-taalim",
