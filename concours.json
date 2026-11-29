@@ -1747,15 +1747,6 @@
    "apply": "https://www.emploi-public.ma/fr/concours/details/7700474f-fc0c-4f80-b866-47fda7e42120"
   },
   {
-   "id": "ep-a70afe39-4faa-45c3-acd2-9527b899a4c9",
-   "title": "Avis de concours de recrutement de chargé(e) du développement, prospection et fidélisation Centre Régional d'Investissement de la région Drâa Tafilalet",
-   "org": "",
-   "deadline": "2026-12-11",
-   "exam": "",
-   "note": "1 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/a70afe39-4faa-45c3-acd2-9527b899a4c9"
-  },
-  {
    "id": "ep-9dcf7406-1442-41c8-8758-a504626fcaf1",
    "title": "Avis de concours de recrutement de chargé(e) d’accompagnement au développement Centre Régional d'Investissement de la région Drâa Tafilalet",
    "org": "",
@@ -2317,6 +2308,12 @@
  "news": [
   {
    "date": "2026-11-29",
+   "title": "نتائج ولوائح: نتائج الانتقاء الأولي لمباراة الأطر المختصة 2026 2027",
+   "body": "recrutements.ma",
+   "link": "https://www.recrutements.ma/nataij-intiqaa-awali-mobara-al-otor-al-mokhtassa-2026"
+  },
+  {
+   "date": "2026-11-29",
    "title": "نتائج ولوائح: إدارة السجون: نُشرت اللوائح الأولية يوم 28 نونبر؛ طلبات التوضيح لمن لم يرد اسمه فيها عبر البريد الإلكتروني ( [email prot",
    "body": "maroc-concour",
    "link": "https://www.maroc-concour.com/ar/concours/dgapr/"
@@ -2548,12 +2545,6 @@
    "title": "مباراة جديدة: Avis de concours de recrutement de CHEF OPÉRATEUR, CHARGÉ DE LA COORDINATION DES ÉCLAIRAGISTES SOREAD 2M",
    "body": "2 منصب — آخر أجل: 2026-12-11",
    "link": "https://www.emploi-public.ma/fr/concours/details/c4d887f2-9a01-41a1-9826-97adab55b8af"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "مباراة جديدة: Avis de concours de recrutement de COMPTABLE SOREAD 2M",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/673a767e-628c-43ab-85fd-28006e7c0e31"
   }
  ],
  "updated": "2026-11-29",
@@ -2561,6 +2552,7 @@
   "https://www.maroc-concour.com/ar/concours/dgapr/",
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
+  "https://www.recrutements.ma/nataij-intiqaa-awali-mobara-al-otor-al-mokhtassa-2026",
   "https://www.recrutements.ma/resultats-concours-taalim",
   "https://www.recrutements.ma/نتائج-مباراة-ادارة-السجون",
   "https://www.recrutements.ma/نتائج-مباراة-حارس-الجمارك-douane"
