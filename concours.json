@@ -1,69 +1,6 @@
 {
  "concours": [
   {
-   "id": "ep-7779f529-6e55-4b06-bebd-0976c1c2429d",
-   "title": "Avis de concours de recrutement de Maitre de conférence au profit de la Faculté de Médecine et de Pharmacie Beni Mellal Université Hassan II - Casablanca",
-   "org": "",
-   "deadline": "2026-11-29",
-   "exam": "2026-12-10",
-   "note": "2 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/7779f529-6e55-4b06-bebd-0976c1c2429d"
-  },
-  {
-   "id": "ep-7591711a-12dd-4015-9784-0d77b703968a",
-   "title": "Avis de concours de recrutement de Maitre de conférences au profit de la faculté d'Economie et de Gestion Nador Université Mohammed Premier - Oujda",
-   "org": "",
-   "deadline": "2026-11-29",
-   "exam": "2026-12-08",
-   "note": "1 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/7591711a-12dd-4015-9784-0d77b703968a"
-  },
-  {
-   "id": "ep-a082b027-6772-43c0-b60e-e9437140229f",
-   "title": "Avis de concours de recrutement de Maitre de conférences à la Fac.d'Economie et de Gestion de Taroudant Spécialité Mathématiques appliquéess Université Ibn Zohr - Agadir",
-   "org": "",
-   "deadline": "2026-11-29",
-   "exam": "2026-12-08",
-   "note": "1 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/a082b027-6772-43c0-b60e-e9437140229f"
-  },
-  {
-   "id": "ep-08b09353-5bd4-41ea-a636-890ac5fc5896",
-   "title": "Avis de concours de recrutement de Maitre de conférences à la Faculté des sciences appliquées à Ouarzazate spécialité Informatique Université Ibn Zohr - Agadir",
-   "org": "",
-   "deadline": "2026-11-29",
-   "exam": "2026-12-08",
-   "note": "1 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/08b09353-5bd4-41ea-a636-890ac5fc5896"
-  },
-  {
-   "id": "ep-9d205f6e-1f57-4b08-81c3-21c3808e3597",
-   "title": "Avis de concours de recrutement de Maitres de conférences à la FMPA Université Ibn Zohr - Agadir",
-   "org": "",
-   "deadline": "2026-11-29",
-   "exam": "2026-12-10",
-   "note": "2 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/9d205f6e-1f57-4b08-81c3-21c3808e3597"
-  },
-  {
-   "id": "ep-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1",
-   "title": "Avis de concours de recrutement de Maîtres de Conférences en Médecine et Pharmacie session 10 Décembre 2026 à la Faculté de Médecine et Pharmacie Tanger Université Abdelmalek Essaâdi - Tétouan",
-   "org": "",
-   "deadline": "2026-11-29",
-   "exam": "",
-   "note": "17 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/debd09a4-a7a0-44e6-ab97-9b17ee80e6e1"
-  },
-  {
-   "id": "ep-fb43e446-66af-46b8-bd48-5b14904ef7f7",
-   "title": "Avis de concours de recrutement de maitres de conférences à la FMPR Université Mohammed V",
-   "org": "",
-   "deadline": "2026-11-29",
-   "exam": "2026-12-10",
-   "note": "3 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/fb43e446-66af-46b8-bd48-5b14904ef7f7"
-  },
-  {
    "id": "ep-f59f50c2-75c3-4831-b070-7b6dae7fda43",
    "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11 Maison de l'Artisan",
    "org": "",
@@ -2547,7 +2484,7 @@
    "link": "https://www.emploi-public.ma/fr/concours/details/c4d887f2-9a01-41a1-9826-97adab55b8af"
   }
  ],
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/dgapr/",
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
