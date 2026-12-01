@@ -2,10 +2,9 @@
 """Collect open state concours from emploi-public.ma and write concours.json.
 
 Runs on GitHub Actions on a schedule. Read-only: only public listing pages.
-Strategy (from the portal's structure): iterate the exact-deadline filter
-(datePicker, JJ/MM/AAAA) day by day for each category, keep only "Annonce"
-cards, dedupe by detail URL. Plain pagination ordering is unstable at equal
-deadlines, so day-by-day is the reliable way to be exhaustive.
+Strategy: paginate the full unfiltered list for each category, keep only
+"Annonce" cards, dedupe by detail URL, drop past deadlines at the end.
+(The exact-day datePicker filter stopped returning results on 2026-12-01.)
 """
 import json
 import re
@@ -33,8 +32,12 @@ RESULT_SOURCES = [
 ]
 RESULT_KEYWORDS = ["لوائح", "نتائج", "liste", "résultat", "resultat", "convocation"]
 CATEGORIES = ["service_etat", "etab_publics", "collec"]
+# NOTE (2026-12-01): the exact-day datePicker filter on emploi-public now
+# returns "Aucun résultat" for every day, which wiped the concours list.
+# The unfiltered list + pagination still works, so collect page by page
+# and drop past deadlines at the end instead.
 LIST_TMPL = (BASE + "/fr/concours-liste?key_word=&stat={stat}&corps=0&region=0"
-             "&datePicker={day}&date_from=&date_to=&procedure=0&page={page}")
+             "&procedure=0&page={page}")
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; MyConcoursBot/1.0; +https://abderrazzak123.github.io/abderrazzak123/)",
     "Accept-Language": "fr-FR,fr;q=0.9",
@@ -45,8 +48,7 @@ MONTHS = {
     "septembre": 9, "octobre": 10, "novembre": 11, "décembre": 12, "decembre": 12,
 }
 DATE_RE = re.compile(r"(\d{1,2})\s+([A-Za-zÀ-ÿ]+)\s+(\d{4})")
-DAYS_AHEAD = 120
-EMPTY_STREAK_STOP = 21
+MAX_PAGES = 140
 MAX_REQUESTS = 4000
 
 
@@ -176,45 +178,36 @@ def main():
     session.headers.update(HEADERS)
     requests_made = 0
     for stat in CATEGORIES:
-        empty_streak = 0
-        for offset in range(DAYS_AHEAD + 1):
+        stale_pages = 0
+        for page in range(1, MAX_PAGES + 1):
             if requests_made >= MAX_REQUESTS:
                 break
-            day = today + timedelta(days=offset)
-            day_str = day.strftime("%d/%m/%Y")
-            day_items = 0
-            for page in range(1, 40):
-                if requests_made >= MAX_REQUESTS:
-                    break
-                url = LIST_TMPL.format(stat=stat, day=day_str, page=page)
-                try:
-                    r = session.get(url, timeout=30)
-                    r.raise_for_status()
-                except requests.RequestException as e:
-                    print(f"fetch failed {url}: {e}", file=sys.stderr)
-                    break
-                requests_made += 1
-                items, page_results = parse_page(r.text)
-                for res in page_results:
-                    if res["url"] not in {x["url"] for x in ep_results}:
-                        ep_results.append(res)
-                if not items:
-                    break
-                new = 0
-                for it in items:
-                    if it["url"] not in seen:
-                        seen[it["url"]] = it
-                        new += 1
-                day_items += len(items)
-                if new == 0:
-                    break
-                time.sleep(0.6)
-            if day_items == 0:
-                empty_streak += 1
-                if offset > 30 and empty_streak >= EMPTY_STREAK_STOP:
+            url = LIST_TMPL.format(stat=stat, page=page)
+            try:
+                r = session.get(url, timeout=30)
+                r.raise_for_status()
+            except requests.RequestException as e:
+                print(f"fetch failed {url}: {e}", file=sys.stderr)
+                break
+            requests_made += 1
+            items, page_results = parse_page(r.text)
+            for res in page_results:
+                if res["url"] not in {x["url"] for x in ep_results}:
+                    ep_results.append(res)
+            if not items and not page_results:
+                break
+            new = 0
+            for it in items:
+                if it["url"] not in seen:
+                    seen[it["url"]] = it
+                    new += 1
+            if new == 0:
+                stale_pages += 1
+                if stale_pages >= 2:
                     break
             else:
-                empty_streak = 0
+                stale_pages = 0
+            time.sleep(0.4)
 
     today_iso = today.isoformat()
     concours = []
@@ -238,14 +231,24 @@ def main():
     prev_urls = set()
     prev_news = []
     prev_seen_sources = set()
+    prev_concours = []
     try:
         with open("concours.json", encoding="utf-8") as f:
             prev = json.load(f)
-        prev_urls = {c.get("apply", "") for c in prev.get("concours", [])}
+        prev_concours = prev.get("concours", []) or []
+        prev_urls = {c.get("apply", "") for c in prev_concours}
         prev_news = prev.get("news", []) or []
         prev_seen_sources = set(prev.get("sources_seen", []) or [])
     except Exception:
         pass
+    # Never wipe the published list: if this run collected nothing (site
+    # unreachable or filter changed again), keep the previous still-open
+    # concours instead of publishing an empty list.
+    if not concours and prev_concours:
+        concours = [c for c in prev_concours
+                    if not c.get("deadline") or c["deadline"] >= today_iso]
+        print(f"WARNING: collected 0 concours; kept {len(concours)} previous "
+              f"still-open items", file=sys.stderr)
     news = []
     if prev_urls:
         for c in concours:
