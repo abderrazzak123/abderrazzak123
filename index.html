@@ -676,6 +676,13 @@ async function sendComment(){
     openComments(COMMENTS_CID);
   }catch(e){ toast(t("comment_err")); }
 }
+function noteText(c){
+  const n = (c.note||"").trim();
+  if(!n) return "";
+  const m = n.match(/^(\d+)\s*منصب$/);
+  if(m) return LANG==="fr" ? m[1]+" poste"+(m[1]==="1"?"":"s") : n;
+  return n;
+}
 function postCard(c, shareCall){
   const s = SITES[siteOf(c)];
   const grad = GRADS[hashStr(s.name)%GRADS.length];
@@ -685,7 +692,7 @@ function postCard(c, shareCall){
     + '<span class="post-site">'+esc(s.name)+'</span>'+chipFor(c)+'</div>'
     + '<h4>'+esc(c.title)+'</h4><div class="org">'+esc(c.org)+'</div>'
     + '<div class="dates">'+(c.deadline?t("deadline_lbl")+fmtDate(c.deadline):'')+(c.exam?'<br>'+t("exam_lbl")+fmtDate(c.exam):'')+'</div>'
-    + (c.note?'<div class="note">'+esc(c.note)+'</div>':'')
+    + (c.note?'<div class="note">'+esc(noteText(c))+'</div>':'')
     + '<div class="post-actions">'
     + '<button class="act like'+(liked?' on':'')+'" onclick="toggleLike(\''+esc(c.id)+'\',this)"><span class="ic">♥</span><span class="cnt">'+(liked?'1':'')+'</span></button>'
     + '<button class="act save'+(saved?' on':'')+'" onclick="toggleSave(\''+esc(c.id)+'\',this)"><span class="ic">🔖</span></button>'
@@ -742,6 +749,11 @@ function newsHtml(items){
   return items.map(n => {
     let kicker = "";
     try{ kicker = new URL(n.link||"").hostname.replace(/^www\./,""); }catch(e){}
+    if(LANG==="fr"){
+      n = {...n,
+        title: (n.title||"").replace(/^مباراة جديدة:\s*/,"Nouveau concours : "),
+        body: (n.body||"").replace(/^آخر أجل:\s*/,"Date limite : ")};
+    }
     return '<div class="news-item">'
     + (kicker ? '<div class="news-kicker">'+esc(kicker)+'</div>' : '')
     + (n.video ? '<iframe class="news-video" src="'+esc(n.video)+'" allowfullscreen loading="lazy"></iframe>'
