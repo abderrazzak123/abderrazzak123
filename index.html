@@ -22,8 +22,8 @@
 <style>
 :root{
   --bg:#e9edf6; --accent:#0071e3; --accent2:#5e5ce6; --amber:#f5a623;
-  --text:#1c1c1e; --muted:#6e6e73; --glass:rgba(255,255,255,.55);
-  --glass-strong:rgba(255,255,255,.72); --border:rgba(255,255,255,.8);
+  --text:#1c1c1e; --muted:#6e6e73; --glass:rgba(255,255,255,.42);
+  --glass-strong:rgba(255,255,255,.6); --border:rgba(255,255,255,.8);
   --shadow:0 10px 36px rgba(28,28,60,.10); --radius:28px;
   --edge:inset 0 1.5px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.25), inset 1px 0 0 rgba(255,255,255,.4), inset -1px 0 0 rgba(255,255,255,.2);
 }
@@ -54,8 +54,7 @@ header{
   position:fixed; top:0; left:0; right:0; z-index:20; display:flex; align-items:center; gap:10px; justify-content:space-between;
   padding:calc(env(safe-area-inset-top,0px) + 12px) 16px 10px;
   backdrop-filter:blur(32px) saturate(230%) brightness(1.05); -webkit-backdrop-filter:blur(32px) saturate(230%) brightness(1.05);
-  background:var(--glass); border-bottom:1px solid var(--border);
-  box-shadow:inset 0 -1px 0 rgba(255,255,255,.25);
+  background:var(--glass);
 }
 .logo{
   width:40px;height:40px;border-radius:12px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
@@ -137,7 +136,7 @@ nav.bottom button{
   flex:1; border:none; background:transparent; color:var(--muted); font-size:12.5px; font-weight:600;
   padding:9px 2px; border-radius:999px; cursor:pointer; font-family:inherit;
 }
-nav.bottom button.active{background:var(--accent); color:#fff}
+nav.bottom button.active{background:rgba(127,140,180,.3); color:var(--text); box-shadow:var(--edge)}
 .empty{text-align:center; color:var(--muted); padding:24px 10px; font-size:14px}
 .toast{
   position:fixed; top:calc(env(safe-area-inset-top,0px) + 70px); left:50%; transform:translateX(-50%) translateY(-16px);
@@ -228,6 +227,14 @@ main.zoom-l{zoom:1.08}
 .swatch{width:30px;height:30px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
 .swatch.on{border-color:var(--text);box-shadow:0 0 0 2px var(--bg), 0 0 0 4px var(--text)}
 @keyframes spin{to{transform:rotate(360deg)}}
+#loader{position:fixed; inset:0; z-index:200; background:var(--bg); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px; transition:opacity .4s ease}
+#loader.done{opacity:0; pointer-events:none}
+#loader img{width:92px; height:92px; border-radius:24px}
+#loader .dots{display:flex; gap:8px}
+#loader .dots span{width:10px; height:10px; border-radius:50%; background:var(--accent); opacity:.35; animation:dotPulse 1s infinite ease-in-out}
+#loader .dots span:nth-child(2){animation-delay:.15s}
+#loader .dots span:nth-child(3){animation-delay:.3s}
+@keyframes dotPulse{0%,100%{opacity:.3; transform:scale(.85)} 50%{opacity:1; transform:scale(1.15)}}
 </style>
 </head>
 <body>
@@ -252,6 +259,7 @@ main.zoom-l{zoom:1.08}
     <button class="login-toggle" id="toggleMode" data-i18n="toggle_signup">ليس لديك حساب؟ أنشئ حسابا جديدا</button>
   </div>
 </div>
+<div id="loader"><img src="icon-192.png" alt=""><div class="dots"><span></span><span></span><span></span></div></div>
 <header>
   <div style="display:flex;gap:8px;align-items:center">
     <button class="refresh-btn" id="langBtn" aria-label="Language" style="font-weight:700;font-size:13px;width:auto;padding:0 10px">FR</button>
@@ -609,7 +617,7 @@ function renderHero(){
   HERO_C = upcoming;
   el.innerHTML = '<div class="card hero"><div class="kicker">'+t("next_deadline")+'</div><h2>'+esc(upcoming.title)+'</h2>'
     + '<div class="meta">'+esc(upcoming.org)+'<br>'+t("deadline_lbl")+fmtDate(upcoming.deadline)+(upcoming.exam?'<br>'+t("exam_lbl")+fmtDate(upcoming.exam):'')+'</div>'
-    + '<span class="days">'+t("days_left",dd)+'</span><br>'+applyBtn(upcoming,true)+shareBtnHero()+'</div>';
+    + '<span class="days">'+(dd===0?t("last_day"):t("days_left",dd))+'</span><br>'+applyBtn(upcoming,true)+shareBtnHero()+'</div>';
 }
 function renderConcours(){
   const el = document.getElementById("concoursList");
@@ -660,8 +668,15 @@ function renderStories(){
   const list = open.slice(0,15);
   if(!list.length){ el.innerHTML=""; return; }
   el.innerHTML = list.map(c => {
-    const src = (c.org||c.title||"").trim();
-    const mono = (src.replace(/[^A-Za-z\u0600-\u06FF]/g,"").slice(0,2).toUpperCase() || "؟");
+    let src = (c.org||"").trim();
+    if(!src){
+      src = (c.title||"")
+        .replace(/^Avis de concours de recrutement de\s+/i,"")
+        .replace(/^Concours de Recrutement\s+/i,"")
+        .replace(/^مباراة توظيف\s+/,"").trim();
+    }
+    const words = src.split(/\s+/).filter(w=>/[A-Za-z\u0600-\u06FF]/.test(w));
+    const mono = ((words[0]?.[0]||"")+(words[1]?.[0]||"")).toUpperCase() || "؟";
     const grad = GRADS[hashStr(c.title)%GRADS.length];
     const lbl = src.slice(0,18);
     return '<a class="story" href="'+esc(c.apply)+'" target="_blank" rel="noopener"><span class="ring"><span class="inner" style="background:'+grad+'">'+esc(mono)+'</span></span><span class="lbl">'+esc(lbl)+'</span></a>';
@@ -673,6 +688,8 @@ function renderNews(){
   document.getElementById("homeNews").innerHTML = newsHtml(sorted);
   document.getElementById("updatedLine").textContent = DATA.updated ? t("updated_lbl")+fmtDate(DATA.updated) : "";
 }
+function hideLoader(){ const l=document.getElementById("loader"); if(l && !l.classList.contains("done")){ l.classList.add("done"); setTimeout(()=>l.remove(),450); } }
+setTimeout(hideLoader, 4000);
 function renderAll(){ renderStories(); renderHero(); renderHomeConcours(); renderConcours(); renderNews(); renderJobs(); }
 function renderJobs(){
   const el = document.getElementById("jobsList");
@@ -721,6 +738,7 @@ async function refresh(showToast){
       }
     }catch(e){}
     renderAll();
+    hideLoader();
     animateCards();
     try{
       const lastCount = parseInt(localStorage.getItem("mc_last_count")||"0", 10);
@@ -731,7 +749,7 @@ async function refresh(showToast){
       localStorage.setItem("mc_last_count", String(nowCount));
     }catch(e){}
     if(showToast) toast("تم التحديث");
-  }catch(e){ renderAll(); animateCards(); if(showToast) toast("تعذر الجلب — عرض آخر بيانات محفوظة"); }
+  }catch(e){ renderAll(); hideLoader(); animateCards(); if(showToast) toast("تعذر الجلب — عرض آخر بيانات محفوظة"); }
   if(mainEl) mainEl.classList.remove("refreshing");
   refreshing = false;
 }
