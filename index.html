@@ -22,19 +22,19 @@
 <style>
 :root{
   --bg:#e9edf6; --accent:#0071e3; --accent2:#5e5ce6; --amber:#f5a623;
-  --text:#1c1c1e; --muted:#6e6e73; --glass:rgba(255,255,255,.42);
-  --glass-strong:rgba(255,255,255,.6); --border:rgba(255,255,255,.8);
+  --text:#1c1c1e; --muted:#6e6e73; --glass:rgba(255,255,255,.28);
+  --glass-strong:rgba(255,255,255,.45); --border:rgba(255,255,255,.8);
   --shadow:0 10px 36px rgba(28,28,60,.10); --radius:28px;
   --edge:inset 0 1.5px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.25), inset 1px 0 0 rgba(255,255,255,.4), inset -1px 0 0 rgba(255,255,255,.2);
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){ --bg:#101018; --text:#f2f2f7; --muted:#a1a1aa;
-    --glass:rgba(40,40,55,.48); --glass-strong:rgba(45,45,62,.66);
+    --glass:rgba(40,40,55,.38); --glass-strong:rgba(45,45,62,.55);
     --border:rgba(255,255,255,.24); --shadow:0 10px 36px rgba(0,0,0,.28);
     --edge:inset 0 1.5px 0 rgba(255,255,255,.4), inset 0 -1px 0 rgba(255,255,255,.1), inset 1px 0 0 rgba(255,255,255,.16), inset -1px 0 0 rgba(255,255,255,.08); }
 }
 :root[data-theme="dark"]{ --bg:#101018; --text:#f2f2f7; --muted:#a1a1aa;
-  --glass:rgba(40,40,55,.48); --glass-strong:rgba(45,45,62,.66);
+  --glass:rgba(40,40,55,.38); --glass-strong:rgba(45,45,62,.55);
   --border:rgba(255,255,255,.24); --shadow:0 10px 36px rgba(0,0,0,.28);
   --edge:inset 0 1.5px 0 rgba(255,255,255,.4), inset 0 -1px 0 rgba(255,255,255,.1), inset 1px 0 0 rgba(255,255,255,.16), inset -1px 0 0 rgba(255,255,255,.08); }
 *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
@@ -44,9 +44,9 @@ body{
   font-family:-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;
   color:var(--text); min-height:100dvh; overflow-x:hidden;
   background:
-    radial-gradient(120% 60% at 85% -5%, rgba(94,92,230,.35), transparent 60%),
-    radial-gradient(100% 55% at 10% 0%, rgba(0,113,227,.30), transparent 60%),
-    radial-gradient(90% 50% at 50% 110%, rgba(245,166,35,.18), transparent 60%),
+    radial-gradient(120% 60% at 85% -5%, rgba(94,92,230,.5), transparent 60%),
+    radial-gradient(100% 55% at 10% 0%, rgba(0,113,227,.45), transparent 60%),
+    radial-gradient(90% 50% at 50% 110%, rgba(245,166,35,.3), transparent 60%),
     var(--bg);
   background-attachment:fixed;
 }
@@ -54,7 +54,7 @@ header{
   position:fixed; top:0; left:0; right:0; z-index:20; display:flex; align-items:center; gap:10px; justify-content:space-between;
   padding:calc(env(safe-area-inset-top,0px) + 12px) 16px 10px;
   backdrop-filter:blur(32px) saturate(230%) brightness(1.05); -webkit-backdrop-filter:blur(32px) saturate(230%) brightness(1.05);
-  background:var(--glass);
+  background:transparent;
 }
 .logo{
   width:40px;height:40px;border-radius:12px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
