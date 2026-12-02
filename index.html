@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
@@ -571,7 +571,7 @@ let LANG = localStorage.getItem("mc_lang") || "ar";
 function t(k, n){ let s = (I18N[LANG] && I18N[LANG][k]) || I18N.ar[k] || k; if(n !== undefined) s = s.replace("{n}", n); return s; }
 function applyLang(){
   document.documentElement.lang = LANG;
-  document.documentElement.dir = "ltr";
+  document.documentElement.dir = "rtl";
   document.querySelectorAll("[data-i18n]").forEach(el=>{ el.textContent = t(el.dataset.i18n); });
   const lb = document.getElementById("langBtn"); if(lb) lb.textContent = LANG === "fr" ? "عربي" : "FR";
   const si = document.getElementById("concoursSearch"); if(si) si.placeholder = t("search_ph");
