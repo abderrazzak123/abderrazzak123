@@ -240,6 +240,18 @@ main.zoom-l{zoom:1.08}
 .post-actions .act.like.on .ic{color:#e0245e}
 .post-actions .act.save.on{background:rgba(0,113,227,.18)}
 .news-kicker{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.sheet{position:fixed;inset-inline:0;bottom:0;z-index:150;max-height:72dvh;display:flex;flex-direction:column;background:var(--glass-strong);backdrop-filter:blur(32px) saturate(220%);-webkit-backdrop-filter:blur(32px) saturate(220%);border-radius:24px 24px 0 0;box-shadow:var(--edge),0 -12px 40px rgba(0,0,0,.18);padding:14px 16px calc(env(safe-area-inset-bottom,0px) + 14px)}
+.sheet.hidden{display:none}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;font-weight:800;margin-bottom:10px}
+.sheet-head button{border:0;background:rgba(127,140,180,.2);color:var(--text);width:30px;height:30px;border-radius:50%;cursor:pointer}
+.sheet-list{overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding-bottom:10px}
+.comment{background:rgba(127,140,180,.12);border-radius:16px;padding:10px 12px}
+.comment .who{font-weight:700;font-size:13px;margin-bottom:2px}
+.comment .txt{font-size:14px;word-break:break-word}
+.comment .when{font-size:11px;color:var(--muted);margin-top:3px}
+.sheet-input{display:flex;gap:8px;padding-top:10px}
+.sheet-input input{flex:1;border:0;border-radius:999px;padding:11px 16px;background:rgba(127,140,180,.16);color:var(--text);font:inherit;outline:none}
+.sheet-input button{border:0;border-radius:999px;padding:11px 18px;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
 #loader{position:fixed; inset:0; z-index:200; background:var(--bg); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px; transition:opacity .4s ease}
 #loader.done{opacity:0; pointer-events:none}
 #loader img{width:92px; height:92px; border-radius:24px}
@@ -273,6 +285,11 @@ main.zoom-l{zoom:1.08}
   </div>
 </div>
 <div id="loader"><img src="icon-192.png" alt=""><div class="dots"><span></span><span></span><span></span></div></div>
+<div id="commentsSheet" class="sheet hidden">
+  <div class="sheet-head"><span id="commentsTitle"></span><button onclick="closeComments()">✕</button></div>
+  <div id="commentsList" class="sheet-list"></div>
+  <div class="sheet-input"><input id="commentInput" type="text" maxlength="500"><button id="commentSend" onclick="sendComment()"></button></div>
+</div>
 <header>
   <div style="display:flex;gap:8px;align-items:center">
     <button class="refresh-btn" id="langBtn" aria-label="Language" style="font-weight:700;font-size:13px;width:auto;padding:0 10px">FR</button>
@@ -489,6 +506,7 @@ const I18N = {
     next_deadline:"أقرب آخر أجل", no_open:"لا مباراة مفتوحة حاليا", pull_hint:"اسحب للتحديث لجلب آخر المستجدات",
     deadline_lbl:"آخر أجل: ", exam_lbl:"الكتابي: ", no_concours:"لا مباريات حاليا", no_news:"لا مستجدات حاليا",
     official_source:"المصدر الرسمي", updated_lbl:"آخر تحديث للبيانات: ", view_offer:"عرض الإعلان",
+    comments:"التعليقات", write_comment:"اكتب تعليقا…", send:"إرسال", no_comments:"لا تعليقات بعد", comment_err:"تعذر إرسال التعليق", comments_err:"تعذر تحميل التعليقات",
     saved_ok:"✓ تم الحفظ بنجاح", photo_ok:"✓ تم تغيير الصورة", photo_err:"تعذر حفظ الصورة",
     file_big:"الملف كبير جدا — الحد الأقصى 700 كيلوبايت", file_ok:"✓ تمت إضافة الملف", file_err:"تعذر حفظ الملف",
     no_files:"لا ملفات بعد", open:"فتح", del:"حذف",
@@ -534,6 +552,7 @@ const I18N = {
     pull_hint:"Tirez pour actualiser les données", deadline_lbl:"Date limite : ", exam_lbl:"Écrit : ",
     no_concours:"Aucun concours pour le moment", no_news:"Aucune actualité pour le moment",
     official_source:"Source officielle", updated_lbl:"Dernière mise à jour : ", view_offer:"Voir l'offre",
+    comments:"Commentaires", write_comment:"Écrire un commentaire…", send:"Envoyer", no_comments:"Aucun commentaire pour le moment", comment_err:"Envoi du commentaire impossible", comments_err:"Chargement des commentaires impossible",
     saved_ok:"✓ Enregistré avec succès", photo_ok:"✓ Photo modifiée", photo_err:"Impossible d'enregistrer la photo",
     file_big:"Fichier trop volumineux — maximum 700 Ko", file_ok:"✓ Fichier ajouté",
     file_err:"Impossible d'enregistrer le fichier", no_files:"Aucun fichier pour le moment", open:"Ouvrir", del:"Supprimer",
@@ -622,6 +641,41 @@ function toggleSave(id, btn){
   saveSet("mc_saved", SAVED);
   btn.classList.toggle("on", !!SAVED[id]);
 }
+let COMMENTS_CID = "";
+function fmtWhen(ts){
+  if(!ts) return "";
+  const d = ts.toDate ? ts.toDate() : new Date(ts);
+  return d.toLocaleDateString(LANG==="fr"?"fr-FR":"ar-MA",{day:"numeric",month:"short"}) + " " + d.toLocaleTimeString(LANG==="fr"?"fr-FR":"ar-MA",{hour:"2-digit",minute:"2-digit"});
+}
+async function openComments(cid){
+  COMMENTS_CID = cid;
+  const sheet = document.getElementById("commentsSheet");
+  document.getElementById("commentsTitle").textContent = t("comments");
+  document.getElementById("commentInput").placeholder = t("write_comment");
+  document.getElementById("commentSend").textContent = t("send");
+  const list = document.getElementById("commentsList");
+  list.innerHTML = '<div class="empty">…</div>';
+  sheet.classList.remove("hidden");
+  try{
+    const items = await window.MC_COMMENTS.list(cid);
+    if(!items.length){ list.innerHTML = '<div class="empty">'+t("no_comments")+'</div>'; return; }
+    list.innerHTML = items.map(m =>
+      '<div class="comment"><div class="who">'+esc(m.name||"")+'</div><div class="txt">'+esc(m.text||"")+'</div><div class="when">'+fmtWhen(m.ts)+'</div></div>'
+    ).join("");
+    list.scrollTop = list.scrollHeight;
+  }catch(e){ list.innerHTML = '<div class="empty">'+t("comments_err")+'</div>'; }
+}
+function closeComments(){ document.getElementById("commentsSheet").classList.add("hidden"); }
+async function sendComment(){
+  const input = document.getElementById("commentInput");
+  const text = (input.value||"").trim();
+  if(!text || !COMMENTS_CID) return;
+  input.value = "";
+  try{
+    await window.MC_COMMENTS.add(COMMENTS_CID, text);
+    openComments(COMMENTS_CID);
+  }catch(e){ toast(t("comment_err")); }
+}
 function postCard(c, shareCall){
   const s = SITES[siteOf(c)];
   const grad = GRADS[hashStr(s.name)%GRADS.length];
@@ -635,6 +689,7 @@ function postCard(c, shareCall){
     + '<div class="post-actions">'
     + '<button class="act like'+(liked?' on':'')+'" onclick="toggleLike(\''+esc(c.id)+'\',this)"><span class="ic">♥</span><span class="cnt">'+(liked?'1':'')+'</span></button>'
     + '<button class="act save'+(saved?' on':'')+'" onclick="toggleSave(\''+esc(c.id)+'\',this)"><span class="ic">🔖</span></button>'
+    + '<button class="act" onclick="openComments(\''+esc(c.id)+'\')"><span class="ic">💬</span></button>'
     + shareCall + applyBtn(c,false)
     + '</div></div>';
 }
@@ -1045,6 +1100,26 @@ applyLang();
   const auth = firebase.auth();
   const db = firebase.firestore();
   let currentUser = null;
+  window.MC_COMMENTS = {
+    async list(cid){
+      const qs = await db.collection("comments").where("cid","==",cid).limit(200).get();
+      const items = qs.docs.map(d=>d.data());
+      items.sort((a,b)=>{
+        const ta = a.ts && a.ts.toMillis ? a.ts.toMillis() : 0;
+        const tb = b.ts && b.ts.toMillis ? b.ts.toMillis() : 0;
+        return ta-tb;
+      });
+      return items;
+    },
+    async add(cid, text){
+      if(!currentUser) throw new Error("auth");
+      const name = (currentUser.displayName || (currentUser.email||"").split("@")[0] || "مستخدم");
+      await db.collection("comments").add({
+        cid: cid, uid: currentUser.uid, name: name, text: text,
+        ts: firebase.firestore.FieldValue.serverTimestamp()
+      });
+    }
+  };
   let signupMode = false;
 
   function err(msg){ document.getElementById("loginErr").textContent = msg || ""; }
