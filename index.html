@@ -295,9 +295,7 @@ main.zoom-l{zoom:1.08}
   <div style="display:flex;gap:8px;align-items:center">
     <button class="refresh-btn" id="langBtn" aria-label="Language" style="font-weight:700;font-size:13px;width:auto;padding:0 10px">FR</button>
     <button class="refresh-btn" id="themeBtn" aria-label="المظهر" style="font-size:17px">☀</button>
-    <button class="refresh-btn" id="inviteBtn" aria-label="دعوة صديق" style="font-size:17px" onclick="inviteFriend()">👥</button>
   </div>
-  <div class="brand">MC</div>
   <button class="avatar-btn" id="avatarBtn" aria-label="الحساب الشخصي">
     <img id="avatarImg" alt="">
     <svg id="avatarIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
@@ -621,9 +619,9 @@ async function shareConcours(c){
   if(!c) return;
   const appUrl = "https://abderrazzak123.github.io/abderrazzak123/";
   const url = c.apply || appUrl;
-  const text = c.title + (c.org ? " — " + c.org : "") + (c.deadline ? "\n" + t("deadline_lbl") + fmtDate(c.deadline) : "") + "\n" + url + (url !== appUrl ? "\n" + appUrl : "");
+  const text = cTitle(c) + (cOrg(c) ? " — " + cOrg(c) : "") + (c.deadline ? "\n" + t("deadline_lbl") + fmtDate(c.deadline) : "") + "\n" + url + (url !== appUrl ? "\n" + appUrl : "");
   if(navigator.share){
-    try{ await navigator.share({title: c.title, text, url}); return; }catch(e){ if(e && e.name === "AbortError") return; }
+    try{ await navigator.share({title: cTitle(c), text, url}); return; }catch(e){ if(e && e.name === "AbortError") return; }
   }
   window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank", "noopener");
 }
@@ -653,7 +651,7 @@ async function shareToFriend(c){
   if(!f) return;
   const appUrl = "https://abderrazzak123.github.io/abderrazzak123/";
   const url = c.apply || appUrl;
-  const text = c.title + (c.org ? " — " + c.org : "") + (c.deadline ? "\n" + t("deadline_lbl") + fmtDate(c.deadline) : "") + "\n" + url + (url !== appUrl ? "\n" + appUrl : "");
+  const text = cTitle(c) + (cOrg(c) ? " — " + cOrg(c) : "") + (c.deadline ? "\n" + t("deadline_lbl") + fmtDate(c.deadline) : "") + "\n" + url + (url !== appUrl ? "\n" + appUrl : "");
   window.open("https://wa.me/" + f.num + "?text=" + encodeURIComponent(text), "_blank", "noopener");
 }
 async function inviteFriend(){
@@ -717,6 +715,16 @@ async function sendComment(){
     openComments(COMMENTS_CID);
   }catch(e){ toast(t("comment_err")); }
 }
+function cTitle(c){
+  if(LANG==="ar" && c.title_ar) return c.title_ar;
+  if(LANG==="fr" && c.title_fr) return c.title_fr;
+  return c.title || "";
+}
+function cOrg(c){
+  if(LANG==="ar" && c.org_ar) return c.org_ar;
+  if(LANG==="fr" && c.org_fr) return c.org_fr;
+  return c.org || "";
+}
 function noteText(c){
   const n = (c.note||"").trim();
   if(!n) return "";
@@ -731,7 +739,7 @@ function postCard(c, shareCall, friendCall){
   return '<div class="card concours post">'
     + '<div class="post-head"><span class="post-avatar" style="background:'+grad+'">'+esc(s.mono)+'</span>'
     + '<span class="post-site">'+esc(s.name)+'</span>'+chipFor(c)+'</div>'
-    + '<h4>'+esc(c.title)+'</h4><div class="org">'+esc(c.org)+'</div>'
+    + '<h4>'+esc(cTitle(c))+'</h4><div class="org">'+esc(cOrg(c))+'</div>'
     + '<div class="dates">'+(c.deadline?t("deadline_lbl")+fmtDate(c.deadline):'')+(c.exam?'<br>'+t("exam_lbl")+fmtDate(c.exam):'')+'</div>'
     + (c.note?'<div class="note">'+esc(noteText(c))+'</div>':'')
     + '<div class="post-actions">'
@@ -757,8 +765,8 @@ function renderHero(){
   if(!upcoming){ el.innerHTML = '<div class="card hero"><div class="kicker">'+t("next_deadline")+'</div><h2>'+t("no_open")+'</h2><div class="meta">'+t("pull_hint")+'</div></div>'; return; }
   const dd = daysUntil(upcoming.deadline);
   HERO_C = upcoming;
-  el.innerHTML = '<div class="card hero"><div class="kicker">'+t("next_deadline")+'</div><h2>'+esc(upcoming.title)+'</h2>'
-    + '<div class="meta">'+esc(upcoming.org)+'<br>'+t("deadline_lbl")+fmtDate(upcoming.deadline)+(upcoming.exam?'<br>'+t("exam_lbl")+fmtDate(upcoming.exam):'')+'</div>'
+  el.innerHTML = '<div class="card hero"><div class="kicker">'+t("next_deadline")+'</div><h2>'+esc(cTitle(upcoming))+'</h2>'
+    + '<div class="meta">'+esc(cOrg(upcoming))+'<br>'+t("deadline_lbl")+fmtDate(upcoming.deadline)+(upcoming.exam?'<br>'+t("exam_lbl")+fmtDate(upcoming.exam):'')+'</div>'
     + '<span class="days">'+(dd===0?t("last_day"):t("days_left",dd))+'</span><br>'+applyBtn(upcoming,true)+shareBtnHero()+'</div>';
 }
 function renderConcours(){
@@ -790,10 +798,13 @@ function newsHtml(items){
   return items.map(n => {
     let kicker = "";
     try{ kicker = new URL(n.link||"").hostname.replace(/^www\./,""); }catch(e){}
+    const linked = (DATA.concours||[]).find(c => c.apply && n.link && c.apply === n.link);
     if(LANG==="fr"){
       n = {...n,
-        title: (n.title||"").replace(/^مباراة جديدة:\s*/,"Nouveau concours : "),
+        title: linked ? "Nouveau concours : " + cTitle(linked) : (n.title||"").replace(/^مباراة جديدة:\s*/,"Nouveau concours : "),
         body: (n.body||"").replace(/^آخر أجل:\s*/,"Date limite : ")};
+    } else if(linked && linked.title_ar){
+      n = {...n, title: "مباراة جديدة: " + linked.title_ar};
     }
     return '<div class="news-item">'
     + (kicker ? '<div class="news-kicker">'+esc(kicker)+'</div>' : '')
