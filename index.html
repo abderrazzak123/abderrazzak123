@@ -191,8 +191,12 @@ nav.bottom button.active{background:rgba(127,140,180,.3); color:var(--text); box
 .filerow .del{color:#c0392b}
 .stories{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
 .stories::-webkit-scrollbar{display:none}
-.story{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:5px;text-decoration:none;color:inherit;width:68px}
-.story .ring{width:62px;height:62px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+.story{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:5px;text-decoration:none;color:inherit;width:68px;background:none;border:0;font:inherit;cursor:pointer;padding:0}
+.story .ring{position:relative;width:62px;height:62px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+.story .ring.dim{background:rgba(127,140,180,.35)}
+.story-badge{position:absolute;top:-4px;inset-inline-end:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:#ee2a7b;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid var(--bg)}
+.site-chip{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;margin:0 0 12px;border-radius:999px;background:var(--glass);backdrop-filter:blur(24px) saturate(200%);-webkit-backdrop-filter:blur(24px) saturate(200%);box-shadow:var(--edge);font-weight:600}
+.site-chip button{border:0;background:rgba(127,140,180,.25);color:var(--text);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:13px;line-height:1}
 .story .inner{width:100%;height:100%;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;color:#fff;border:2px solid var(--bg,#e9edf6)}
 .story .lbl{font-size:11px;color:var(--muted);text-align:center;line-height:1.25;max-width:68px}
 .news-banner{min-height:110px;border-radius:16px;margin-bottom:10px;display:flex;align-items:flex-end;padding:16px;color:#fff;font-weight:800;font-size:17px;line-height:1.35;background:linear-gradient(135deg,#0b57d0,#7b1fa2);unicode-bidi:plaintext}
@@ -622,8 +626,16 @@ function renderHero(){
 function renderConcours(){
   const el = document.getElementById("concoursList");
   const q = (document.getElementById("concoursSearch")?.value || "").trim().toLowerCase();
-  const list = q ? DATA.concours.filter(c => ((c.title||"")+" "+(c.org||"")+" "+(c.note||"")).toLowerCase().includes(q)) : DATA.concours;
+  let pool = DATA.concours;
+  if(SITE_FILTER) pool = pool.filter(c => siteOf(c) === SITE_FILTER);
+  const list = q ? pool.filter(c => ((c.title||"")+" "+(c.org||"")+" "+(c.note||"")).toLowerCase().includes(q)) : pool;
+  const newsDate2 = {};
+  (DATA.news||[]).forEach(n=>{ if(n.link && !newsDate2[n.link]) newsDate2[n.link]=n.date; });
   const sorted = [...list].sort((a,b)=>{
+    if(SITE_FILTER){
+      const na = newsDate2[a.apply]||"", nb = newsDate2[b.apply]||"";
+      if(na!==nb) return na<nb?1:-1;
+    }
     const da = daysUntil(a.deadline), db = daysUntil(b.deadline);
     const ga = da===null?1:(da>=0?0:2), gb = db===null?1:(db>=0?0:2);
     if(ga!==gb) return ga-gb;
@@ -631,8 +643,9 @@ function renderConcours(){
     return 0;
   });
   SHARE_LIST = sorted;
-  if(!sorted.length){ el.innerHTML = '<div class="card empty">'+(q ? t("no_results") : t("no_concours"))+'</div>'; return; }
-  el.innerHTML = sorted.map((c,i) =>
+  const chip = SITE_FILTER ? '<div class="site-chip"><span>'+esc(SITES[SITE_FILTER].name)+'</span><button onclick="clearSiteFilter()">✕</button></div>' : '';
+  if(!sorted.length){ el.innerHTML = chip + '<div class="card empty">'+(q ? t("no_results") : t("no_concours"))+'</div>'; return; }
+  el.innerHTML = chip + sorted.map((c,i) =>
     '<div class="card concours"><h4>'+esc(c.title)+'</h4><div class="org">'+esc(c.org)+'</div>'
     + '<div class="dates">'+chipFor(c)+(c.deadline?' &nbsp;'+t("deadline_lbl")+fmtDate(c.deadline):'')+(c.exam?'<br>'+t("exam_lbl")+fmtDate(c.exam):'')+'</div>'
     + (c.note?'<div class="note">'+esc(c.note)+'</div>':'')+applyBtn(c,false)+shareBtn(i)+'</div>'
@@ -652,34 +665,57 @@ function newsHtml(items){
 }
 const GRADS = ["linear-gradient(135deg,#0b57d0,#4285f4)","linear-gradient(135deg,#188038,#34a853)","linear-gradient(135deg,#7b1fa2,#ba68c8)","linear-gradient(135deg,#e37400,#f9ab00)","linear-gradient(135deg,#0d7377,#14a085)","linear-gradient(135deg,#c2185b,#ec407a)","linear-gradient(135deg,#003a9b,#2557d6)","linear-gradient(135deg,#5e35b1,#7e57c2)","linear-gradient(135deg,#00838f,#00acc1)","linear-gradient(135deg,#ad1457,#d81b60)","linear-gradient(135deg,#283593,#3949ab)"];
 function hashStr(s){ let h=0; s=String(s||""); for(let i=0;i<s.length;i++) h=(h*31+s.charCodeAt(i))>>>0; return h; }
+const SITES = {
+  "ep-": {name:"emploi-public.ma", mono:"EP"},
+  "rm-": {name:"recrutements.ma", mono:"RM"},
+  "wm-": {name:"alwadifa-mag.com", mono:"WM"},
+  "wa-": {name:"alwadifa-maroc.com", mono:"WA"}
+};
+let SITE_FILTER = "";
+function siteOf(c){
+  const id = (c && c.id) || "";
+  for(const p in SITES){ if(id.startsWith(p)) return p; }
+  return "ep-";
+}
+function openSiteStories(prefix){
+  SITE_FILTER = prefix;
+  showTab("concours");
+  renderConcours();
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+function clearSiteFilter(){
+  SITE_FILTER = "";
+  renderConcours();
+}
 function renderStories(){
   const el = document.getElementById("storiesRow");
   if(!el) return;
-  // Story circles = latest concours announcements, newest first.
-  // Newness comes from the robot's news dates (when a concours was first seen).
+  // One story circle per source site. Every new concours appears in its
+  // site's story: the circle lights up and shows how many new items it has.
+  // Clicking a circle opens that site's concours (newest first).
   const newsDate = {};
   (DATA.news||[]).forEach(n=>{ if(n.link && !newsDate[n.link]) newsDate[n.link]=n.date; });
   const open = DATA.concours.filter(c=>{const d=daysUntil(c.deadline); return d!==null && d>=0;});
-  open.sort((a,b)=>{
-    const da = newsDate[a.apply]||"", db = newsDate[b.apply]||"";
-    if(da!==db) return da<db?1:-1;
-    return daysUntil(a.deadline)-daysUntil(b.deadline);
+  const bySite = {};
+  open.forEach(c=>{
+    const p = siteOf(c);
+    if(!bySite[p]) bySite[p] = {items:[], fresh:0, latest:""};
+    bySite[p].items.push(c);
+    const nd = newsDate[c.apply] || "";
+    if(nd){ bySite[p].fresh++; if(nd > bySite[p].latest) bySite[p].latest = nd; }
   });
-  const list = open.slice(0,15);
-  if(!list.length){ el.innerHTML=""; return; }
-  el.innerHTML = list.map(c => {
-    let src = (c.org||"").trim();
-    if(!src){
-      src = (c.title||"")
-        .replace(/^Avis de concours de recrutement de\s+/i,"")
-        .replace(/^Concours de Recrutement\s+/i,"")
-        .replace(/^مباراة توظيف\s+/,"").trim();
-    }
-    const words = src.split(/\s+/).filter(w=>/[A-Za-z\u0600-\u06FF]/.test(w));
-    const mono = ((words[0]?.[0]||"")+(words[1]?.[0]||"")).toUpperCase() || "؟";
-    const grad = GRADS[hashStr(c.title)%GRADS.length];
-    const lbl = src.slice(0,18);
-    return '<a class="story" href="'+esc(c.apply)+'" target="_blank" rel="noopener"><span class="ring"><span class="inner" style="background:'+grad+'">'+esc(mono)+'</span></span><span class="lbl">'+esc(lbl)+'</span></a>';
+  const order = Object.keys(bySite).sort((a,b)=>{
+    const la = bySite[a].latest, lb = bySite[b].latest;
+    if(la!==lb) return la<lb?1:-1;
+    return bySite[b].fresh - bySite[a].fresh;
+  });
+  if(!order.length){ el.innerHTML=""; return; }
+  el.innerHTML = order.map(p => {
+    const s = SITES[p], g = bySite[p];
+    const grad = GRADS[hashStr(s.name)%GRADS.length];
+    const badge = g.fresh ? '<span class="story-badge">'+g.fresh+'</span>' : '';
+    const ringCls = g.fresh ? "ring" : "ring dim";
+    return '<button class="story" onclick="openSiteStories(\''+p+'\')"><span class="'+ringCls+'"><span class="inner" style="background:'+grad+'">'+esc(s.mono)+'</span>'+badge+'</span><span class="lbl">'+esc(s.name)+'</span></button>';
   }).join("");
 }
 function renderNews(){
