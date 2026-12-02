@@ -294,6 +294,7 @@ main.zoom-l{zoom:1.08}
   <div style="display:flex;gap:8px;align-items:center">
     <button class="refresh-btn" id="langBtn" aria-label="Language" style="font-weight:700;font-size:13px;width:auto;padding:0 10px">FR</button>
     <button class="refresh-btn" id="themeBtn" aria-label="المظهر" style="font-size:17px">☀</button>
+    <button class="refresh-btn" id="inviteBtn" aria-label="دعوة صديق" style="font-size:17px" onclick="inviteFriend()">👥</button>
   </div>
   <div class="brand">MC</div>
   <button class="avatar-btn" id="avatarBtn" aria-label="الحساب الشخصي">
@@ -503,6 +504,7 @@ const I18N = {
     days_left:"متبقٍّ {n} يوم", last_day:"اليوم آخر أجل", expired:"انتهى الأجل", waiting:"في الانتظار",
     apply_official:"الترشيح عبر البوابة الرسمية", apply_paper:"الترشيح ورقي — لا بوابة إلكترونية",
     share:"مشاركة", link_copied:"✓ تم نسخ الرابط", latest_concours:"أحدث المباريات",
+    share_friend:"إرسال لصديق", invite_text:"جرب تطبيق Mes Concours: كل مباريات التوظيف في المغرب في مكان واحد", no_contacts:"اختيار جهات الاتصال غير متاح في هذا المتصفح",
     next_deadline:"أقرب آخر أجل", no_open:"لا مباراة مفتوحة حاليا", pull_hint:"اسحب للتحديث لجلب آخر المستجدات",
     deadline_lbl:"آخر أجل: ", exam_lbl:"الكتابي: ", no_concours:"لا مباريات حاليا", no_news:"لا مستجدات حاليا",
     official_source:"المصدر الرسمي", updated_lbl:"آخر تحديث للبيانات: ", view_offer:"عرض الإعلان",
@@ -548,6 +550,7 @@ const I18N = {
     days_left:"Plus que {n} jours", last_day:"Dernier jour aujourd'hui", expired:"Délai expiré", waiting:"En attente",
     apply_official:"Postuler sur le portail officiel", apply_paper:"Candidature papier — pas de portail en ligne",
     share:"Partager", link_copied:"✓ Lien copié", latest_concours:"Concours récents",
+    share_friend:"Envoyer à un ami", invite_text:"Essaie l'application Mes Concours : tous les concours de recrutement au Maroc au même endroit", no_contacts:"Sélection de contacts non disponible dans ce navigateur",
     next_deadline:"Prochaine échéance", no_open:"Aucun concours ouvert actuellement",
     pull_hint:"Tirez pour actualiser les données", deadline_lbl:"Date limite : ", exam_lbl:"Écrit : ",
     no_concours:"Aucun concours pour le moment", no_news:"Aucune actualité pour le moment",
@@ -623,6 +626,43 @@ async function shareConcours(c){
   }
   window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank", "noopener");
 }
+function waNumber(raw){
+  let n = String(raw||"").replace(/[^\d+]/g,"");
+  if(n.startsWith("+")) n = n.slice(1);
+  if(n.startsWith("00")) n = n.slice(2);
+  if(n.startsWith("0")) n = "212" + n.slice(1);
+  return n;
+}
+async function pickFriend(){
+  if(!("contacts" in navigator) || !navigator.contacts || !navigator.contacts.select){
+    toast(t("no_contacts"));
+    return null;
+  }
+  try{
+    const picked = await navigator.contacts.select(["name","tel"], {multiple:false});
+    if(!picked || !picked.length) return null;
+    const tel = picked[0].tel && picked[0].tel[0];
+    if(!tel) return null;
+    return { name: (picked[0].name && picked[0].name[0]) || "", num: waNumber(tel) };
+  }catch(e){ return null; }
+}
+async function shareToFriend(c){
+  if(!c) return;
+  const f = await pickFriend();
+  if(!f) return;
+  const appUrl = "https://abderrazzak123.github.io/abderrazzak123/";
+  const url = c.apply || appUrl;
+  const text = c.title + (c.org ? " — " + c.org : "") + (c.deadline ? "\n" + t("deadline_lbl") + fmtDate(c.deadline) : "") + "\n" + url + (url !== appUrl ? "\n" + appUrl : "");
+  window.open("https://wa.me/" + f.num + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+}
+async function inviteFriend(){
+  const f = await pickFriend();
+  if(!f) return;
+  const text = t("invite_text") + "\nhttps://abderrazzak123.github.io/abderrazzak123/";
+  window.open("https://wa.me/" + f.num + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+}
+function shareFriendBtn(i){ return '<button class="act" onclick="shareToFriend(SHARE_LIST['+i+'])"><span class="ic">📲</span>'+t("share_friend")+'</button>'; }
+function shareFriendBtnHome(i){ return '<button class="act" onclick="shareToFriend(HOME_LIST['+i+'])"><span class="ic">📲</span>'+t("share_friend")+'</button>'; }
 function shareBtn(i){ return '<button class="btn share-btn" onclick="shareConcours(SHARE_LIST['+i+'])">'+SHARE_SVG+t("share")+'</button>'; }
 function shareBtnHero(){ return '<button class="btn share-btn" onclick="shareConcours(HERO_C)">'+SHARE_SVG+t("share")+'</button>'; }
 let HOME_LIST = [];
@@ -683,7 +723,7 @@ function noteText(c){
   if(m) return LANG==="fr" ? m[1]+" poste"+(m[1]==="1"?"":"s") : n;
   return n;
 }
-function postCard(c, shareCall){
+function postCard(c, shareCall, friendCall){
   const s = SITES[siteOf(c)];
   const grad = GRADS[hashStr(s.name)%GRADS.length];
   const liked = !!LIKES[c.id], saved = !!SAVED[c.id];
@@ -697,7 +737,7 @@ function postCard(c, shareCall){
     + '<button class="act like'+(liked?' on':'')+'" onclick="toggleLike(\''+esc(c.id)+'\',this)"><span class="ic">♥</span><span class="cnt">'+(liked?'1':'')+'</span></button>'
     + '<button class="act save'+(saved?' on':'')+'" onclick="toggleSave(\''+esc(c.id)+'\',this)"><span class="ic">🔖</span></button>'
     + '<button class="act" onclick="openComments(\''+esc(c.id)+'\')"><span class="ic">💬</span></button>'
-    + shareCall + applyBtn(c,false)
+    + (friendCall||"") + shareCall + applyBtn(c,false)
     + '</div></div>';
 }
 function renderHomeConcours(){
@@ -707,7 +747,7 @@ function renderHomeConcours(){
     .sort((a,b)=>daysUntil(a.deadline)-daysUntil(b.deadline));
   HOME_LIST = open;
   if(!open.length){ el.innerHTML = '<div class="card empty">'+t("no_open")+'</div>'; return; }
-  el.innerHTML = open.map((c,i) => postCard(c, shareBtnHome(i))).join("");
+  el.innerHTML = open.map((c,i) => postCard(c, shareBtnHome(i), shareFriendBtnHome(i))).join("");
 }
 function renderHero(){
   const upcoming = DATA.concours.filter(c=>{const d=daysUntil(c.deadline); return d!==null && d>=0;})
@@ -742,7 +782,7 @@ function renderConcours(){
   SHARE_LIST = sorted;
   const chip = SITE_FILTER ? '<div class="site-chip"><span>'+esc(SITES[SITE_FILTER].name)+'</span><button onclick="clearSiteFilter()">✕</button></div>' : '';
   if(!sorted.length){ el.innerHTML = chip + '<div class="card empty">'+(q ? t("no_results") : t("no_concours"))+'</div>'; return; }
-  el.innerHTML = chip + sorted.map((c,i) => postCard(c, shareBtn(i))).join("");
+  el.innerHTML = chip + sorted.map((c,i) => postCard(c, shareBtn(i), shareFriendBtn(i))).join("");
 }
 function newsHtml(items){
   if(!items.length) return '<div class="empty">'+t("no_news")+'</div>';
