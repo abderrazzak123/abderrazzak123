@@ -1,255 +1,1422 @@
 {
- "concours": [],
+ "concours": [
+  {
+   "id": "ep-57246956-7cba-437b-8666-dd530573256c",
+   "title": "Avis de concours de recrutement de AVIS DE RECRUTEMENT (01) CADRE FINANCIER (H/F) SOCIETE AL OMRANE SOUSS MASSA Holding d'Aménagement Al Omrane",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/57246956-7cba-437b-8666-dd530573256c"
+  },
+  {
+   "id": "ep-e11c1d8b-1354-45b2-aebb-6e3b47f59f53",
+   "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-09",
+   "note": "8 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/e11c1d8b-1354-45b2-aebb-6e3b47f59f53"
+  },
+  {
+   "id": "ep-66228efc-6b6a-44e5-98a4-5da01a707d52",
+   "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-09",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/66228efc-6b6a-44e5-98a4-5da01a707d52"
+  },
+  {
+   "id": "ep-0f0c2252-bb50-43b7-afba-6cb3f827aa1c",
+   "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10 Chambre d'artisanat de la région Draa-Tafilalet",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-20",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/0f0c2252-bb50-43b7-afba-6cb3f827aa1c"
+  },
+  {
+   "id": "ep-93620d73-23f9-49c4-af06-bd0c4d45b32c",
+   "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-09",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/93620d73-23f9-49c4-af06-bd0c4d45b32c"
+  },
+  {
+   "id": "ep-965c72f0-c5df-4a41-abe8-19287fb24ac2",
+   "title": "Avis de concours de recrutement de Commissaire Judiciaire 2ème grade - Echelle 11 Ministère de la justice",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2027-01-31",
+   "note": "100 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/965c72f0-c5df-4a41-abe8-19287fb24ac2"
+  },
+  {
+   "id": "ep-bc819c35-294c-4f6e-bcb7-6ab471454c51",
+   "title": "Avis de concours de recrutement de Commissaire Judiciaire 3ème grade - Echelle 10 Ministère de la justice",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2027-01-17",
+   "note": "30 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/bc819c35-294c-4f6e-bcb7-6ab471454c51"
+  },
+  {
+   "id": "ep-67fca466-9164-4b9d-a691-03f8e98ffce1",
+   "title": "Avis de concours de recrutement de Cuisinier d'Internat (RH 182/2026) Office de la Formation Professionnelle et de la Promotion du Travail",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "4 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/67fca466-9164-4b9d-a691-03f8e98ffce1"
+  },
+  {
+   "id": "ep-ac65ec27-1221-453c-bcb8-5745530c6691",
+   "title": "Avis de concours de recrutement de Gestionnaire d'internat (RH 181/2026) Office de la Formation Professionnelle et de la Promotion du Travail",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "20 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/ac65ec27-1221-453c-bcb8-5745530c6691"
+  },
+  {
+   "id": "ep-c6232066-8b48-458d-a6b8-e3527c17ff7c",
+   "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-09",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/c6232066-8b48-458d-a6b8-e3527c17ff7c"
+  },
+  {
+   "id": "ep-1a99d428-4f8b-43dc-a910-cac0345d228d",
+   "title": "Avis de concours de recrutement de Maitre de conférence a ENCG Alhoceima Spécialité Sciences Economiques et Gestion Session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/1a99d428-4f8b-43dc-a910-cac0345d228d"
+  },
+  {
+   "id": "ep-de9101a3-0150-4c7f-b2d9-79f2a8826aaf",
+   "title": "Avis de concours de recrutement de Maitre de conférence a ENSAH Spécialité Informatique Session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/de9101a3-0150-4c7f-b2d9-79f2a8826aaf"
+  },
+  {
+   "id": "ep-515c7550-7e6f-40d7-bf0b-568a51a63fc3",
+   "title": "Avis de concours de recrutement de Maitre de conférence a EST Alhoceima Spécialité Communication en français Session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/515c7550-7e6f-40d7-bf0b-568a51a63fc3"
+  },
+  {
+   "id": "ep-6a172cb3-c759-4440-a0d2-5120ef3d9ac1",
+   "title": "Avis de concours de recrutement de Maitre de conférence a EST Tétouan Spécialité Informatique session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/6a172cb3-c759-4440-a0d2-5120ef3d9ac1"
+  },
+  {
+   "id": "ep-263a014f-bb58-4892-8c30-dee5f42475fd",
+   "title": "Avis de concours de recrutement de Maitre de conférence a FPL Spécialité Chimie Physique Session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/263a014f-bb58-4892-8c30-dee5f42475fd"
+  },
+  {
+   "id": "ep-d3744ccb-a327-4fb1-b106-0c7ab0658d38",
+   "title": "Avis de concours de recrutement de Maitre de conférence a FPL Spécialité Energétiques session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/d3744ccb-a327-4fb1-b106-0c7ab0658d38"
+  },
+  {
+   "id": "ep-8a2c24aa-8244-45fc-a051-f7fb7b97123e",
+   "title": "Avis de concours de recrutement de Maitre de conférence a FPL Spécialité Physique des Matériaux session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/8a2c24aa-8244-45fc-a051-f7fb7b97123e"
+  },
+  {
+   "id": "ep-89585e14-6ded-46fd-98f6-37d6a0ba68f6",
+   "title": "Avis de concours de recrutement de Maitre de conférence a FSJP Alhoceima Spécialité Droit Privé en Arabe Session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/89585e14-6ded-46fd-98f6-37d6a0ba68f6"
+  },
+  {
+   "id": "ep-5f9874c0-87ca-4dd7-8a64-8aa85fb54b97",
+   "title": "Avis de concours de recrutement de Maitre de conférence a FSJP Alhoceima Spécialité Droit Public en Arabe Session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/5f9874c0-87ca-4dd7-8a64-8aa85fb54b97"
+  },
+  {
+   "id": "ep-d4c86bce-98d2-4a4d-9030-404c0196d2be",
+   "title": "Avis de concours de recrutement de Maitre de conférence a la FEG Tétouan Spécialité Sciences de Gestion session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/d4c86bce-98d2-4a4d-9030-404c0196d2be"
+  },
+  {
+   "id": "ep-2d443cf2-89a6-4956-885c-64c61ee412ae",
+   "title": "Avis de concours de recrutement de Maitre de conférence a la FLSH session 10 Décembre 2026 Université Abdelmalek Essaâdi - Tétouan",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/2d443cf2-89a6-4956-885c-64c61ee412ae"
+  },
+  {
+   "id": "ep-61250013-c3b7-4cb7-aeff-c281acf838c9",
+   "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-10",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/61250013-c3b7-4cb7-aeff-c281acf838c9"
+  },
+  {
+   "id": "ep-24b084fe-b18a-46b6-ab18-c016a1285641",
+   "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-10",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/24b084fe-b18a-46b6-ab18-c016a1285641"
+  },
+  {
+   "id": "ep-f13bac44-60cc-4ed5-897a-905111afbeb2",
+   "title": "Avis de concours de recrutement de Rédacteur Judiciaire 3ème grade - Echelle 9 Ministère de la justice",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2027-01-31",
+   "note": "30 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/f13bac44-60cc-4ed5-897a-905111afbeb2"
+  },
+  {
+   "id": "ep-b7f02f9d-4b66-4dcd-8365-f3b1001009c1",
+   "title": "Avis de concours de recrutement de Rédacteur Judiciaire 4ème grade - Echelle 8 Ministère de la justice",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2027-01-31",
+   "note": "90 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/b7f02f9d-4b66-4dcd-8365-f3b1001009c1"
+  },
+  {
+   "id": "ep-9770687a-5966-4fb1-9433-b17c321d5afa",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Chambre d'artisanat de la région Draa-Tafilalet",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-20",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/9770687a-5966-4fb1-9433-b17c321d5afa"
+  },
+  {
+   "id": "ep-a34abd12-60a6-4733-b152-409a0024e99e",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-09",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/a34abd12-60a6-4733-b152-409a0024e99e"
+  },
+  {
+   "id": "ep-6ff6a708-4854-42bc-af4d-714ddfad1ed8",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-09",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/6ff6a708-4854-42bc-af4d-714ddfad1ed8"
+  },
+  {
+   "id": "ep-0da224a6-5adb-4fdd-a46b-f8c02d973b75",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-09",
+   "note": "7 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/0da224a6-5adb-4fdd-a46b-f8c02d973b75"
+  },
+  {
+   "id": "ep-7167c548-8b98-421a-8c77-d3caaa58f589",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "2026-12-09",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/7167c548-8b98-421a-8c77-d3caaa58f589"
+  },
+  {
+   "id": "ep-6f8db9e4-b705-4ebc-91ca-8627066bf393",
+   "title": "Avis de concours de recrutement de maitre de conférence Univesité Chouaïb Doukkali - El Jadida",
+   "org": "",
+   "deadline": "2026-12-02",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/6f8db9e4-b705-4ebc-91ca-8627066bf393"
+  },
+  {
+   "id": "ep-2e9383a0-1faa-4564-ba4a-7da2a3a196d9",
+   "title": "Avis de concours de recrutement de Administrateur 2ᵉ Grade - Option : Gestion des Ressources Humaines Agence Marocaine des Médicaments et des Produits de Santé",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/2e9383a0-1faa-4564-ba4a-7da2a3a196d9"
+  },
+  {
+   "id": "ep-2dbd535e-ae35-4a38-8739-f0b5cca427bd",
+   "title": "Avis de concours de recrutement de Chargé de Développement Commercial & Communication (H/F) Société Rabat Région Mobilité",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/2dbd535e-ae35-4a38-8739-f0b5cca427bd"
+  },
+  {
+   "id": "ep-325ec648-bb74-4bda-a34e-a6064ed54df1",
+   "title": "Avis de concours de recrutement de Maitre de conférences au profit de la Faculté des Lettres et des Sciences Humaines Oujda. Université Mohammed Premier - Oujda",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "2026-12-11",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/325ec648-bb74-4bda-a34e-a6064ed54df1"
+  },
+  {
+   "id": "ep-52cd7609-8a88-457c-80ce-1942da86ef77",
+   "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Moulay Ismaïl - Meknès",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "2026-12-11",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/52cd7609-8a88-457c-80ce-1942da86ef77"
+  },
+  {
+   "id": "ep-6b76b1b1-430f-4e26-be4a-f8a520b156bc",
+   "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "2026-12-11",
+   "note": "3 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/6b76b1b1-430f-4e26-be4a-f8a520b156bc"
+  },
+  {
+   "id": "ep-6c525416-137f-4248-805f-613b38bb2348",
+   "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "2026-12-11",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/6c525416-137f-4248-805f-613b38bb2348"
+  },
+  {
+   "id": "ep-21067b62-1292-4a42-8ab1-b087ac8f1466",
+   "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Sidi Mohamed Ben Abdellah -Fès-",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "2026-12-11",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/21067b62-1292-4a42-8ab1-b087ac8f1466"
+  },
+  {
+   "id": "ep-c32b367c-ad65-4068-982f-677a5029ba92",
+   "title": "Avis de concours de recrutement de Médecin 1er Grade Agence Marocaine des Médicaments et des Produits de Santé",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/c32b367c-ad65-4068-982f-677a5029ba92"
+  },
+  {
+   "id": "ep-01bea917-3f9b-4bdc-a91f-7de2914244e9",
+   "title": "Avis de concours de recrutement de Pharmacien 1er Grade Agence Marocaine des Médicaments et des Produits de Santé",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "",
+   "note": "13 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/01bea917-3f9b-4bdc-a91f-7de2914244e9"
+  },
+  {
+   "id": "ep-dba1e98b-d7f9-448d-8f58-174bf2a9c2b8",
+   "title": "Avis de concours de recrutement de Technicien 3ᵉ Grade - Spécialité : Chimie Agence Marocaine des Médicaments et des Produits de Santé",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/dba1e98b-d7f9-448d-8f58-174bf2a9c2b8"
+  },
+  {
+   "id": "ep-c4f6bf17-7354-4b4b-8b8a-5d4fcb5e7861",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Boujdour - LAMSSID",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "2026-12-13",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/c4f6bf17-7354-4b4b-8b8a-5d4fcb5e7861"
+  },
+  {
+   "id": "ep-cdc253b7-5792-41bf-b52f-63d9c7afbd01",
+   "title": "Avis de concours de recrutement de Technicien de Santé 1er Grade Agence Marocaine des Médicaments et des Produits de Santé",
+   "org": "",
+   "deadline": "2026-12-03",
+   "exam": "",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/cdc253b7-5792-41bf-b52f-63d9c7afbd01"
+  },
+  {
+   "id": "ep-05298061-06cf-4201-bd01-3860a1397c6d",
+   "title": "Avis de concours de recrutement de AVIS DE RECRUTEMENT (01) CADRE FINANCIER (H/F) - AL OMRANE AL JANOUB - Holding d'Aménagement Al Omrane",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/05298061-06cf-4201-bd01-3860a1397c6d"
+  },
+  {
+   "id": "ep-131148a0-2b16-4f30-b1d5-f973eb19e679",
+   "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11 Chambre d'artisanat de la région de Fès - Meknès",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "2026-12-13",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/131148a0-2b16-4f30-b1d5-f973eb19e679"
+  },
+  {
+   "id": "ep-8755f7ef-a224-460e-a619-620015204f0f",
+   "title": "Avis de concours de recrutement de Architecte 1er grade - Echelle 11 Province de Kénitra - SOUK EL ARBAA",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "2026-12-26",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/8755f7ef-a224-460e-a619-620015204f0f"
+  },
+  {
+   "id": "ep-61b1b2fa-cbaa-4cc6-85d8-2c2474ed51d6",
+   "title": "Avis de concours de recrutement de Deux Techniciens (1 Maintenance et 1 Environnement) Laboratoire Public des Essais et des Etudes (LPEE)",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/61b1b2fa-cbaa-4cc6-85d8-2c2474ed51d6"
+  },
+  {
+   "id": "ep-a93e2930-4c39-43c3-80a4-51ea89a89dd2",
+   "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11 Province de Sidi Ifni - LAKHSAS",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "2027-01-03",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/a93e2930-4c39-43c3-80a4-51ea89a89dd2"
+  },
+  {
+   "id": "ep-bc216516-0478-4fb6-a857-a114988f6cb3",
+   "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Haut commissariat au plan",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "2026-12-17",
+   "note": "3 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/bc216516-0478-4fb6-a857-a114988f6cb3"
+  },
+  {
+   "id": "ep-55e4b57f-fe77-4e6a-a3e8-86ae01d52ccd",
+   "title": "Avis de concours de recrutement de Médecins premier grade - Echelle 11 Province de Kénitra - SOUK EL ARBAA",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "2026-12-26",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/55e4b57f-fe77-4e6a-a3e8-86ae01d52ccd"
+  },
+  {
+   "id": "ep-ae52ecd9-91e1-4d72-92f1-6bbde34b60f8",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Chambre d'artisanat de la région de Fès - Meknès",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "2026-12-13",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/ae52ecd9-91e1-4d72-92f1-6bbde34b60f8"
+  },
+  {
+   "id": "ep-a1b77a4f-f89b-41ef-877f-4e777fa86213",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province d'Essaouira - TAFEDNA",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "2026-12-20",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/a1b77a4f-f89b-41ef-877f-4e777fa86213"
+  },
+  {
+   "id": "ep-37f2dafe-58f3-4c11-ad01-c090e431536c",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Chichaoua - BOUABOUT AMDLANE",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "2026-12-13",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/37f2dafe-58f3-4c11-ad01-c090e431536c"
+  },
+  {
+   "id": "ep-ccc1cc19-3e39-4cae-8c5c-6de7158ff8c9",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Sidi Ifni - LAKHSAS",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "2026-12-27",
+   "note": "4 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/ccc1cc19-3e39-4cae-8c5c-6de7158ff8c9"
+  },
+  {
+   "id": "ep-ba0f1986-f089-4a13-b74d-9f4044f2e01b",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Théâtre National Mohammed V",
+   "org": "",
+   "deadline": "2026-12-04",
+   "exam": "2026-12-13",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/ba0f1986-f089-4a13-b74d-9f4044f2e01b"
+  },
+  {
+   "id": "ep-a6c15e67-f318-4060-be5e-1f0ffa594db9",
+   "title": "Avis de concours de recrutement de AVIS DE RECRUTEMENT (01) CADRE JURIDIQUE (H/F) À LA SOCIETE AL OMRANE AL JANOUB Holding d'Aménagement Al Omrane",
+   "org": "",
+   "deadline": "2026-12-05",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/a6c15e67-f318-4060-be5e-1f0ffa594db9"
+  },
+  {
+   "id": "ep-f0af93c8-8b8b-496e-a496-598ee55bcba7",
+   "title": "Avis de concours de recrutement de AVIS DE RECRUTEMENT (01) DÉVELOPPEUR FULL STACK (H/F) -HOLDING AL OMRANE RABAT- Holding d'Aménagement Al Omrane",
+   "org": "",
+   "deadline": "2026-12-05",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/f0af93c8-8b8b-496e-a496-598ee55bcba7"
+  },
+  {
+   "id": "ep-d4b96154-c219-432d-917a-49a5ef559ec1",
+   "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11 Université Ibn Tofail - Kénitra",
+   "org": "",
+   "deadline": "2026-12-05",
+   "exam": "2026-12-10",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/d4b96154-c219-432d-917a-49a5ef559ec1"
+  },
+  {
+   "id": "ep-d35c771b-c9f5-4d0b-b16f-c673efff0976",
+   "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10 Université Ibn Tofail - Kénitra",
+   "org": "",
+   "deadline": "2026-12-05",
+   "exam": "2026-12-10",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/d35c771b-c9f5-4d0b-b16f-c673efff0976"
+  },
+  {
+   "id": "ep-472bbcb0-5689-463d-8dd1-49c5915a8d6a",
+   "title": "Avis de concours de recrutement de Maitre de conférences au profit de l’Ecole Supérieure de Technologie Nador. Université Mohammed Premier - Oujda",
+   "org": "",
+   "deadline": "2026-12-05",
+   "exam": "2026-12-12",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/472bbcb0-5689-463d-8dd1-49c5915a8d6a"
+  },
+  {
+   "id": "ep-e7e16de4-6251-4442-ba30-9c7208ba44cd",
+   "title": "Avis de concours de recrutement de Maitre de conférences au profit de l’Ecole Supérieure de Technologie Nador. Université Mohammed Premier - Oujda",
+   "org": "",
+   "deadline": "2026-12-05",
+   "exam": "2026-12-12",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/e7e16de4-6251-4442-ba30-9c7208ba44cd"
+  },
+  {
+   "id": "ep-41ab5083-666c-4c71-af53-39563ee175ed",
+   "title": "Avis de concours de recrutement de Maîtres de conférences à la Faculté de Médecine et de Pharmacie de Rabat, au profit de la Faculté de Médecine, de Pharmacie et de Médecine Dentaire de Kenitra Université Mohammed V",
+   "org": "",
+   "deadline": "2026-12-05",
+   "exam": "2026-12-16",
+   "note": "7 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/41ab5083-666c-4c71-af53-39563ee175ed"
+  },
+  {
+   "id": "ep-68e599f9-1529-495e-8a5c-73a92fd440ce",
+   "title": "Avis de concours de recrutement de AVIS DE RECRUTEMENT (01) CHEF DE PROJETS (H/F) À LA SOCIETE AL OMRANE AL JANOUB Holding d'Aménagement Al Omrane",
+   "org": "",
+   "deadline": "2026-12-06",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/68e599f9-1529-495e-8a5c-73a92fd440ce"
+  },
+  {
+   "id": "ep-367a2ace-5caa-464f-9b95-76c1c97c5bff",
+   "title": "Avis de concours de recrutement de Agent Ressources Humaines Agence Nationale des Ports",
+   "org": "",
+   "deadline": "2026-12-06",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/367a2ace-5caa-464f-9b95-76c1c97c5bff"
+  },
+  {
+   "id": "ep-a5c0c683-2674-468d-b8a5-f4410d28a30c",
+   "title": "Avis de concours de recrutement de Cadre Gestionnaire en Régulation Agence Nationale des Ports",
+   "org": "",
+   "deadline": "2026-12-06",
+   "exam": "",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/a5c0c683-2674-468d-b8a5-f4410d28a30c"
+  },
+  {
+   "id": "ep-46848b75-a509-4f90-a5c4-3a1b67f0f6f9",
+   "title": "Avis de concours de recrutement de Cadre R.S.E Agence Nationale des Ports",
+   "org": "",
+   "deadline": "2026-12-06",
+   "exam": "",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/46848b75-a509-4f90-a5c4-3a1b67f0f6f9"
+  },
+  {
+   "id": "ep-b4fae5d4-09e0-491c-8ce5-6ab5447e5f7c",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Youssoufia - IGHOUD",
+   "org": "",
+   "deadline": "2026-12-06",
+   "exam": "2026-12-20",
+   "note": "3 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/b4fae5d4-09e0-491c-8ce5-6ab5447e5f7c"
+  },
+  {
+   "id": "ep-3869ed53-c06e-46bd-a616-208710cd43de",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Youssoufia - IGHOUD",
+   "org": "",
+   "deadline": "2026-12-06",
+   "exam": "2026-12-20",
+   "note": "5 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/3869ed53-c06e-46bd-a616-208710cd43de"
+  },
+  {
+   "id": "ep-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b",
+   "title": "Avis de concours de recrutement de 2 Postes (Ingénieur chef de projet en environnement & chauffeur) Laboratoire Public des Essais et des Etudes (LPEE)",
+   "org": "",
+   "deadline": "2026-12-07",
+   "exam": "",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b"
+  },
+  {
+   "id": "ep-3fa18601-690a-4adc-bc53-f5b4636cacdf",
+   "title": "Avis de concours de recrutement de Cadre Agence pour l'Aménagement de la Vallée du Bouregreg",
+   "org": "",
+   "deadline": "2026-12-07",
+   "exam": "",
+   "note": "3 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/3fa18601-690a-4adc-bc53-f5b4636cacdf"
+  },
+  {
+   "id": "ep-0408c54b-8315-40d1-9bb2-058785cd9c67",
+   "title": "Avis de concours de recrutement de Chargé de Pilotage du Mandat de Gestion Caisse de Dépôt et de Gestion",
+   "org": "",
+   "deadline": "2026-12-07",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/0408c54b-8315-40d1-9bb2-058785cd9c67"
+  },
+  {
+   "id": "ep-d16e794d-1b1a-497d-9728-882111d59d56",
+   "title": "Avis de concours de recrutement de Chargé(e) de relation clientèle Caisse de Dépôt et de Gestion -Branche Epargne - Prévoyance-",
+   "org": "",
+   "deadline": "2026-12-07",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/d16e794d-1b1a-497d-9728-882111d59d56"
+  },
+  {
+   "id": "ep-cfce9d15-2e4e-4932-b249-2fa4213ab2e3",
+   "title": "Avis de concours de recrutement de Chef de projet technique – Développement et Intelligence Artificielle Caisse de Dépôt et de Gestion",
+   "org": "",
+   "deadline": "2026-12-07",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/cfce9d15-2e4e-4932-b249-2fa4213ab2e3"
+  },
+  {
+   "id": "ep-77890329-8608-4a44-9e02-746e757630a9",
+   "title": "Avis de concours de recrutement de Gestionnaire logistique Caisse de Dépôt et de Gestion -Branche Epargne - Prévoyance-",
+   "org": "",
+   "deadline": "2026-12-07",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/77890329-8608-4a44-9e02-746e757630a9"
+  },
+  {
+   "id": "ep-b01421f9-af17-4620-a6c9-a8d725600478",
+   "title": "Avis de concours de recrutement de Ingénieur en développement et Intelligence Artificielle Caisse de Dépôt et de Gestion",
+   "org": "",
+   "deadline": "2026-12-07",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/b01421f9-af17-4620-a6c9-a8d725600478"
+  },
+  {
+   "id": "ep-a53a91db-0679-4b10-83e8-39d16c1e4a7b",
+   "title": "Avis de concours de recrutement de Recrutement : Cadre informaticien de gestion Agence urbaine de Laâyoune",
+   "org": "",
+   "deadline": "2026-12-07",
+   "exam": "2026-12-30",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/a53a91db-0679-4b10-83e8-39d16c1e4a7b"
+  },
+  {
+   "id": "ep-b8e9bbeb-a831-4461-aaf6-5711ce8ad183",
+   "title": "Avis de concours de recrutement de Technicien ou Technicien Spécialisé en Comptabilité ou Gestion des Entreprises Agence urbaine de Meknès",
+   "org": "",
+   "deadline": "2026-12-07",
+   "exam": "2026-12-16",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/b8e9bbeb-a831-4461-aaf6-5711ce8ad183"
+  },
+  {
+   "id": "ep-f2c159b8-735c-41b9-8f43-3b95dec38359",
+   "title": "Avis de concours de recrutement de Chargé des achats et Marchés MEDIOUNA SERVICE SA",
+   "org": "",
+   "deadline": "2026-12-08",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/f2c159b8-735c-41b9-8f43-3b95dec38359"
+  },
+  {
+   "id": "ep-a733db06-94ba-4d0a-a3ac-90ca4df8984d",
+   "title": "Avis de concours de recrutement de Maitre de conférence à la Faculté des sciences appliquées à Ouarzazate spécialité Génie Mécanique Université Ibn Zohr - Agadir",
+   "org": "",
+   "deadline": "2026-12-08",
+   "exam": "2026-12-14",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/a733db06-94ba-4d0a-a3ac-90ca4df8984d"
+  },
+  {
+   "id": "ep-ed5ca019-eb92-4461-b3bf-d2d153a73e62",
+   "title": "Avis de concours de recrutement de Maitre de conférences au profit de l’Ecole Supérieure de l'Education et de la Formation Oujda Université Mohammed Premier - Oujda",
+   "org": "",
+   "deadline": "2026-12-08",
+   "exam": "2026-12-14",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/ed5ca019-eb92-4461-b3bf-d2d153a73e62"
+  },
+  {
+   "id": "ep-79353bd3-d956-466d-aa34-d1bbf723d14c",
+   "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Ibn Tofail - Kénitra",
+   "org": "",
+   "deadline": "2026-12-08",
+   "exam": "2026-12-14",
+   "note": "4 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/79353bd3-d956-466d-aa34-d1bbf723d14c"
+  },
+  {
+   "id": "ep-7d14171f-3f4e-4913-8cff-f16e39b9849a",
+   "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Sultan Moulay Slimane -Béni Mellal",
+   "org": "",
+   "deadline": "2026-12-08",
+   "exam": "2026-12-14",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/7d14171f-3f4e-4913-8cff-f16e39b9849a"
+  },
+  {
+   "id": "ep-29f0a4af-e7dc-464c-ba9e-64465e012d71",
+   "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Sultan Moulay Slimane -Béni Mellal",
+   "org": "",
+   "deadline": "2026-12-08",
+   "exam": "2026-12-14",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/29f0a4af-e7dc-464c-ba9e-64465e012d71"
+  },
+  {
+   "id": "ep-ae99de97-e7ea-4962-9d04-c672cae4901e",
+   "title": "Avis de concours de recrutement de Opérateur de Maintenance des Pelouses Sportives SONARGES",
+   "org": "",
+   "deadline": "2026-12-08",
+   "exam": "",
+   "note": "5 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/ae99de97-e7ea-4962-9d04-c672cae4901e"
+  },
+  {
+   "id": "ep-d20acfea-e336-407e-be71-3c25dadf34da",
+   "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10 Chambre d'artisanat de la région Guelmim-Oued Noun",
+   "org": "",
+   "deadline": "2026-12-09",
+   "exam": "2026-12-13",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/d20acfea-e336-407e-be71-3c25dadf34da"
+  },
+  {
+   "id": "ep-b75ebf20-47cc-440b-8e26-6b4ec81dd2ce",
+   "title": "Avis de concours de recrutement de Enseignant-chercheur en Robotique Fondation Ecole Centrale Casablanca",
+   "org": "",
+   "deadline": "2026-12-10",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/b75ebf20-47cc-440b-8e26-6b4ec81dd2ce"
+  },
+  {
+   "id": "ep-d8d5b4d0-ed37-4831-8847-eea3bc82e670",
+   "title": "Avis de concours de recrutement de Responsable Administratif et Financier PLIIZ S.A",
+   "org": "",
+   "deadline": "2026-12-10",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/d8d5b4d0-ed37-4831-8847-eea3bc82e670"
+  },
+  {
+   "id": "ep-428a558d-ab21-41bd-9da7-b48ef755cccf",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Ouezzane - LAMJAARA",
+   "org": "",
+   "deadline": "2026-12-10",
+   "exam": "2026-12-27",
+   "note": "4 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/428a558d-ab21-41bd-9da7-b48ef755cccf"
+  },
+  {
+   "id": "ep-7282ee5a-beb7-42cc-87ec-b05c4338f1b5",
+   "title": "Avis de concours de recrutement de assistant(e) de direction PLIIZ S.A",
+   "org": "",
+   "deadline": "2026-12-10",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/7282ee5a-beb7-42cc-87ec-b05c4338f1b5"
+  },
+  {
+   "id": "ep-c37526fa-82b8-4ed8-801a-df467ccb94d3",
+   "title": "Avis de concours de recrutement de Architecte 1er grade - Echelle 11 Province de khemisset - SIDI ALLAL EL BAHRAOUI",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "2027-01-10",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/c37526fa-82b8-4ed8-801a-df467ccb94d3"
+  },
+  {
+   "id": "ep-488a1146-817b-4cd8-8f49-07965d780109",
+   "title": "Avis de concours de recrutement de Assistante de Direction Tamwilcom",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/488a1146-817b-4cd8-8f49-07965d780109"
+  },
+  {
+   "id": "ep-243c1db1-06be-4d43-ad58-ff231782de00",
+   "title": "Avis de concours de recrutement de Chef de projet Informatique Tamwilcom",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/243c1db1-06be-4d43-ad58-ff231782de00"
+  },
+  {
+   "id": "ep-d84d9570-92af-4f9a-bf08-365fd83e1227",
+   "title": "Avis de concours de recrutement de Contrôleur en Assurances Autorité de Contrôle des Assurances et de la Prévoyance Sociale",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/d84d9570-92af-4f9a-bf08-365fd83e1227"
+  },
+  {
+   "id": "ep-ad1f0081-ded7-4f6f-ae53-e7fb5cbc927c",
+   "title": "Avis de concours de recrutement de Responsable Administratif et Financier Société de Développement Régional pour la Promotion de la Toute Petite, la Petite et la Moyenne Entreprises Touristiques Souss-Massa",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/ad1f0081-ded7-4f6f-ae53-e7fb5cbc927c"
+  },
+  {
+   "id": "ep-d45d7653-93e7-4462-8350-86dcfcfa6092",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province d'Essaouira - SIDI ABDELJALIL",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "2026-12-27",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/d45d7653-93e7-4462-8350-86dcfcfa6092"
+  },
+  {
+   "id": "ep-df842a2f-0a1c-4b64-91bb-e62de80a4a8d",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Chichaoua - ICHAMRAREN",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "2026-12-20",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/df842a2f-0a1c-4b64-91bb-e62de80a4a8d"
+  },
+  {
+   "id": "ep-a4423c65-f44a-42df-bbf0-5618a9d83c08",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Sidi Bennour - M'TAL",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "2027-01-03",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/a4423c65-f44a-42df-bbf0-5618a9d83c08"
+  },
+  {
+   "id": "ep-7a42eb07-0971-477c-9e19-fb1d400fe111",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Sidi Bennour - M'TAL",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "2027-01-03",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/7a42eb07-0971-477c-9e19-fb1d400fe111"
+  },
+  {
+   "id": "ep-bd2a7773-fa09-4c14-a42f-397f9c633458",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de khemisset - JEMAAT MOUL BLAD",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "2027-01-10",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/bd2a7773-fa09-4c14-a42f-397f9c633458"
+  },
+  {
+   "id": "ep-727f16a1-0ec3-425e-9a91-cd76f1ea1de2",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Sidi Bennour - M'TAL",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "2027-01-03",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/727f16a1-0ec3-425e-9a91-cd76f1ea1de2"
+  },
+  {
+   "id": "ep-5c06ac20-9431-4f7b-b52e-415a8d5decf7",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de khemisset - JEMAAT MOUL BLAD",
+   "org": "",
+   "deadline": "2026-12-11",
+   "exam": "2027-01-10",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/5c06ac20-9431-4f7b-b52e-415a8d5decf7"
+  },
+  {
+   "id": "ep-ecd26729-860d-48b6-8e3d-16c755e9437d",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Chichaoua - MAJJAT",
+   "org": "",
+   "deadline": "2026-12-15",
+   "exam": "2026-12-27",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/ecd26729-860d-48b6-8e3d-16c755e9437d"
+  },
+  {
+   "id": "ep-9f2fdf25-cf59-4504-9480-aa9bffc3ef65",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Tétouan - ZAOUIAT SIDI KACEM",
+   "org": "",
+   "deadline": "2026-12-15",
+   "exam": "2027-01-31",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/9f2fdf25-cf59-4504-9480-aa9bffc3ef65"
+  },
+  {
+   "id": "ep-e830d906-5b81-4016-877d-1014dbbc48be",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Tétouan - ZAOUIAT SIDI KACEM",
+   "org": "",
+   "deadline": "2026-12-15",
+   "exam": "2027-01-31",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/e830d906-5b81-4016-877d-1014dbbc48be"
+  },
+  {
+   "id": "ep-73320000-eb0c-400c-acd4-13b6595c77be",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Tétouan - ZAOUIAT SIDI KACEM",
+   "org": "",
+   "deadline": "2026-12-15",
+   "exam": "2027-01-31",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/73320000-eb0c-400c-acd4-13b6595c77be"
+  },
+  {
+   "id": "ep-7dca7822-11c1-4c85-a008-226abfadd823",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Tétouan - ZAOUIAT SIDI KACEM",
+   "org": "",
+   "deadline": "2026-12-15",
+   "exam": "2027-01-31",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/7dca7822-11c1-4c85-a008-226abfadd823"
+  },
+  {
+   "id": "ep-cc465af9-684d-4b3c-b8c5-1ea6bf70e876",
+   "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10 Province de Tata - TIZOUNINE",
+   "org": "",
+   "deadline": "2026-12-16",
+   "exam": "2026-12-27",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/cc465af9-684d-4b3c-b8c5-1ea6bf70e876"
+  },
+  {
+   "id": "ep-f623f168-0cf9-4336-abb7-79c4f7fdb778",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Tata - TIZOUNINE",
+   "org": "",
+   "deadline": "2026-12-16",
+   "exam": "2026-12-27",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/f623f168-0cf9-4336-abb7-79c4f7fdb778"
+  },
+  {
+   "id": "ep-25522f75-f8e0-4c7c-a1f5-53b57433d5c1",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Sefrou - RAS TABOUDA",
+   "org": "",
+   "deadline": "2026-12-18",
+   "exam": "2027-01-03",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/25522f75-f8e0-4c7c-a1f5-53b57433d5c1"
+  },
+  {
+   "id": "ep-9395f7ae-bc26-4673-ac8b-381dbfa582b1",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Tata - TLITE",
+   "org": "",
+   "deadline": "2026-12-18",
+   "exam": "2026-12-27",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/9395f7ae-bc26-4673-ac8b-381dbfa582b1"
+  },
+  {
+   "id": "rm-73eb9eb5124135b7",
+   "title": "مباراة 300 ملحق قضائي 2026: آخر أجل للترشيح 18 دجنبر",
+   "org": "مباراة 300 ملحق قضائي 2026",
+   "deadline": "2026-12-18",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.recrutements.ma/مباراة-توظيف-300-ملحق-قضائي-2026"
+  },
+  {
+   "id": "ep-95deaf9c-14a4-4c50-a851-a555e82eafdb",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Moulay Yacoub - AIN CHKEF",
+   "org": "",
+   "deadline": "2026-12-20",
+   "exam": "2027-01-31",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/95deaf9c-14a4-4c50-a851-a555e82eafdb"
+  },
+  {
+   "id": "ep-3014e2dd-d9bf-4bfd-b622-3a6ceeead402",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Moulay Yacoub - AIN CHKEF",
+   "org": "",
+   "deadline": "2026-12-20",
+   "exam": "2027-01-31",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/3014e2dd-d9bf-4bfd-b622-3a6ceeead402"
+  },
+  {
+   "id": "ep-fc54fad0-7f8e-4e16-9734-e07cfd9b0320",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Chichaoua - DOUIRANE",
+   "org": "",
+   "deadline": "2026-12-22",
+   "exam": "2027-01-03",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/fc54fad0-7f8e-4e16-9734-e07cfd9b0320"
+  },
+  {
+   "id": "ep-c7259a97-09c2-4050-893a-c2226569266d",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de khemisset - EZZHILIGA",
+   "org": "",
+   "deadline": "2026-12-30",
+   "exam": "2027-01-31",
+   "note": "4 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/c7259a97-09c2-4050-893a-c2226569266d"
+  },
+  {
+   "id": "ep-35a928ed-d8e5-4555-8daf-fa89a806a698",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de khemisset - EZZHILIGA",
+   "org": "",
+   "deadline": "2026-12-30",
+   "exam": "2027-01-31",
+   "note": "2 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/35a928ed-d8e5-4555-8daf-fa89a806a698"
+  },
+  {
+   "id": "rm-57604d5d22b5f93f",
+   "title": "ONCF Recrutement 2026 : TS & BTS - Chemins de Fer Maroc",
+   "org": "ONCF Recrutement 2026",
+   "deadline": "2026-12-31",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.recrutements.ma/oncf-recrutement-2026-ts-bts"
+  },
+  {
+   "id": "ep-3d0d7c43-34b5-4e4b-ba57-02da6200dbd0",
+   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province Berrechid - BERRECHID",
+   "org": "",
+   "deadline": "2027-01-15",
+   "exam": "2027-01-26",
+   "note": "1 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/3d0d7c43-34b5-4e4b-ba57-02da6200dbd0"
+  },
+  {
+   "id": "ep-a7c4e6a7-7c33-4ec3-a00e-97c83892d659",
+   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province Berrechid - BERRECHID",
+   "org": "",
+   "deadline": "2027-01-15",
+   "exam": "2027-01-26",
+   "note": "4 منصب",
+   "apply": "https://www.emploi-public.ma/fr/concours/details/a7c4e6a7-7c33-4ec3-a00e-97c83892d659"
+  }
+ ],
  "news": [
   {
-   "date": "2026-11-30",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Adjoint technique 2ème grade Agence Marocaine Anti Dopage",
-   "body": "1 منصب — آخر أجل: 2026-12-14",
-   "link": "https://www.emploi-public.ma/fr/concours/details/c88aa65a-8335-45fa-a3a3-ec04b7c4b870"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10 Agence Marocaine Anti Dopage",
-   "body": "4 منصب — آخر أجل: 2026-12-14",
-   "link": "https://www.emploi-public.ma/fr/concours/details/f9ae6e17-4d91-4ada-9cf7-97929ba9d045"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Agence Marocaine Anti Dopage",
-   "body": "1 منصب — آخر أجل: 2026-12-14",
-   "link": "https://www.emploi-public.ma/fr/concours/details/33e3bb7a-5bd8-4270-b404-ebe6b802f1e1"
-  },
-  {
-   "date": "2026-11-29",
+   "date": "2026-12-02",
    "title": "نتائج ولوائح: نتائج الانتقاء الأولي لمباراة الأطر المختصة 2026 2027",
    "body": "recrutements.ma",
    "link": "https://www.recrutements.ma/nataij-intiqaa-awali-mobara-al-otor-al-mokhtassa-2026"
   },
   {
-   "date": "2026-11-29",
-   "title": "نتائج ولوائح: إدارة السجون: نُشرت اللوائح الأولية يوم 28 نونبر؛ طلبات التوضيح لمن لم يرد اسمه فيها عبر البريد الإلكتروني ( [email prot",
+   "date": "2026-12-02",
+   "title": "مباراة جديدة: مباراة 300 ملحق قضائي 2026: آخر أجل للترشيح 18 دجنبر",
+   "body": "مباراة 300 ملحق قضائي 2026 — آخر أجل: 2026-12-18",
+   "link": "https://www.recrutements.ma/مباراة-توظيف-300-ملحق-قضائي-2026"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "مباراة جديدة: ONCF Recrutement 2026 : TS & BTS - Chemins de Fer Maroc",
+   "body": "ONCF Recrutement 2026 — آخر أجل: 2026-12-31",
+   "link": "https://www.recrutements.ma/oncf-recrutement-2026-ts-bts"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "نتائج ولوائح: مباريات التعليم 2026: الاختبارات الكتابية (لوائح المدعوين ابتداءً من 24 نونبر)",
    "body": "maroc-concour",
-   "link": "https://www.maroc-concour.com/ar/concours/dgapr/"
+   "link": "https://www.maroc-concour.com/ar/concours/enseignants-aref/"
   },
   {
-   "date": "2026-11-28",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Université Cadi Ayyad",
-   "body": "1 منصب — آخر أجل: 2026-12-13",
-   "link": "https://www.emploi-public.ma/fr/concours/details/61006ad1-8cdf-4386-be5b-b1a3fcce98b8"
+   "date": "2026-11-24",
+   "title": "نتائج ولوائح: منصة Cursus Sup: طريقة الاستعمال إنشاء الحساب وترتيب المؤسسات وتتبع النتائج.",
+   "body": "maroc-concour",
+   "link": "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Agent d’exécution (Chauffeur). Centre Régional d'Investissement de la région Drâa Tafilalet",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/9c32f98a-c3fa-493d-b4bc-f147495c215c"
+   "date": "2026-11-24",
+   "title": "نتائج ولوائح: نتائج مباراة التعليم 2026-2027 حسب جميع الجهات",
+   "body": "recrutements.ma",
+   "link": "https://www.recrutements.ma/resultats-concours-taalim"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de chargé(e) du Climat des Affaires Centre Régional d'Investissement de la région Drâa Tafilalet",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/7700474f-fc0c-4f80-b866-47fda7e42120"
+   "date": "2026-11-24",
+   "title": "نتائج ولوائح: نتائج مباراة حارس الجمارك 2026 : لائحة الناجحين لـ 900 منصب (Douane)",
+   "body": "recrutements.ma",
+   "link": "https://www.recrutements.ma/نتائج-مباراة-حارس-الجمارك-douane"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11 Agence Nationale de la Sécurité Routière (NARSA)",
-   "body": "8 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/47766705-425e-4a10-a1bd-406204830b2c"
+   "date": "2026-11-24",
+   "title": "نتائج ولوائح: نتائج مباراة ادارة السجون extranet dgapr gov ma résultat 2026",
+   "body": "recrutements.ma",
+   "link": "https://www.recrutements.ma/نتائج-مباراة-ادارة-السجون"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11 Chambre de commerce d'industrie et de services de Drâa Tafilalet",
-   "body": "2 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/09471bd2-543a-4395-af95-a08c77531140"
+   "date": "2026-11-24",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Chargé(e) de relation clientèle Caisse de Dépôt et de Gestion -Branche Epargne - Prévoyance-",
+   "body": "1 منصب — آخر أجل: 2026-12-07",
+   "link": "https://www.emploi-public.ma/fr/concours/details/d16e794d-1b1a-497d-9728-882111d59d56"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10 Chambre de commerce d'industrie et de services de Drâa Tafilalet",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/51e82332-4cbd-4c8c-94cf-5ddd53bd21c1"
+   "date": "2026-11-24",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Gestionnaire logistique Caisse de Dépôt et de Gestion -Branche Epargne - Prévoyance-",
+   "body": "1 منصب — آخر أجل: 2026-12-07",
+   "link": "https://www.emploi-public.ma/fr/concours/details/77890329-8608-4a44-9e02-746e757630a9"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Assistante de Direction Société Rabat Animation et Développement",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/de451be4-76be-48b4-84d5-f49b0405cee2"
+   "date": "2026-11-24",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Opérateur de Maintenance des Pelouses Sportives SONARGES",
+   "body": "5 منصب — آخر أجل: 2026-12-08",
+   "link": "https://www.emploi-public.ma/fr/concours/details/ae99de97-e7ea-4962-9d04-c672cae4901e"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Infirmier de premier grade - Echelle 10 Centre Hospitalier HASSAN II",
-   "body": "199 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/a73ebb23-0b83-4f5a-a44a-88842e778055"
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de 2 Postes (Ingénieur chef de projet en environnement & chauffeur) Laboratoire Public des Essais et des Etudes (LPEE)",
+   "body": "2 منصب — آخر أجل: 2026-12-07",
+   "link": "https://www.emploi-public.ma/fr/concours/details/9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11 Agence Nationale de la Sécurité Routière (NARSA)",
-   "body": "8 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/e70e4e8c-881d-4be3-92b2-88f427700bab"
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Chargé de Pilotage du Mandat de Gestion Caisse de Dépôt et de Gestion",
+   "body": "1 منصب — آخر أجل: 2026-12-07",
+   "link": "https://www.emploi-public.ma/fr/concours/details/0408c54b-8315-40d1-9bb2-058785cd9c67"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de TELECONSEILLER Atlas On Line /groupe RAM",
-   "body": "30 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/6a6b667c-b0bc-4788-b773-9bc4ffef342e"
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Chef de projet technique – Développement et Intelligence Artificielle Caisse de Dépôt et de Gestion",
+   "body": "1 منصب — آخر أجل: 2026-12-07",
+   "link": "https://www.emploi-public.ma/fr/concours/details/cfce9d15-2e4e-4932-b249-2fa4213ab2e3"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Agence Nationale de la Sécurité Routière (NARSA)",
-   "body": "87 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/0d716556-17a8-4074-95ba-961ba8c6749c"
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Ingénieur en développement et Intelligence Artificielle Caisse de Dépôt et de Gestion",
+   "body": "1 منصب — آخر أجل: 2026-12-07",
+   "link": "https://www.emploi-public.ma/fr/concours/details/b01421f9-af17-4620-a6c9-a8d725600478"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de chargé(e) de gestion du dispositif TPME Centre Régional d'Investissement de la région Drâa Tafilalet",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/25dd5c80-8764-4cd8-bdf0-1a6889701ddd"
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Ibn Tofail - Kénitra",
+   "body": "4 منصب — آخر أجل: 2026-12-08",
+   "link": "https://www.emploi-public.ma/fr/concours/details/79353bd3-d956-466d-aa34-d1bbf723d14c"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de chargé(e) de maintenance et exploitation des systèmes d’information Centre Régional d'Investissement de la région Drâa Tafilalet",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/b42a8d7e-f491-4db0-9800-36181dda11f0"
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Sultan Moulay Slimane -Béni Mellal",
+   "body": "1 منصب — آخر أجل: 2026-12-08",
+   "link": "https://www.emploi-public.ma/fr/concours/details/7d14171f-3f4e-4913-8cff-f16e39b9849a"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de chargé(e) du développement, prospection et fidélisation Centre Régional d'Investissement de la région Drâa Tafilalet",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/a70afe39-4faa-45c3-acd2-9527b899a4c9"
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Maître de conférences grade A - Echelle 11 Université Sultan Moulay Slimane -Béni Mellal",
+   "body": "1 منصب — آخر أجل: 2026-12-08",
+   "link": "https://www.emploi-public.ma/fr/concours/details/29f0a4af-e7dc-464c-ba9e-64465e012d71"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de chargé(e) d’accompagnement au développement Centre Régional d'Investissement de la région Drâa Tafilalet",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/9dcf7406-1442-41c8-8758-a504626fcaf1"
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10 Chambre d'artisanat de la région Guelmim-Oued Noun",
+   "body": "2 منصب — آخر أجل: 2026-12-09",
+   "link": "https://www.emploi-public.ma/fr/concours/details/d20acfea-e336-407e-be71-3c25dadf34da"
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Sefrou - RAS TABOUDA",
+   "body": "1 منصب — آخر أجل: 2026-12-18",
+   "link": "https://www.emploi-public.ma/fr/concours/details/25522f75-f8e0-4c7c-a1f5-53b57433d5c1"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Tata - TLITE",
+   "body": "1 منصب — آخر أجل: 2026-12-18",
+   "link": "https://www.emploi-public.ma/fr/concours/details/9395f7ae-bc26-4673-ac8b-381dbfa582b1"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Chichaoua - DOUIRANE",
+   "body": "2 منصب — آخر أجل: 2026-12-22",
+   "link": "https://www.emploi-public.ma/fr/concours/details/fc54fad0-7f8e-4e16-9734-e07cfd9b0320"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de khemisset - EZZHILIGA",
+   "body": "4 منصب — آخر أجل: 2026-12-30",
+   "link": "https://www.emploi-public.ma/fr/concours/details/c7259a97-09c2-4050-893a-c2226569266d"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de khemisset - EZZHILIGA",
+   "body": "2 منصب — آخر أجل: 2026-12-30",
+   "link": "https://www.emploi-public.ma/fr/concours/details/35a928ed-d8e5-4555-8daf-fa89a806a698"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province Berrechid - BERRECHID",
+   "body": "1 منصب — آخر أجل: 2027-01-15",
+   "link": "https://www.emploi-public.ma/fr/concours/details/3d0d7c43-34b5-4e4b-ba57-02da6200dbd0"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province Berrechid - BERRECHID",
+   "body": "4 منصب — آخر أجل: 2027-01-15",
+   "link": "https://www.emploi-public.ma/fr/concours/details/a7c4e6a7-7c33-4ec3-a00e-97c83892d659"
+  },
+  {
+   "date": "2026-11-21",
+   "title": "مباراة جديدة: Avis de concours de recrutement de AVIS DE RECRUTEMENT (01) CHEF DE PROJETS (H/F) À LA SOCIETE AL OMRANE AL JANOUB Holding d'Aménagement Al Omrane",
+   "body": "1 منصب — آخر أجل: 2026-12-06",
+   "link": "https://www.emploi-public.ma/fr/concours/details/68e599f9-1529-495e-8a5c-73a92fd440ce"
+  },
+  {
+   "date": "2026-11-21",
    "title": "مباراة جديدة: Avis de concours de recrutement de Maitre de conférences au profit de l’Ecole Supérieure de l'Education et de la Formation Oujda Université Mohammed Premier - Oujda",
-   "body": "1 منصب — آخر أجل: 2026-12-12",
-   "link": "https://www.emploi-public.ma/fr/concours/details/a85ded0c-df8c-4beb-be8f-ea0d420f104d"
+   "body": "1 منصب — آخر أجل: 2026-12-08",
+   "link": "https://www.emploi-public.ma/fr/concours/details/ed5ca019-eb92-4461-b3bf-d2d153a73e62"
   },
   {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de secretaire Agence urbaine de LARACHE",
-   "body": "1 منصب — آخر أجل: 2026-12-14",
-   "link": "https://www.emploi-public.ma/fr/concours/details/43f7b331-67c4-484d-8666-580632bd3934"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Maitre de conférence militaire à la Faculté de médecine et de pharmacie de Rabat Université Mohammed V",
-   "body": "1 منصب — آخر أجل: 2026-12-15",
-   "link": "https://www.emploi-public.ma/fr/concours/details/80cbfdb9-241a-4dc0-a888-8970632157d7"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Boulemane - TALZEMT",
-   "body": "2 منصب — آخر أجل: 2026-12-15",
-   "link": "https://www.emploi-public.ma/fr/concours/details/f3df1016-e330-426b-ad2e-d0c4d66e84a5"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de ASSISTANTE DE DIRECTION Société de Développement Régional \"Oriental Services\"",
-   "body": "1 منصب — آخر أجل: 2026-12-16",
-   "link": "https://www.emploi-public.ma/fr/concours/details/9be00ebf-522a-4446-a14b-52f163fd026f"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Médecins premier grade - Echelle 11 Ministère de la Santé et de la Protection sociale",
-   "body": "4 منصب — آخر أجل: 2026-12-16",
-   "link": "https://www.emploi-public.ma/fr/concours/details/4a766760-a2c7-424b-be18-811cecb52459"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Pharmacien premier grade - Echelle 11 Ministère de la Santé et de la Protection sociale",
-   "body": "1 منصب — آخر أجل: 2026-12-16",
-   "link": "https://www.emploi-public.ma/fr/concours/details/32478282-4603-43aa-954e-d392e3e2ff29"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de مكلف بالتتبع الإداري والمالي للصفقات Société de Développement Régional \"Oriental Services\"",
-   "body": "1 منصب — آخر أجل: 2026-12-16",
-   "link": "https://www.emploi-public.ma/fr/concours/details/04bb9bbe-f526-499e-8367-53fcd978a477"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Attaché de justice - Echelle 10 Conseil Supérieur du Pouvoir Judiciaire",
-   "body": "300 منصب — آخر أجل: 2026-12-18",
-   "link": "https://www.emploi-public.ma/fr/concours/details/7e420de1-8966-4368-90fb-d80f4e230cd0"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Boulemane - MISSOUR",
-   "body": "7 منصب — آخر أجل: 2026-12-18",
-   "link": "https://www.emploi-public.ma/fr/concours/details/d5644b13-1291-4ab3-9d6f-fe5f4641f911"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province Taza - GHIATA AL GHARBIA",
-   "body": "4 منصب — آخر أجل: 2026-12-23",
-   "link": "https://www.emploi-public.ma/fr/concours/details/1590b95f-0f1f-4a26-adcc-4a8fd67eba9f"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de AVIS DE RECRUTEMENT (01) CHARGÉ(E) DE RELATIONS PRESSE ET RELATIONS MÉDIAS (H/F) -HOLDING AL OMRANE RABAT- Holding d'Aménagement Al Omrane",
-   "body": "1 منصب — آخر أجل: 2026-12-12",
-   "link": "https://www.emploi-public.ma/fr/concours/details/342b15da-7895-45ba-b122-5a52a83cde9d"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "مباراة جديدة: Avis de concours de recrutement de AVIS DE RECRUTEMENT (01) CONTENT MANAGER : CONTENUS ÉDITORIAUX ET DIGITAUX (H/F) -HOLDING AL OMRANE RABAT- Holding d'Aménagement Al Omrane",
-   "body": "1 منصب — آخر أجل: 2026-12-12",
-   "link": "https://www.emploi-public.ma/fr/concours/details/42756640-cd08-4d23-8033-9afa02a2dcac"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Chef de projet Analytical Center Caisse de Dépôt et de Gestion",
-   "body": "1 منصب — آخر أجل: 2026-12-10",
-   "link": "https://www.emploi-public.ma/fr/concours/details/f0c4818a-b0b6-4f52-9d6c-f2bcaeb0e48e"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "مباراة جديدة: Avis de concours de recrutement de AGENT TECHNIQUE DECORS SOREAD 2M",
+   "date": "2026-11-21",
+   "title": "مباراة جديدة: Avis de concours de recrutement de Responsable Administratif et Financier Société de Développement Régional pour la Promotion de la Toute Petite, la Petite et la Moyenne Entreprises Touristiques Souss-Massa",
    "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/87771aba-7e04-4a17-9562-533af23e2dc1"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "مباراة جديدة: Avis de concours de recrutement de AVIS DE RECRUTEMENT (02) CHEFS DE PROJETS (H/F) À LA SOCIETE AL OMRANE REGION DE L’ORIENTAL Holding d'Aménagement Al Omrane",
-   "body": "2 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/ac58a3f5-0868-4453-805a-9317a92452a7"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11 Fédération des Chambres Marocaines de Commerce d'Industrie et de Services",
-   "body": "4 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/20afd2fe-99d5-418a-ad4d-8d3df75593b5"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "مباراة جديدة: Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10 Chambre d'artisanat de la région Oued eddahab - Lagouira",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/f32382b7-bdab-4e1d-a8cc-2170c6d88478"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "مباراة جديدة: Avis de concours de recrutement de CHARGÉ D'ANTENNE SOREAD 2M",
-   "body": "4 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/86de9f41-0f3d-4649-bf5f-c9afb7af7f52"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "مباراة جديدة: Avis de concours de recrutement de CHARGÉ DE PRODUCTION SOREAD 2M",
-   "body": "1 منصب — آخر أجل: 2026-12-11",
-   "link": "https://www.emploi-public.ma/fr/concours/details/149ff72b-82ba-4a90-b9b0-36cb0c4fd692"
+   "link": "https://www.emploi-public.ma/fr/concours/details/ad1f0081-ded7-4f6f-ae53-e7fb5cbc927c"
   }
  ],
  "updated": "2026-12-02",
  "sources_seen": [
-  "https://www.maroc-concour.com/ar/concours/dgapr/",
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
   "https://www.recrutements.ma/nataij-intiqaa-awali-mobara-al-otor-al-mokhtassa-2026",
   "https://www.recrutements.ma/resultats-concours-taalim",
   "https://www.recrutements.ma/نتائج-مباراة-ادارة-السجون",
   "https://www.recrutements.ma/نتائج-مباراة-حارس-الجمارك-douane"
+ ],
+ "seen_articles": [
+  "0005b15510fabd2e",
+  "0014e8a8addcc209",
+  "00e8f4a1b7f6fa3a",
+  "01e0ccb3d1b9a612",
+  "02f847f538052324",
+  "03d432829796b614",
+  "04114f81094cdf1e",
+  "0834b1f29f0a30f7",
+  "091642bbbe97ce5b",
+  "0c3a0de6b2efdc5d",
+  "0c7241736a2954ac",
+  "1088a1d4718a6e68",
+  "11c869887582af10",
+  "123371d1f77953da",
+  "13605212437aeecd",
+  "1488efcca15e6283",
+  "1700b227ff9c93f3",
+  "19186df449692ae3",
+  "191a6df100cfcd89",
+  "19d03f6a01c13f29",
+  "1aa2931b718bb54a",
+  "1c44a5d7a3b01e41",
+  "1c64385cbff898ea",
+  "1cb169ff98e673c7",
+  "1dff5074b605fb8e",
+  "1f50d8c3c7cead55",
+  "20a6a6f428d9c3f2",
+  "219b736c9b1f3702",
+  "229e750d9a720bd0",
+  "23c33306ec42943c",
+  "255692e1496baea1",
+  "298c54cfe0fe76c9",
+  "2b724811b05fd102",
+  "2c64c237d6e3369c",
+  "2ecaf059ffa6173e",
+  "303f0162acfabe2a",
+  "3108ef54899f65b0",
+  "310a787814839040",
+  "35d259600a45bd76",
+  "365f2b393ccf7381",
+  "39270af81ab9ba41",
+  "3db6850db9de0865",
+  "3dde740a0224a125",
+  "3ee33f81a0660523",
+  "3f580d51d66c1220",
+  "4054369406a38c70",
+  "455e7027de346030",
+  "46f649271a5718f8",
+  "4782a65ca5117f66",
+  "4939ada1ddd8a456",
+  "4d4c89e165c86523",
+  "50a11e1156192386",
+  "55bfbf78b0049c17",
+  "566a33cadb35210e",
+  "57604d5d22b5f93f",
+  "58253253ff3d6475",
+  "6132a1904c0be0aa",
+  "6286cb9834346f62",
+  "63b0f085fa49d9e1",
+  "64bdb9b38593d7b2",
+  "6518d2593415bb15",
+  "65b1a6cebef82442",
+  "66d92f5f4a477630",
+  "699542261a7789c5",
+  "6d30335fb44bf1e3",
+  "6d7eb806cba16e8a",
+  "719e4193cd106848",
+  "73eb9eb5124135b7",
+  "76c3b8720fbfcf19",
+  "7f5f1cd81b1b5825",
+  "7f8bbcfa7ac98f58",
+  "82f2e561c33bad7e",
+  "84e66022a379ca65",
+  "84efe0f138ca717a",
+  "872aa74a3944fb26",
+  "876c2921fa846647",
+  "896cad4e250e6e43",
+  "8b8cdbc0ed4fdac6",
+  "907a8b87383adb90",
+  "9208b51dda238bb2",
+  "948511549cda3bc3",
+  "9546b52d96fbe624",
+  "9561c4ba06431446",
+  "95f6be1b7293337d",
+  "960891ba2e7b7b9e",
+  "969f7e0e07fcac87",
+  "96a08e761e16307a",
+  "97c4329a1c907936",
+  "98e6e8d5e239a538",
+  "9a240044b6b24b70",
+  "9baee553f11f0803",
+  "9e6eb6d03475af37",
+  "9e86baa1384549ff",
+  "9f4fa3cc59221733",
+  "a30a1b7ad53a0862",
+  "a3ecff36b1c61128",
+  "a45596c1c15681d5",
+  "a580f4de21e73aa8",
+  "a8a0d36695de51f2",
+  "aa5b74a06f89f6cd",
+  "aad96e10254cc427",
+  "ad1e32542ede2332",
+  "af490f2c064eeaa5",
+  "b537a7b87b184184",
+  "b670b8eb512c8211",
+  "b79fb33a26e071c3",
+  "b7d625c7f9a91b77",
+  "b83eb34920571f32",
+  "b8558fcb4be63dfb",
+  "b885358d06c57a0d",
+  "b95acbc745d36425",
+  "bab0be91706fa3b1",
+  "bb92df3f9314a263",
+  "bd33d9149fa9fb9c",
+  "c36574bc8d59df32",
+  "c3ca7fc6085191df",
+  "c3ed629bebc5591e",
+  "c3ed89a43b912520",
+  "c68ec283bab153f0",
+  "c6a532033f5c37c1",
+  "c7ba183077770b3e",
+  "c80789746152e75a",
+  "c8db8f329622b828",
+  "c9537c7872880c64",
+  "ca0518c5cb36d991",
+  "ce9ac5f4d24dbeb0",
+  "ced6eb5dfd741964",
+  "d0fa5b895f1aacd8",
+  "d165784622c15119",
+  "d1b9d909cde5b263",
+  "d461446af8bc0da9",
+  "d4780f0e8cb2111a",
+  "d5a7658ab78bb12d",
+  "d5c45a46dba3e029",
+  "d8ed60b7b4adb201",
+  "d93faedf2a361ce3",
+  "d9d9c841bcb62ae0",
+  "db26c0eeafe1227b",
+  "db6146c2db3fdc99",
+  "dbc79e463c2a7bbe",
+  "df881068195eac8d",
+  "e1ae45ed0eb5aaeb",
+  "e2b1933053d39aac",
+  "e56fc5d492712fcc",
+  "e5ffa8d0dd2efbf8",
+  "e674bc897a194b37",
+  "e6905d9fc6d7929e",
+  "e6d6433ef35bafdd",
+  "efd30500968e7c64",
+  "f01ca721c933a280",
+  "f0a837bf3f1403a4",
+  "f3314c430aff568a",
+  "f5ec10928e0d3472",
+  "f621c32b4a962baa",
+  "f64aa34c588edeae",
+  "f89d0e9be1e76448",
+  "fa7b6c2698c1cc75",
+  "fa7e851837147c94",
+  "fb33f2149c407754",
+  "fdfecae15cfdc383"
  ]
 }

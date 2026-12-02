@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Collect open state concours from emploi-public.ma and write concours.json.
+"""Collect open state concours and write concours.json.
 
 Runs on GitHub Actions on a schedule. Read-only: only public listing pages.
-Strategy: paginate the full unfiltered list for each category, keep only
-"Annonce" cards, dedupe by detail URL, drop past deadlines at the end.
-(The exact-day datePicker filter stopped returning results on 2026-12-01.)
+Sources: emploi-public.ma (paginate the full unfiltered list per category;
+the exact-day datePicker filter stopped returning results on 2026-12-01)
+and recrutements.ma (added 2026-12-02 after .gov.ma sites started timing
+out from GitHub runners). Previous still-open entries are merged in, so a
+source outage never wipes the published list.
 """
+import hashlib
 import json
 import re
 import sys
@@ -51,6 +54,36 @@ DATE_RE = re.compile(r"(\d{1,2})\s+([A-Za-zÀ-ÿ]+)\s+(\d{4})")
 MAX_PAGES = 140
 MAX_REQUESTS = 4000
 
+# --- recrutements.ma fallback source -------------------------------------
+# Since 2026-11-30 the .gov.ma sites (emploi-public, men.gov.ma, finances,
+# enssup) time out from GitHub Actions runners (foreign datacenter IPs),
+# so the robot also collects current concours from recrutements.ma, which
+# republishes the official notices with deadlines. Articles are enumerated
+# via the sitemap; already-seen article URLs are remembered by hash in
+# concours.json ("seen_articles") so each run only fetches new articles
+# plus a refresh of the currently-open ones.
+RM_SITEMAP = "https://www.recrutements.ma/sitemap.xml"
+RM_MAX_FETCH = 160
+AR_MONTHS = {
+    "يناير": 1, "فبراير": 2, "مارس": 3, "أبريل": 4, "ابريل": 4, "ماي": 5,
+    "يونيو": 6, "يوليوز": 7, "غشت": 8, "شتنبر": 9, "أكتوبر": 10, "اكتوبر": 10,
+    "نونبر": 11, "دجنبر": 12, "جانفي": 1, "فيفري": 2, "أفريل": 4, "افريل": 4,
+    "جوان": 6, "جويلية": 7, "أوت": 8, "اوت": 8,
+}
+AR_DATE_RE = re.compile(
+    r"(\d{1,2})\s+(" + "|".join(sorted(AR_MONTHS, key=len, reverse=True)) + r")\s+(\d{4})")
+NUM_DATE_RE = re.compile(r"\b(\d{1,2})[/-](\d{1,2})[/-](\d{4})\b")
+RM_SKIP = ["نتائج", "لوائح", "الانتقاء", "المقبولين", "المدعوين", "استدعاء",
+           "résultats", "resultats", "listes", "présélection", "preselection",
+           "admis", "convocation"]
+RM_KEEP = ["مباراة", "توظيف", "concours", "recrutement"]
+DEADLINE_KW = ["آخر أجل", "اخر اجل", "آخر موعد", "date limite", "au plus tard",
+               "إلى غاية", "قبل تاريخ", "dernier délai", "dernier delai",
+               "limite de dépôt", "se clôturent", "clôture des candidatures",
+               "يغلق باب الترشيح", "آخر أجل للترشيح"]
+EXAM_KW = ["تجرى المباراة", "تنظم المباراة", "تاريخ المباراة", "إجراء المباراة",
+           "الاختبار الكتابي", "aura lieu", "date du concours", "épreuve écrite"]
+
 
 def fr_date_to_iso(text):
     m = DATE_RE.search(text or "")
@@ -68,6 +101,143 @@ def fr_date_to_iso(text):
 
 def clean(s):
     return re.sub(r"\s+", " ", (s or "")).strip()
+
+
+def any_date_to_iso(text):
+    """First parseable date (Arabic / French / numeric) in text, as ISO."""
+    if not text:
+        return ""
+    m = AR_DATE_RE.search(text)
+    if m:
+        try:
+            return date(int(m.group(3)), AR_MONTHS[m.group(2)],
+                        int(m.group(1))).isoformat()
+        except ValueError:
+            pass
+    iso = fr_date_to_iso(text)
+    if iso:
+        return iso
+    m = NUM_DATE_RE.search(text)
+    if m:
+        try:
+            return date(int(m.group(3)), int(m.group(2)),
+                        int(m.group(1))).isoformat()
+        except ValueError:
+            pass
+    return ""
+
+
+def find_date_near(text, keywords, before=140, after=180):
+    """Date appearing in a window around any of the keywords."""
+    low = text.lower()
+    for kw in keywords:
+        start = 0
+        while True:
+            i = low.find(kw.lower(), start)
+            if i < 0:
+                break
+            iso = any_date_to_iso(text[max(0, i - before): i + after])
+            if iso:
+                return iso
+            start = i + len(kw)
+    return ""
+
+
+def parse_rm_article(html, url, today_iso, horizon_iso):
+    """Parse one recrutements.ma article into a concours entry, or None."""
+    soup = BeautifulSoup(html, "html.parser")
+    title = ""
+    if soup.title:
+        title = clean(soup.title.get_text(" "))
+    title = re.split(r"\s*[|\-–]\s*Recrutements\.ma", title)[0].strip()
+    if not title:
+        return None
+    low = title.lower()
+    if any(k in low for k in RM_SKIP):
+        return None
+    if not any(k in low for k in RM_KEEP):
+        return None
+    text = clean(soup.get_text(" "))
+    deadline = find_date_near(text, DEADLINE_KW)
+    if not deadline or deadline < today_iso or deadline > horizon_iso:
+        return None
+    exam = find_date_near(text, EXAM_KW)
+    if exam and (exam < today_iso or exam > horizon_iso or exam == deadline):
+        exam = ""
+    posts = ""
+    m = re.search(r"(\d[\d\s]*)\s*(?:منصب|مناصب|postes?)", title)
+    if not m:
+        m = re.search(r"عدد المناصب[^0-9]{0,60}?(\d+)", text)
+    if m:
+        posts = re.sub(r"\s+", "", m.group(1))
+    org = ""
+    if ":" in title:
+        left = clean(title.split(":", 1)[0])
+        if 3 <= len(left) <= 60:
+            org = left
+    slug = hashlib.md5(url.encode("utf-8")).hexdigest()[:16]
+    return {
+        "id": "rm-" + slug,
+        "title": title[:140],
+        "org": org,
+        "deadline": deadline,
+        "exam": exam,
+        "note": f"{posts} منصب" if posts else "",
+        "apply": url,
+    }
+
+
+def collect_recrutements(session, prev_concours, seen_hashes, today):
+    """Collect open concours from recrutements.ma.
+
+    Returns (entries, seen_hashes, requests_made). Currently-open entries
+    from the previous run are refreshed first; then unseen sitemap URLs,
+    keyword-looking slugs first. Everything fetched is marked seen.
+    """
+    today_iso = today.isoformat()
+    horizon_iso = (today + timedelta(days=400)).isoformat()
+    try:
+        r = session.get(RM_SITEMAP, timeout=30)
+        r.raise_for_status()
+        urls = re.findall(r"<loc>(.*?)</loc>", r.text)
+    except requests.RequestException as e:
+        print(f"recrutements sitemap failed: {e}", file=sys.stderr)
+        return [], seen_hashes, 0
+
+    def h(u):
+        return hashlib.md5(u.encode("utf-8")).hexdigest()[:16]
+
+    refresh = [c["apply"] for c in prev_concours
+               if c.get("id", "").startswith("rm-")
+               and c.get("deadline", "") >= today_iso and c.get("apply")]
+    unseen = [u for u in urls if h(u) not in seen_hashes]
+
+    def prio(u):
+        lu = u.lower()
+        hot = any(k in lu for k in ("2026", "2027", "concours", "recrutement",
+                                    "مباراة", "توظيف"))
+        return 0 if hot else 1
+
+    unseen.sort(key=prio)
+    fetch_list = list(dict.fromkeys(refresh + unseen))[:RM_MAX_FETCH]
+    entries = {}
+    made = 0
+    for url in fetch_list:
+        try:
+            r = session.get(url, timeout=30)
+            r.raise_for_status()
+        except requests.RequestException as e:
+            print(f"rm fetch failed {url}: {e}", file=sys.stderr)
+            seen_hashes.add(h(url))
+            continue
+        made += 1
+        seen_hashes.add(h(url))
+        entry = parse_rm_article(r.text, url, today_iso, horizon_iso)
+        if entry:
+            entries[entry["id"]] = entry
+        time.sleep(0.3)
+    print(f"recrutements.ma: {len(entries)} open concours from {made} articles")
+    return list(entries.values()), seen_hashes, made
 
 
 def parse_page(html):
@@ -232,6 +402,7 @@ def main():
     prev_news = []
     prev_seen_sources = set()
     prev_concours = []
+    prev_seen_articles = set()
     try:
         with open("concours.json", encoding="utf-8") as f:
             prev = json.load(f)
@@ -239,16 +410,26 @@ def main():
         prev_urls = {c.get("apply", "") for c in prev_concours}
         prev_news = prev.get("news", []) or []
         prev_seen_sources = set(prev.get("sources_seen", []) or [])
+        prev_seen_articles = set(prev.get("seen_articles", []) or [])
     except Exception:
         pass
-    # Never wipe the published list: if this run collected nothing (site
-    # unreachable or filter changed again), keep the previous still-open
-    # concours instead of publishing an empty list.
+    # Second source: recrutements.ma (reachable when .gov.ma is not).
+    rm_entries, seen_articles, rm_requests = collect_recrutements(
+        session, prev_concours, set(prev_seen_articles), today)
+    requests_made += rm_requests
+    # Merge: previous still-open entries survive a source outage; fresh
+    # entries (either source) replace them by id / apply URL.
+    merged = {}
+    for c in prev_concours:
+        if not c.get("deadline") or c["deadline"] >= today_iso:
+            merged[c.get("id") or c.get("apply", "")] = c
+    for c in concours + rm_entries:
+        merged[c.get("id") or c.get("apply", "")] = c
+    concours = sorted(merged.values(),
+                      key=lambda c: (c.get("deadline") or "9999-12-31",
+                                     c.get("title", "")))
     if not concours and prev_concours:
-        concours = [c for c in prev_concours
-                    if not c.get("deadline") or c["deadline"] >= today_iso]
-        print(f"WARNING: collected 0 concours; kept {len(concours)} previous "
-              f"still-open items", file=sys.stderr)
+        print("WARNING: no open concours after merge", file=sys.stderr)
     news = []
     if prev_urls:
         for c in concours:
@@ -279,7 +460,8 @@ def main():
     news = (news + prev_news)[:40]
 
     out = {"concours": concours, "news": news, "updated": today_iso,
-           "sources_seen": sorted(seen_sources)}
+           "sources_seen": sorted(seen_sources),
+           "seen_articles": sorted(seen_articles)}
     with open("concours.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(f"wrote {len(concours)} open concours, {len(news)} news items from {requests_made} requests")
