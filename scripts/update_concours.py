@@ -62,8 +62,12 @@ MAX_REQUESTS = 4000
 # via the sitemap; already-seen article URLs are remembered by hash in
 # concours.json ("seen_articles") so each run only fetches new articles
 # plus a refresh of the currently-open ones.
-RM_SITEMAP = "https://www.recrutements.ma/sitemap.xml"
-RM_MAX_FETCH = 160
+# Aggregator sources: (label, sitemap url, max sub-sitemaps, id prefix, cap)
+AGG_SOURCES = [
+    ("recrutements.ma", "https://www.recrutements.ma/sitemap.xml", 1, "rm-", 160),
+    ("alwadifa-mag.com", "https://www.alwadifa-mag.com/sitemap.xml", 8, "wm-", 120),
+    ("alwadifa-maroc.com", "https://alwadifa-maroc.com/sitemap.xml", 3, "wa-", 120),
+]
 AR_MONTHS = {
     "يناير": 1, "فبراير": 2, "مارس": 3, "أبريل": 4, "ابريل": 4, "ماي": 5,
     "يونيو": 6, "يوليوز": 7, "غشت": 8, "شتنبر": 9, "أكتوبر": 10, "اكتوبر": 10,
@@ -80,7 +84,8 @@ RM_KEEP = ["مباراة", "توظيف", "concours", "recrutement"]
 DEADLINE_KW = ["آخر أجل", "اخر اجل", "آخر موعد", "date limite", "au plus tard",
                "إلى غاية", "قبل تاريخ", "dernier délai", "dernier delai",
                "limite de dépôt", "se clôturent", "clôture des candidatures",
-               "يغلق باب الترشيح", "آخر أجل للترشيح"]
+               "يغلق باب الترشيح", "آخر أجل للترشيح", "délai de dépôt",
+               "delai de depot", "délai de depot", "آخر أجل لإيداع"]
 EXAM_KW = ["تجرى المباراة", "تنظم المباراة", "تاريخ المباراة", "إجراء المباراة",
            "الاختبار الكتابي", "aura lieu", "date du concours", "épreuve écrite"]
 
@@ -143,8 +148,8 @@ def find_date_near(text, keywords, before=140, after=180):
     return ""
 
 
-def parse_rm_article(html, url, today_iso, horizon_iso):
-    """Parse one recrutements.ma article into a concours entry, or None."""
+def parse_rm_article(html, url, today_iso, horizon_iso, prefix="rm-"):
+    """Parse one aggregator article into a concours entry, or None."""
     soup = BeautifulSoup(html, "html.parser")
     title = ""
     if soup.title:
@@ -167,6 +172,10 @@ def parse_rm_article(html, url, today_iso, horizon_iso):
     posts = ""
     m = re.search(r"(\d[\d\s]*)\s*(?:منصب|مناصب|postes?)", title)
     if not m:
+        m = re.search(r"توظيف\s+(\d{1,5})\b", title)
+        if m and 2024 <= int(m.group(1)) <= 2029:
+            m = None
+    if not m:
         m = re.search(r"عدد المناصب[^0-9]{0,60}?(\d+)", text)
     if m:
         posts = re.sub(r"\s+", "", m.group(1))
@@ -177,7 +186,7 @@ def parse_rm_article(html, url, today_iso, horizon_iso):
             org = left
     slug = hashlib.md5(url.encode("utf-8")).hexdigest()[:16]
     return {
-        "id": "rm-" + slug,
+        "id": prefix + slug,
         "title": title[:140],
         "org": org,
         "deadline": deadline,
@@ -187,28 +196,46 @@ def parse_rm_article(html, url, today_iso, horizon_iso):
     }
 
 
-def collect_recrutements(session, prev_concours, seen_hashes, today):
-    """Collect open concours from recrutements.ma.
+def sitemap_urls(session, index_url, max_sub=8):
+    """Article URLs from a sitemap, following one level of sitemap index."""
+    try:
+        r = session.get(index_url, timeout=30)
+        r.raise_for_status()
+    except requests.RequestException as e:
+        print(f"sitemap failed {index_url}: {e}", file=sys.stderr)
+        return []
+    locs = re.findall(r"<loc>(.*?)</loc>", r.text)
+    subs = [u for u in locs
+            if u.rstrip("/").endswith(".xml") or "sitemap" in u.split("/")[-1]]
+    if not subs:
+        return locs
+    urls = []
+    for sub in subs[:max_sub]:
+        try:
+            r = session.get(sub, timeout=30)
+            r.raise_for_status()
+            urls += re.findall(r"<loc>(.*?)</loc>", r.text)
+        except requests.RequestException as e:
+            print(f"sitemap failed {sub}: {e}", file=sys.stderr)
+    return urls
 
-    Returns (entries, seen_hashes, requests_made). Currently-open entries
-    from the previous run are refreshed first; then unseen sitemap URLs,
-    keyword-looking slugs first. Everything fetched is marked seen.
+
+def collect_articles(session, urls, prefix, prev_concours, seen_hashes,
+                     today, cap, label):
+    """Collect open concours from one aggregator's article URLs.
+
+    Currently-open entries from the previous run are refreshed first; then
+    unseen URLs, keyword-looking slugs first. Everything fetched is marked
+    seen. Returns (entries, seen_hashes, requests_made).
     """
     today_iso = today.isoformat()
     horizon_iso = (today + timedelta(days=400)).isoformat()
-    try:
-        r = session.get(RM_SITEMAP, timeout=30)
-        r.raise_for_status()
-        urls = re.findall(r"<loc>(.*?)</loc>", r.text)
-    except requests.RequestException as e:
-        print(f"recrutements sitemap failed: {e}", file=sys.stderr)
-        return [], seen_hashes, 0
 
     def h(u):
         return hashlib.md5(u.encode("utf-8")).hexdigest()[:16]
 
     refresh = [c["apply"] for c in prev_concours
-               if c.get("id", "").startswith("rm-")
+               if c.get("id", "").startswith(prefix)
                and c.get("deadline", "") >= today_iso and c.get("apply")]
     unseen = [u for u in urls if h(u) not in seen_hashes]
 
@@ -219,7 +246,7 @@ def collect_recrutements(session, prev_concours, seen_hashes, today):
         return 0 if hot else 1
 
     unseen.sort(key=prio)
-    fetch_list = list(dict.fromkeys(refresh + unseen))[:RM_MAX_FETCH]
+    fetch_list = list(dict.fromkeys(refresh + unseen))[:cap]
     entries = {}
     made = 0
     for url in fetch_list:
@@ -227,17 +254,27 @@ def collect_recrutements(session, prev_concours, seen_hashes, today):
             r = session.get(url, timeout=30)
             r.raise_for_status()
         except requests.RequestException as e:
-            print(f"rm fetch failed {url}: {e}", file=sys.stderr)
+            print(f"fetch failed {url}: {e}", file=sys.stderr)
             seen_hashes.add(h(url))
             continue
         made += 1
         seen_hashes.add(h(url))
-        entry = parse_rm_article(r.text, url, today_iso, horizon_iso)
+        entry = parse_rm_article(r.text, url, today_iso, horizon_iso, prefix)
         if entry:
             entries[entry["id"]] = entry
         time.sleep(0.3)
-    print(f"recrutements.ma: {len(entries)} open concours from {made} articles")
+    print(f"{label}: {len(entries)} open concours from {made} articles")
     return list(entries.values()), seen_hashes, made
+
+
+def core_title(t):
+    """Normalized title core for cross-source duplicate detection."""
+    t = (t or "").lower()
+    t = re.sub(r"[^a-z0-9\u0600-\u06FF ]+", " ", t)
+    for w in ["concours", "recrutement", "مباراة", "توظيف", "avis",
+              "2025", "2026", "2027"]:
+        t = t.replace(w, " ")
+    return re.sub(r"\s+", " ", t).strip()[:40]
 
 
 def parse_page(html):
@@ -413,19 +450,36 @@ def main():
         prev_seen_articles = set(prev.get("seen_articles", []) or [])
     except Exception:
         pass
-    # Second source: recrutements.ma (reachable when .gov.ma is not).
-    rm_entries, seen_articles, rm_requests = collect_recrutements(
-        session, prev_concours, set(prev_seen_articles), today)
-    requests_made += rm_requests
-    # Merge: previous still-open entries survive a source outage; fresh
-    # entries (either source) replace them by id / apply URL.
+    # Aggregator sources (reachable when .gov.ma is not).
+    agg_entries = []
+    seen_articles = set(prev_seen_articles)
+    for label, sm_url, max_sub, prefix, cap in AGG_SOURCES:
+        urls = sitemap_urls(session, sm_url, max_sub)
+        entries, seen_articles, made = collect_articles(
+            session, urls, prefix, prev_concours, seen_articles, today,
+            cap, label)
+        agg_entries += entries
+        requests_made += made
+    # Merge: fresh entries first, then previous still-open ones survive a
+    # source outage. Cross-source duplicates (same deadline + same title
+    # core) are dropped, keeping the first source's entry.
     merged = {}
-    for c in prev_concours:
-        if not c.get("deadline") or c["deadline"] >= today_iso:
-            merged[c.get("id") or c.get("apply", "")] = c
-    for c in concours + rm_entries:
+    for c in concours + agg_entries:
         merged[c.get("id") or c.get("apply", "")] = c
-    concours = sorted(merged.values(),
+    for c in prev_concours:
+        key = c.get("id") or c.get("apply", "")
+        if key not in merged and (not c.get("deadline")
+                                  or c["deadline"] >= today_iso):
+            merged[key] = c
+    seen_keys = set()
+    deduped = []
+    for c in merged.values():
+        k = (c.get("deadline", ""), core_title(c.get("title", "")))
+        if c.get("deadline") and k in seen_keys:
+            continue
+        seen_keys.add(k)
+        deduped.append(c)
+    concours = sorted(deduped,
                       key=lambda c: (c.get("deadline") or "9999-12-31",
                                      c.get("title", "")))
     if not concours and prev_concours:

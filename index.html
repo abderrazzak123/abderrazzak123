@@ -5,13 +5,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>My Concours — كونكوراتي | مباريات التوظيف في المغرب</title>
-<meta name="description" content="كونكوراتي (My Concours): تطبيق مجاني لتتبع مباريات التوظيف العمومية في المغرب — جميع الكونكورات المفتوحة، آخر الآجال، الترشيح المباشر، وعروض شغل القطاع الخاص.">
+<title>Mes Concours — Concours de recrutement au Maroc</title>
+<meta name="description" content="Mes Concours: تطبيق مجاني لتتبع مباريات التوظيف العمومية في المغرب — جميع المباريات المفتوحة، آخر الآجال، الترشيح المباشر، وعروض شغل القطاع الخاص.">
 <meta name="keywords" content="كونكوراتي, My Concours, مباريات التوظيف, كونكورات المغرب, الوظيفة العمومية, concours Maroc, emploi public">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://abderrazzak123.github.io/abderrazzak123/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="كونكوراتي — My Concours">
+<meta property="og:title" content="Mes Concours">
 <meta property="og:description" content="جميع مباريات التوظيف المفتوحة في المغرب في مكان واحد، مع الترشيح المباشر وعروض الشغل.">
 <meta property="og:url" content="https://abderrazzak123.github.io/abderrazzak123/">
 <meta property="og:image" content="https://abderrazzak123.github.io/abderrazzak123/icon-512.png">
@@ -23,20 +23,20 @@
 :root{
   --bg:#e9edf6; --accent:#0071e3; --accent2:#5e5ce6; --amber:#f5a623;
   --text:#1c1c1e; --muted:#6e6e73; --glass:rgba(255,255,255,.55);
-  --glass-strong:rgba(255,255,255,.75); --border:rgba(255,255,255,.65);
-  --shadow:0 8px 32px rgba(28,28,60,.12); --radius:28px;
-  --edge:inset 0 1px 0 rgba(255,255,255,.65), inset 0 -1px 0 rgba(255,255,255,.15), inset 1px 0 0 rgba(255,255,255,.25);
+  --glass-strong:rgba(255,255,255,.72); --border:rgba(255,255,255,.8);
+  --shadow:0 10px 36px rgba(28,28,60,.10); --radius:28px;
+  --edge:inset 0 1.5px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.25), inset 1px 0 0 rgba(255,255,255,.4), inset -1px 0 0 rgba(255,255,255,.2);
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){ --bg:#101018; --text:#f2f2f7; --muted:#a1a1aa;
-    --glass:rgba(40,40,55,.5); --glass-strong:rgba(45,45,62,.7);
-    --border:rgba(255,255,255,.14); --shadow:0 8px 32px rgba(0,0,0,.45);
-    --edge:inset 0 1px 0 rgba(255,255,255,.22), inset 0 -1px 0 rgba(255,255,255,.05), inset 1px 0 0 rgba(255,255,255,.08); }
+    --glass:rgba(40,40,55,.48); --glass-strong:rgba(45,45,62,.66);
+    --border:rgba(255,255,255,.24); --shadow:0 10px 36px rgba(0,0,0,.28);
+    --edge:inset 0 1.5px 0 rgba(255,255,255,.4), inset 0 -1px 0 rgba(255,255,255,.1), inset 1px 0 0 rgba(255,255,255,.16), inset -1px 0 0 rgba(255,255,255,.08); }
 }
 :root[data-theme="dark"]{ --bg:#101018; --text:#f2f2f7; --muted:#a1a1aa;
-  --glass:rgba(40,40,55,.5); --glass-strong:rgba(45,45,62,.7);
-  --border:rgba(255,255,255,.14); --shadow:0 8px 32px rgba(0,0,0,.45);
-  --edge:inset 0 1px 0 rgba(255,255,255,.22), inset 0 -1px 0 rgba(255,255,255,.05), inset 1px 0 0 rgba(255,255,255,.08); }
+  --glass:rgba(40,40,55,.48); --glass-strong:rgba(45,45,62,.66);
+  --border:rgba(255,255,255,.24); --shadow:0 10px 36px rgba(0,0,0,.28);
+  --edge:inset 0 1.5px 0 rgba(255,255,255,.4), inset 0 -1px 0 rgba(255,255,255,.1), inset 1px 0 0 rgba(255,255,255,.16), inset -1px 0 0 rgba(255,255,255,.08); }
 *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
 html,body{overscroll-behavior-y:none}
 html,body{margin:0;padding:0}
@@ -53,7 +53,7 @@ body{
 header{
   position:fixed; top:0; left:0; right:0; z-index:20; display:flex; align-items:center; gap:10px; justify-content:space-between;
   padding:calc(env(safe-area-inset-top,0px) + 12px) 16px 10px;
-  backdrop-filter:blur(26px) saturate(200%); -webkit-backdrop-filter:blur(26px) saturate(200%);
+  backdrop-filter:blur(32px) saturate(230%) brightness(1.05); -webkit-backdrop-filter:blur(32px) saturate(230%) brightness(1.05);
   background:var(--glass); border-bottom:1px solid var(--border);
   box-shadow:inset 0 -1px 0 rgba(255,255,255,.25);
 }
@@ -85,8 +85,8 @@ main{padding:calc(env(safe-area-inset-top,0px) + 84px) 14px 120px; max-width:640
 @keyframes fade{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
 .card{
   background:var(--glass); border:1px solid var(--border); border-radius:var(--radius);
-  background-image:linear-gradient(160deg, rgba(255,255,255,.22), rgba(255,255,255,0) 55%);
-  backdrop-filter:blur(26px) saturate(200%); -webkit-backdrop-filter:blur(26px) saturate(200%);
+  background-image:linear-gradient(165deg, rgba(255,255,255,.38), rgba(255,255,255,0) 45%, rgba(255,255,255,.14) 100%);
+  backdrop-filter:blur(32px) saturate(230%) brightness(1.05); -webkit-backdrop-filter:blur(32px) saturate(230%) brightness(1.05);
   box-shadow:var(--shadow), var(--edge); padding:18px; margin-bottom:14px;
 }
 .hero{background:linear-gradient(135deg, color-mix(in srgb, var(--accent) 88%, transparent), color-mix(in srgb, var(--accent2) 88%, transparent)); color:#fff; border:none}
@@ -128,8 +128,8 @@ nav.bottom{
   bottom:calc(env(safe-area-inset-bottom,0px) + 12px); z-index:30;
   display:flex; gap:4px; padding:6px; border-radius:999px;
   background:var(--glass-strong); border:1px solid var(--border);
-  background-image:linear-gradient(180deg, rgba(255,255,255,.20), rgba(255,255,255,0) 60%);
-  backdrop-filter:blur(26px) saturate(200%); -webkit-backdrop-filter:blur(26px) saturate(200%);
+  background-image:linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,0) 55%, rgba(255,255,255,.1) 100%);
+  backdrop-filter:blur(32px) saturate(230%) brightness(1.05); -webkit-backdrop-filter:blur(32px) saturate(230%) brightness(1.05);
   box-shadow:var(--shadow), var(--edge); width:min(92vw, 440px); justify-content:space-between;
 }
 header, nav.bottom, .btn, .stories, .sec-title{-webkit-touch-callout:none; user-select:none; -webkit-user-select:none}
@@ -144,7 +144,7 @@ nav.bottom button.active{background:var(--accent); color:#fff}
   background:var(--glass-strong); border:1px solid var(--border); color:var(--text);
   padding:9px 18px; border-radius:999px; font-size:13.5px; font-weight:600; z-index:50;
   opacity:0; pointer-events:none; transition:all .25s ease; box-shadow:var(--shadow);
-  backdrop-filter:blur(22px) saturate(180%); -webkit-backdrop-filter:blur(22px) saturate(180%);
+  backdrop-filter:blur(28px) saturate(220%) brightness(1.05); -webkit-backdrop-filter:blur(28px) saturate(220%) brightness(1.05);
 }
 .toast.show{opacity:1; transform:translateX(-50%) translateY(0)}
 .avatar-btn{
@@ -172,7 +172,7 @@ nav.bottom button.active{background:var(--accent); color:#fff}
 .linkrows a:last-child{border-bottom:none}
 #loginOverlay{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;background:var(--bg,#e9edf6)}
 #loginOverlay.show{display:flex}
-.login-card{width:100%;max-width:380px;background:var(--glass);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid var(--border);border-radius:28px;box-shadow:var(--shadow);padding:26px 22px;text-align:center}
+.login-card{width:100%;max-width:380px;background:var(--glass);backdrop-filter:blur(28px) saturate(220%) brightness(1.05);-webkit-backdrop-filter:blur(28px) saturate(220%) brightness(1.05);border:1px solid var(--border);border-radius:28px;box-shadow:var(--shadow);padding:26px 22px;text-align:center}
 .login-card h2{margin:6px 0 4px;font-size:22px}
 .login-card .sub{color:var(--muted);font-size:13.5px;margin:0 0 18px}
 .login-card .field{text-align:right}
@@ -201,7 +201,7 @@ nav.bottom button.active{background:var(--accent); color:#fff}
 .news-img{width:100%;height:150px;object-fit:cover;border-radius:16px;margin-bottom:10px;display:block}
 .news-video{width:100%;aspect-ratio:16/9;border:none;border-radius:16px;margin-bottom:10px;display:block}
 .brand{position:absolute;left:50%;transform:translateX(-50%);font-family:'Pacifico',cursive;font-size:30px;line-height:1;font-weight:400;pointer-events:none}
-.install-bar{position:fixed;left:14px;right:14px;bottom:96px;z-index:60;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:20px;background:var(--glass,rgba(255,255,255,.72));backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);box-shadow:0 10px 30px rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.5)}
+.install-bar{position:fixed;left:14px;right:14px;bottom:96px;z-index:60;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:20px;background:var(--glass,rgba(255,255,255,.72));backdrop-filter:blur(28px) saturate(220%) brightness(1.05);-webkit-backdrop-filter:blur(28px) saturate(220%) brightness(1.05);box-shadow:0 10px 30px rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.5)}
 .install-bar.hide{display:none}
 .install-bar img{width:44px;height:44px;border-radius:12px}
 .install-bar .ib-name{flex:1;font-weight:800;font-size:15px;line-height:1.2}
@@ -241,7 +241,7 @@ main.zoom-l{zoom:1.08}
 </div>
 <div id="loginOverlay">
   <div class="login-card">
-    <h2>كونكوراتي</h2>
+    <h2>Mes Concours</h2>
     <p class="sub" data-i18n="login_sub">سجل الدخول لاستعمال التطبيق وحفظ ملفاتك في حسابك</p>
     <button class="gbtn" id="googleBtn" data-i18n="google_btn">تسجيل الدخول عبر Google</button>
     <div class="divider" data-i18n="or_email">أو بالبريد الإلكتروني</div>
@@ -268,7 +268,7 @@ main.zoom-l{zoom:1.08}
   <section class="section active" id="tab-home">
     <div class="stories" id="storiesRow"></div>
     <div id="hero"></div>
-    <h3 class="sec-title" data-i18n="latest_concours">أحدث الكونكورات</h3>
+    <h3 class="sec-title" data-i18n="latest_concours">أحدث المباريات</h3>
     <div id="homeConcours"></div>
     <h3 class="sec-title" data-i18n="latest_news">آخر المستجدات</h3>
     <div class="card" id="homeNews"></div>
@@ -447,7 +447,7 @@ const I18N = {
     login_sub:"سجل الدخول لاستعمال التطبيق وحفظ ملفاتك في حسابك", google_btn:"تسجيل الدخول عبر Google",
     or_email:"أو بالبريد الإلكتروني", email:"البريد الإلكتروني", password:"كلمة السر", login_btn:"دخول",
     signup_btn:"إنشاء الحساب", toggle_signup:"ليس لديك حساب؟ أنشئ حسابا جديدا", toggle_login:"لديك حساب؟ سجل الدخول",
-    app_sub:"كونكوراتي — تتبع المباريات والمستجدات", pull_refresh:"اسحب للتحديث…",
+    app_sub:"Mes Concours — تتبع المباريات والمستجدات", pull_refresh:"اسحب للتحديث…",
     latest_news:"آخر المستجدات", tab_home:"الرئيسية", tab_concours:"المباريات", tab_jobs:"المناصب", tab_news:"المستجدات",
     portal_ep:"بوابة التشغيل العمومي", portal_ep_desc:"جميع مباريات الدولة والمناصب المفتوحة في مكان واحد.",
     portal_fin:"بوابة وزارة المالية", portal_fin_desc:"مباريات الجمارك والخزينة والضرائب.", open_portal:"فتح البوابة الرسمية",
@@ -464,7 +464,7 @@ const I18N = {
     sign_out:"تسجيل الخروج", sync_note:"تحفظ المعلومات في حسابك وتتزامن بين الأجهزة",
     days_left:"متبقٍّ {n} يوم", last_day:"اليوم آخر أجل", expired:"انتهى الأجل", waiting:"في الانتظار",
     apply_official:"الترشيح عبر البوابة الرسمية", apply_paper:"الترشيح ورقي — لا بوابة إلكترونية",
-    share:"مشاركة", link_copied:"✓ تم نسخ الرابط", latest_concours:"أحدث الكونكورات",
+    share:"مشاركة", link_copied:"✓ تم نسخ الرابط", latest_concours:"أحدث المباريات",
     next_deadline:"أقرب آخر أجل", no_open:"لا مباراة مفتوحة حاليا", pull_hint:"اسحب للتحديث لجلب آخر المستجدات",
     deadline_lbl:"آخر أجل: ", exam_lbl:"الكتابي: ", no_concours:"لا مباريات حاليا", no_news:"لا مستجدات حاليا",
     official_source:"المصدر الرسمي", updated_lbl:"آخر تحديث للبيانات: ", view_offer:"عرض الإعلان",
@@ -591,7 +591,7 @@ function renderHomeConcours(){
   const el = document.getElementById("homeConcours");
   if(!el) return;
   const open = DATA.concours.filter(c=>{const d=daysUntil(c.deadline); return d!==null && d>=0;})
-    .sort((a,b)=>daysUntil(a.deadline)-daysUntil(b.deadline)).slice(0,5);
+    .sort((a,b)=>daysUntil(a.deadline)-daysUntil(b.deadline));
   HOME_LIST = open;
   if(!open.length){ el.innerHTML = '<div class="card empty">'+t("no_open")+'</div>'; return; }
   el.innerHTML = open.map((c,i) =>
@@ -642,30 +642,35 @@ function newsHtml(items){
     + (n.link?'<a href="'+esc(n.link)+'" target="_blank" rel="noopener">'+t("official_source")+(LANG==="fr"?" →":" ←")+'</a>':'')+'</div>'
   ).join("");
 }
-const SITES = [
-  {ar:"التشغيل العمومي", fr:"Emploi public", url:"https://www.emploi-public.ma", mono:"EP", grad:"linear-gradient(135deg,#0b57d0,#4285f4)"},
-  {ar:"الولوج", fr:"Wolouj", url:"https://wolouj.men.gov.ma", mono:"W", grad:"linear-gradient(135deg,#188038,#34a853)"},
-  {ar:"الجامعات", fr:"Universités", url:"https://recrutement.enssup.gov.ma", mono:"U", grad:"linear-gradient(135deg,#7b1fa2,#ba68c8)"},
-  {ar:"الباك الحر", fr:"Bac libre", url:"https://candidaturesbac.men.gov.ma", mono:"B", grad:"linear-gradient(135deg,#e37400,#f9ab00)"},
-  {ar:"المالية", fr:"Finances", url:"https://e-recrutement.finances.gov.ma", mono:"F", grad:"linear-gradient(135deg,#0d7377,#14a085)"},
-  {ar:"ReKrute", fr:"ReKrute", url:"https://www.rekrute.com", mono:"R", grad:"linear-gradient(135deg,#c2185b,#ec407a)"},
-  {ar:"Indeed", fr:"Indeed", url:"https://ma.indeed.com", mono:"IN", grad:"linear-gradient(135deg,#003a9b,#2557d6)"},
-  {ar:"Moncallcenter", fr:"Moncallcenter", url:"https://www.moncallcenter.ma", mono:"MC", grad:"linear-gradient(135deg,#5e35b1,#7e57c2)"},
-  {ar:"Stagiaires", fr:"Stagiaires", url:"https://www.stagiaires.ma", mono:"ST", grad:"linear-gradient(135deg,#00838f,#00acc1)"},
-  {ar:"MarEmploi", fr:"MarEmploi", url:"https://www.maremploi.ma", mono:"ME", grad:"linear-gradient(135deg,#ad1457,#d81b60)"},
-  {ar:"Emploi.ma", fr:"Emploi.ma", url:"https://www.emploi.ma", mono:"EM", grad:"linear-gradient(135deg,#283593,#3949ab)"}
-];
+const GRADS = ["linear-gradient(135deg,#0b57d0,#4285f4)","linear-gradient(135deg,#188038,#34a853)","linear-gradient(135deg,#7b1fa2,#ba68c8)","linear-gradient(135deg,#e37400,#f9ab00)","linear-gradient(135deg,#0d7377,#14a085)","linear-gradient(135deg,#c2185b,#ec407a)","linear-gradient(135deg,#003a9b,#2557d6)","linear-gradient(135deg,#5e35b1,#7e57c2)","linear-gradient(135deg,#00838f,#00acc1)","linear-gradient(135deg,#ad1457,#d81b60)","linear-gradient(135deg,#283593,#3949ab)"];
+function hashStr(s){ let h=0; s=String(s||""); for(let i=0;i<s.length;i++) h=(h*31+s.charCodeAt(i))>>>0; return h; }
 function renderStories(){
   const el = document.getElementById("storiesRow");
   if(!el) return;
-  el.innerHTML = SITES.map(s =>
-    '<a class="story" href="'+s.url+'" target="_blank" rel="noopener"><span class="ring"><span class="inner" style="background:'+s.grad+'">'+s.mono+'</span></span><span class="lbl">'+(LANG==="fr"?s.fr:s.ar)+'</span></a>'
-  ).join("");
+  // Story circles = latest concours announcements, newest first.
+  // Newness comes from the robot's news dates (when a concours was first seen).
+  const newsDate = {};
+  (DATA.news||[]).forEach(n=>{ if(n.link && !newsDate[n.link]) newsDate[n.link]=n.date; });
+  const open = DATA.concours.filter(c=>{const d=daysUntil(c.deadline); return d!==null && d>=0;});
+  open.sort((a,b)=>{
+    const da = newsDate[a.apply]||"", db = newsDate[b.apply]||"";
+    if(da!==db) return da<db?1:-1;
+    return daysUntil(a.deadline)-daysUntil(b.deadline);
+  });
+  const list = open.slice(0,15);
+  if(!list.length){ el.innerHTML=""; return; }
+  el.innerHTML = list.map(c => {
+    const src = (c.org||c.title||"").trim();
+    const mono = (src.replace(/[^A-Za-z\u0600-\u06FF]/g,"").slice(0,2).toUpperCase() || "؟");
+    const grad = GRADS[hashStr(c.title)%GRADS.length];
+    const lbl = src.slice(0,18);
+    return '<a class="story" href="'+esc(c.apply)+'" target="_blank" rel="noopener"><span class="ring"><span class="inner" style="background:'+grad+'">'+esc(mono)+'</span></span><span class="lbl">'+esc(lbl)+'</span></a>';
+  }).join("");
 }
 function renderNews(){
   const sorted = [...DATA.news].sort((a,b)=>new Date(b.date)-new Date(a.date));
   document.getElementById("newsList").innerHTML = newsHtml(sorted);
-  document.getElementById("homeNews").innerHTML = newsHtml(sorted.slice(0,5));
+  document.getElementById("homeNews").innerHTML = newsHtml(sorted);
   document.getElementById("updatedLine").textContent = DATA.updated ? t("updated_lbl")+fmtDate(DATA.updated) : "";
 }
 function renderAll(){ renderStories(); renderHero(); renderHomeConcours(); renderConcours(); renderNews(); renderJobs(); }
