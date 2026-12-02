@@ -231,6 +231,15 @@ main.zoom-l{zoom:1.08}
 .swatch{width:30px;height:30px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
 .swatch.on{border-color:var(--text);box-shadow:0 0 0 2px var(--bg), 0 0 0 4px var(--text)}
 @keyframes spin{to{transform:rotate(360deg)}}
+.post-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.post-avatar{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:13px;flex:0 0 auto;box-shadow:var(--edge)}
+.post-site{font-weight:700;font-size:14px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.post-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+.post-actions .act{border:0;background:rgba(127,140,180,.16);color:var(--text);border-radius:999px;padding:8px 14px;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;box-shadow:var(--edge)}
+.post-actions .act.like .ic{color:#b9bdc9;font-size:17px;line-height:1}
+.post-actions .act.like.on .ic{color:#e0245e}
+.post-actions .act.save.on{background:rgba(0,113,227,.18)}
+.news-kicker{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
 #loader{position:fixed; inset:0; z-index:200; background:var(--bg); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px; transition:opacity .4s ease}
 #loader.done{opacity:0; pointer-events:none}
 #loader img{width:92px; height:92px; border-radius:24px}
@@ -599,6 +608,36 @@ function shareBtn(i){ return '<button class="btn share-btn" onclick="shareConcou
 function shareBtnHero(){ return '<button class="btn share-btn" onclick="shareConcours(HERO_C)">'+SHARE_SVG+t("share")+'</button>'; }
 let HOME_LIST = [];
 function shareBtnHome(i){ return '<button class="btn share-btn" onclick="shareConcours(HOME_LIST['+i+'])">'+SHARE_SVG+t("share")+'</button>'; }
+function loadSet(key){ try{ return JSON.parse(localStorage.getItem(key)||"{}"); }catch(e){ return {}; } }
+function saveSet(key, obj){ try{ localStorage.setItem(key, JSON.stringify(obj)); }catch(e){} }
+let LIKES = loadSet("mc_likes"), SAVED = loadSet("mc_saved");
+function toggleLike(id, btn){
+  if(LIKES[id]) delete LIKES[id]; else LIKES[id]=1;
+  saveSet("mc_likes", LIKES);
+  btn.classList.toggle("on", !!LIKES[id]);
+  btn.querySelector(".cnt").textContent = LIKES[id] ? "1" : "";
+}
+function toggleSave(id, btn){
+  if(SAVED[id]) delete SAVED[id]; else SAVED[id]=1;
+  saveSet("mc_saved", SAVED);
+  btn.classList.toggle("on", !!SAVED[id]);
+}
+function postCard(c, shareCall){
+  const s = SITES[siteOf(c)];
+  const grad = GRADS[hashStr(s.name)%GRADS.length];
+  const liked = !!LIKES[c.id], saved = !!SAVED[c.id];
+  return '<div class="card concours post">'
+    + '<div class="post-head"><span class="post-avatar" style="background:'+grad+'">'+esc(s.mono)+'</span>'
+    + '<span class="post-site">'+esc(s.name)+'</span>'+chipFor(c)+'</div>'
+    + '<h4>'+esc(c.title)+'</h4><div class="org">'+esc(c.org)+'</div>'
+    + '<div class="dates">'+(c.deadline?t("deadline_lbl")+fmtDate(c.deadline):'')+(c.exam?'<br>'+t("exam_lbl")+fmtDate(c.exam):'')+'</div>'
+    + (c.note?'<div class="note">'+esc(c.note)+'</div>':'')
+    + '<div class="post-actions">'
+    + '<button class="act like'+(liked?' on':'')+'" onclick="toggleLike(\''+esc(c.id)+'\',this)"><span class="ic">♥</span><span class="cnt">'+(liked?'1':'')+'</span></button>'
+    + '<button class="act save'+(saved?' on':'')+'" onclick="toggleSave(\''+esc(c.id)+'\',this)"><span class="ic">🔖</span></button>'
+    + shareCall + applyBtn(c,false)
+    + '</div></div>';
+}
 function renderHomeConcours(){
   const el = document.getElementById("homeConcours");
   if(!el) return;
@@ -606,11 +645,7 @@ function renderHomeConcours(){
     .sort((a,b)=>daysUntil(a.deadline)-daysUntil(b.deadline));
   HOME_LIST = open;
   if(!open.length){ el.innerHTML = '<div class="card empty">'+t("no_open")+'</div>'; return; }
-  el.innerHTML = open.map((c,i) =>
-    '<div class="card concours"><h4>'+esc(c.title)+'</h4><div class="org">'+esc(c.org)+'</div>'
-    + '<div class="dates">'+chipFor(c)+(c.deadline?' &nbsp;'+t("deadline_lbl")+fmtDate(c.deadline):'')+(c.exam?'<br>'+t("exam_lbl")+fmtDate(c.exam):'')+'</div>'
-    + (c.note?'<div class="note">'+esc(c.note)+'</div>':'')+applyBtn(c,false)+shareBtnHome(i)+'</div>'
-  ).join("");
+  el.innerHTML = open.map((c,i) => postCard(c, shareBtnHome(i))).join("");
 }
 function renderHero(){
   const upcoming = DATA.concours.filter(c=>{const d=daysUntil(c.deadline); return d!==null && d>=0;})
@@ -645,23 +680,22 @@ function renderConcours(){
   SHARE_LIST = sorted;
   const chip = SITE_FILTER ? '<div class="site-chip"><span>'+esc(SITES[SITE_FILTER].name)+'</span><button onclick="clearSiteFilter()">✕</button></div>' : '';
   if(!sorted.length){ el.innerHTML = chip + '<div class="card empty">'+(q ? t("no_results") : t("no_concours"))+'</div>'; return; }
-  el.innerHTML = chip + sorted.map((c,i) =>
-    '<div class="card concours"><h4>'+esc(c.title)+'</h4><div class="org">'+esc(c.org)+'</div>'
-    + '<div class="dates">'+chipFor(c)+(c.deadline?' &nbsp;'+t("deadline_lbl")+fmtDate(c.deadline):'')+(c.exam?'<br>'+t("exam_lbl")+fmtDate(c.exam):'')+'</div>'
-    + (c.note?'<div class="note">'+esc(c.note)+'</div>':'')+applyBtn(c,false)+shareBtn(i)+'</div>'
-  ).join("");
+  el.innerHTML = chip + sorted.map((c,i) => postCard(c, shareBtn(i))).join("");
 }
 function newsHtml(items){
   if(!items.length) return '<div class="empty">'+t("no_news")+'</div>';
-  return items.map(n =>
-    '<div class="news-item">'
+  return items.map(n => {
+    let kicker = "";
+    try{ kicker = new URL(n.link||"").hostname.replace(/^www\./,""); }catch(e){}
+    return '<div class="news-item">'
+    + (kicker ? '<div class="news-kicker">'+esc(kicker)+'</div>' : '')
     + (n.video ? '<iframe class="news-video" src="'+esc(n.video)+'" allowfullscreen loading="lazy"></iframe>'
        : n.img ? '<img class="news-img" src="'+esc(n.img)+'" alt="" loading="lazy">'
        : '<div class="news-banner"><span>'+esc(n.title)+'</span></div>')
     + '<div class="date">'+fmtDate(n.date)+'</div>'+((n.video||n.img)?'<div class="t">'+esc(n.title)+'</div>':'')
     + '<div class="b">'+esc(n.body)+'</div>'
-    + (n.link?'<a href="'+esc(n.link)+'" target="_blank" rel="noopener">'+t("official_source")+(LANG==="fr"?" →":" ←")+'</a>':'')+'</div>'
-  ).join("");
+    + (n.link?'<a href="'+esc(n.link)+'" target="_blank" rel="noopener">'+t("official_source")+(LANG==="fr"?" →":" ←")+'</a>':'')+'</div>';
+  }).join("");
 }
 const GRADS = ["linear-gradient(135deg,#0b57d0,#4285f4)","linear-gradient(135deg,#188038,#34a853)","linear-gradient(135deg,#7b1fa2,#ba68c8)","linear-gradient(135deg,#e37400,#f9ab00)","linear-gradient(135deg,#0d7377,#14a085)","linear-gradient(135deg,#c2185b,#ec407a)","linear-gradient(135deg,#003a9b,#2557d6)","linear-gradient(135deg,#5e35b1,#7e57c2)","linear-gradient(135deg,#00838f,#00acc1)","linear-gradient(135deg,#ad1457,#d81b60)","linear-gradient(135deg,#283593,#3949ab)"];
 function hashStr(s){ let h=0; s=String(s||""); for(let i=0;i<s.length;i++) h=(h*31+s.charCodeAt(i))>>>0; return h; }
@@ -726,6 +760,7 @@ function renderNews(){
 }
 function hideLoader(){ const l=document.getElementById("loader"); if(l && !l.classList.contains("done")){ l.classList.add("done"); setTimeout(()=>l.remove(),450); } }
 setTimeout(hideLoader, 4000);
+setInterval(()=>{ if(!document.hidden) refresh(false); }, 600000);
 function renderAll(){ renderStories(); renderHero(); renderHomeConcours(); renderConcours(); renderNews(); renderJobs(); }
 function renderJobs(){
   const el = document.getElementById("jobsList");
