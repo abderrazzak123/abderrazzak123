@@ -482,6 +482,45 @@ def main():
     concours = sorted(deduped,
                       key=lambda c: (c.get("deadline") or "9999-12-31",
                                      c.get("title", "")))
+    # Carry title/org translations forward from the previous run (keyed by
+    # apply link), then best-effort translate brand-new titles via MyMemory.
+    prev_tr = {}
+    for c in prev_concours:
+        tr = {k: c[k] for k in ("title_ar", "title_fr", "org_ar", "org_fr")
+              if c.get(k)}
+        if tr and c.get("apply"):
+            prev_tr[c["apply"]] = tr
+    for c in concours:
+        for k, v in prev_tr.get(c.get("apply", ""), {}).items():
+            c.setdefault(k, v)
+    import urllib.parse as _up
+    def _translate(text, pair):
+        try:
+            r = session.get(
+                "https://api.mymemory.translated.net/get",
+                params={"q": text[:450], "langpair": pair}, timeout=12)
+            t = (r.json().get("responseData") or {}).get("translatedText", "")
+            if t and "MYMEMORY WARNING" not in t and "INVALID" not in t:
+                return t.strip()
+        except Exception:
+            pass
+        return ""
+    _budget = 30
+    for c in concours:
+        if _budget <= 0:
+            break
+        title = c.get("title", "")
+        is_ar = bool(re.search(r"[\u0600-\u06FF]", title))
+        if not is_ar and not c.get("title_ar"):
+            t = _translate(title, "fr|ar")
+            _budget -= 1
+            if t:
+                c["title_ar"] = t
+        elif is_ar and not c.get("title_fr"):
+            t = _translate(title, "ar|fr")
+            _budget -= 1
+            if t:
+                c["title_fr"] = t
     if not concours and prev_concours:
         print("WARNING: no open concours after merge", file=sys.stderr)
     news = []
