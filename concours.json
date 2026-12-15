@@ -473,7 +473,8 @@
    "deadline": "2026-12-25",
    "exam": "",
    "note": "17 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23987"
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23987",
+   "title_fr": "Commune de Sidi El Ayachi - Préfecture de Kénitra : Concours de recrutement pour 17 postes de techniciens de troisième et quatrième grades, un médecin et un infirmier de premier grade"
   },
   {
    "id": "wa-525788899834e162",
@@ -544,6 +545,16 @@
    "note": "1283 منصب",
    "apply": "https://www.alwadifa-mag.com/2026/11/concours-de-recrutement-ministere-de-la_01816152738.html",
    "title_ar": "مباراة توظيف وزارة الصحة 2027 (1267 منصب)"
+  },
+  {
+   "id": "wm-5ce34391736d5e5e",
+   "title": "Concours de Recrutement Nador West Med",
+   "org": "",
+   "deadline": "2026-12-31",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-nador-west-med.html",
+   "title_ar": "مسابقة التوظيف في ميناء الناظور غرب المتوسط"
   },
   {
    "id": "wm-99e659c24fe96f7a",
@@ -623,7 +634,8 @@
    "deadline": "2026-12-31",
    "exam": "",
    "note": "10 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23989"
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23989",
+   "title_fr": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville : Concours de recrutement de 10 maîtres de conférences de grade A dans plusieurs disciplines"
   },
   {
    "id": "wa-2610356541574c79",
@@ -731,6 +743,12 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-15",
+   "title": "مباراة جديدة: Concours de Recrutement Nador West Med",
+   "body": "آخر أجل: 2026-12-31",
+   "link": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-nador-west-med.html"
+  },
   {
    "date": "2026-12-15",
    "title": "مباراة جديدة: جماعة سيدي الطيبي - عمالة القنيطرة: مباريات لتوظيف 17 منصبا من تقنيي الدرجين الثالثة والرابعة وطبيب وممرض من الدرجة الأولى",
@@ -964,12 +982,6 @@
    "title": "مباراة جديدة: الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية: مباريات توظيف 7 مناصب في عدة تخصصات وفي عدة مدن. آخر أجل هو 18 دجنبر 2026",
    "body": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية — 7 منصب — آخر أجل: 2026-12-18",
    "link": "https://alwadifa-maroc.com/offre/show/id/23934"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "مباراة جديدة: مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 14 منصبا في عدة تخصصات. آخر أجل للترشيح هو 17، 19 و21 دجنبر 2026",
-   "body": "مكتب التكوين المهني وإنعاش الشغل — 14 منصب — آخر أجل: 2026-12-21",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23935"
   }
  ],
  "updated": "2026-12-15",
@@ -3536,6 +3548,7 @@
   "5cdfd3382590442d",
   "5ce091d33ee86e4d",
   "5ce321b17db9c3ff",
+  "5ce34391736d5e5e",
   "5ce4d160f22d42ab",
   "5d00824c55b53cdd",
   "5d0700ca123aed68",
@@ -7013,6 +7026,7 @@
   "da93bfd7d545a5de",
   "da948e3256e45752",
   "da95082d3051f606",
+  "daad0608bc55608a",
   "dad1fb1c93d2befd",
   "dae21e0c47063600",
   "dae451cfd4a2990a",
