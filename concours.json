@@ -1,47 +1,6 @@
 {
  "concours": [
   {
-   "id": "wm-2bfd60df57c9aca6",
-   "title": "Concours de Recrutement Agence Marocaine Antidopage 2026",
-   "org": "",
-   "deadline": "2026-12-14",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/11/concours-de-recrutement-agence.html",
-   "title_ar": "مباراة توظيف الوكالة المغربية لمكافحة المنشطات 2026"
-  },
-  {
-   "id": "wm-5b23881b9dd19b7b",
-   "title": "Concours de Recrutement ISCAE 2026",
-   "org": "",
-   "deadline": "2026-12-14",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/11/concours-de-recrutement-iscae-2026.html",
-   "title_ar": "مباراة توظيف المعهد العالي للتجارة وإدارة المقاولات 2026"
-  },
-  {
-   "id": "wa-e1931bb6e5d56fd8",
-   "title": "الوكالة المغربية لمكافحة المنشطات: مباريات توظيف 6 مناصب في درجات وتخصصات مختلفة، آخر أجل للترشيح هو 14 دجنبر 2026",
-   "org": "الوكالة المغربية لمكافحة المنشطات",
-   "deadline": "2026-12-14",
-   "exam": "",
-   "note": "6 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23916",
-   "title_fr": "Agence Marocaine Antidopage : concours de recrutement de 6 postes, grades et spécialités variés. Date limite : 14 décembre 2026",
-   "org_fr": "Agence Marocaine Antidopage"
-  },
-  {
-   "id": "wa-3629652212025b29",
-   "title": "جماعة مراكش: مباراة لتوظيف 42 منصب من مهندسي الدولة وتقنيين من الدرجتين الثالثة والرابعة في مجال الإعلاميات، آخر أجل هو 25 دجنبر",
-   "org": "جماعة مراكش",
-   "deadline": "2026-12-14",
-   "exam": "2027-01-31",
-   "note": "42 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23981",
-   "title_fr": "Commune de Marrakech : concours de recrutement de 42 postes d’ingénieurs d’État et de techniciens des grades 3 et 4 dans le domaine de l’informatique. Date limite : 25 décembre."
-  },
-  {
    "id": "ep-ecd26729-860d-48b6-8e3d-16c755e9437d",
    "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Chichaoua - MAJJAT",
    "org": "",
@@ -508,6 +467,15 @@
    "title_fr": "Société Nationale de Réalisation et de Gestion des Installations Sportives : concours de recrutement de 03 techniciens de piscines. La date limite de candidature est le 25 décembre 2026."
   },
   {
+   "id": "wa-e840dc2e86979cf1",
+   "title": "جماعة سيدي الطيبي - عمالة القنيطرة: مباريات لتوظيف 17 منصبا من تقنيي الدرجين الثالثة والرابعة وطبيب وممرض من الدرجة الأولى",
+   "org": "جماعة سيدي الطيبي - عمالة القنيطرة",
+   "deadline": "2026-12-25",
+   "exam": "",
+   "note": "17 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23987"
+  },
+  {
    "id": "wa-525788899834e162",
    "title": "جماعة مشور القصبة - عمالة مراكش: مباراة لتوظيف 23 منصبا في عدة درجات وتخصصات، آخر أجل هو 25 دجنبر 2026",
    "org": "جماعة مشور القصبة - عمالة مراكش",
@@ -649,6 +617,15 @@
    "title_fr": "Collectivités territoriales : Concours de recrutement de 2 ingénieurs d’État, 16 techniciens de grade 3 et 33 techniciens de grade 4. Les dates limites sont les 25 et 31 décembre 2026 et le 7 janvier 2027."
   },
   {
+   "id": "wa-3f1c85610f7f72a2",
+   "title": "وزارة إعداد التراب الوطني والتعمير والإسكان سياسة المدينة: مباريات لتوظيف 10 أساتذة محاضرين من الدرجة أ في عدة تخصصات",
+   "org": "وزارة إعداد التراب الوطني والتعمير والإسكان سياسة المدينة",
+   "deadline": "2026-12-31",
+   "exam": "",
+   "note": "10 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23989"
+  },
+  {
    "id": "wa-2610356541574c79",
    "title": "وزارة الصحة والحماية الاجتماعية: مباراة توظيف 100 متصرفا من الدرجة الثانية في عدة تخصصات. آخر أجل للترشيح هو 31 دجنبر 2026",
    "org": "وزارة الصحة والحماية الاجتماعية",
@@ -754,6 +731,18 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-15",
+   "title": "مباراة جديدة: جماعة سيدي الطيبي - عمالة القنيطرة: مباريات لتوظيف 17 منصبا من تقنيي الدرجين الثالثة والرابعة وطبيب وممرض من الدرجة الأولى",
+   "body": "جماعة سيدي الطيبي - عمالة القنيطرة — 17 منصب — آخر أجل: 2026-12-25",
+   "link": "https://alwadifa-maroc.com/offre/show/id/23987"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "مباراة جديدة: وزارة إعداد التراب الوطني والتعمير والإسكان سياسة المدينة: مباريات لتوظيف 10 أساتذة محاضرين من الدرجة أ في عدة تخصصات",
+   "body": "وزارة إعداد التراب الوطني والتعمير والإسكان سياسة المدينة — 10 منصب — آخر أجل: 2026-12-31",
+   "link": "https://alwadifa-maroc.com/offre/show/id/23989"
+  },
   {
    "date": "2026-12-14",
    "title": "مباراة جديدة: الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية: مباراة توظيف 03 تقني مسابح. آخر أجل للترشيح هو 25 دجنبر 2026",
@@ -981,21 +970,9 @@
    "title": "مباراة جديدة: مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 14 منصبا في عدة تخصصات. آخر أجل للترشيح هو 17، 19 و21 دجنبر 2026",
    "body": "مكتب التكوين المهني وإنعاش الشغل — 14 منصب — آخر أجل: 2026-12-21",
    "link": "https://alwadifa-maroc.com/offre/show/id/23935"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "نتائج ولوائح: بكالوريا 2027: تمديد ترشيحات المترشحين الأحرار إلى غاية 11 دجنبر عبر candidaturesbac.men.gov.ma (اللوائح المؤقتة قبل 16 ",
-   "body": "maroc-concour",
-   "link": "https://www.maroc-concour.com/ar/outils/calcul-note-bac/"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "مباراة جديدة: وزارة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة: مباريات توظيف 65 منصب في عدة درجات وتخصصات، آخر أجل هو 18 دجنبر",
-   "body": "وزارة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة — 65 منصب — آخر أجل: 2026-12-04",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23933"
   }
  ],
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -2707,6 +2684,7 @@
   "3ee35affc14a185b",
   "3ef828fe0bcf94c7",
   "3f0ea4a38bd8d422",
+  "3f1c85610f7f72a2",
   "3f3466893ba9e2f7",
   "3f381cb7e87f65d4",
   "3f4bd453174c157a",
@@ -4784,6 +4762,7 @@
   "8b2f05bc259d9f42",
   "8b368afd8b3adfbf",
   "8b377f61b7ef714c",
+  "8b41ad7f6e623a33",
   "8b4d794562df8adb",
   "8b5c3504c9e5e2b2",
   "8b6816c9e198d6c9",
@@ -7400,6 +7379,7 @@
   "e811a2e554474435",
   "e816f25c0552f92c",
   "e832d890d79317d6",
+  "e840dc2e86979cf1",
   "e844968c45a71327",
   "e86f330d67895ad9",
   "e8735566e1397381",
