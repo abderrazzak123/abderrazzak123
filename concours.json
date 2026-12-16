@@ -427,16 +427,6 @@
    "title_ar": "مسابقة الوكالة الحضرية لورزازات-زاكورة-تينغير"
   },
   {
-   "id": "wm-8a5e7f4d98a66b57",
-   "title": "Concours de Recrutement Collectivités Territoriales 2026",
-   "org": "",
-   "deadline": "2026-12-25",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2025/12/concours-de-recrutement-collectivites.html",
-   "title_ar": "مباراة توظيف الجماعات الترابية 2026"
-  },
-  {
    "id": "wa-b106700db650712d",
    "title": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية: مباراة توظيف 03 تقنيي مسابح. آخر أجل للترشيح هو 25 دجنبر 2026",
    "org": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية",
@@ -578,6 +568,16 @@
    "org_fr": "ONCF Recrutement 2026"
   },
   {
+   "id": "wa-ed145cd2abd97cdc",
+   "title": "الشركة الوطنية لتسويق البذور - سوناكوس: مباريات توظيف 03 مناصب في عدة تخصصات. آخر أجل للترشيح هو 31 دجنبر 2026 و07 يناير 2027",
+   "org": "الشركة الوطنية لتسويق البذور - سوناكوس",
+   "deadline": "2026-12-31",
+   "exam": "",
+   "note": "03 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23998",
+   "title_fr": "Société Nationale de Commercialisation des Semences - SONACOS : Concours de recrutement pour 03 postes dans plusieurs spécialités. La date limite de candidature est le 31 décembre 2026 et le 7 janvier 2027."
+  },
+  {
    "id": "wa-6df2b059490dec11",
    "title": "المنظمة العربية للتنمية الصناعية والتقييس والتعدين: توظيف 2 إطاران في عدة تخصصات، آخر أجل للترشيح هو 31 دجنبر 2026",
    "org": "المنظمة العربية للتنمية الصناعية والتقييس والتعدين",
@@ -628,6 +628,16 @@
    "title_fr": "Collectivités territoriales : Concours de recrutement de 2 ingénieurs d’État, 16 techniciens de grade 3 et 33 techniciens de grade 4. Les dates limites sont les 25 et 31 décembre 2026 et le 7 janvier 2027."
   },
   {
+   "id": "wa-6686dba812d12f18",
+   "title": "شركة الناظور غرب المتوسط: مبارتي توظيف تقنيا الصحة والسلامة والبيئة و01 مهندس الدراسات وتنسق الأشغال. آخر أجل للترشيح هو 31 دجنبر 2026",
+   "org": "شركة الناظور غرب المتوسط",
+   "deadline": "2026-12-31",
+   "exam": "",
+   "note": "31 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23999",
+   "title_fr": "Société Nador West Med : deux concours de recrutement pour un technicien en santé, sécurité et environnement et un ingénieur d'études et de coordination des travaux. La date limite de candidature est le 31 décembre 2026."
+  },
+  {
    "id": "wa-3f1c85610f7f72a2",
    "title": "وزارة إعداد التراب الوطني والتعمير والإسكان سياسة المدينة: مباريات لتوظيف 10 أساتذة محاضرين من الدرجة أ في عدة تخصصات",
    "org": "وزارة إعداد التراب الوطني والتعمير والإسكان سياسة المدينة",
@@ -647,6 +657,36 @@
    "apply": "https://alwadifa-maroc.com/offre/show/id/23886",
    "title_fr": "Ministère de la Santé et de la Protection Sociale : concours de recrutement de 100 administrateurs 2e grade dans plusieurs spécialités. Date limite : 31 décembre 2026",
    "org_fr": "Ministère de la Santé et de la Protection Sociale"
+  },
+  {
+   "id": "wa-397de76b4d19e07a",
+   "title": "وزارة الداخلية - إقليم الفقيه بن صالح: مباراة توظيف 01 مهندس الدولة من الدرجة الأولى. آخر أجل للترشيح هو 03 يناير 2027",
+   "org": "وزارة الداخلية - إقليم الفقيه بن صالح",
+   "deadline": "2027-01-03",
+   "exam": "2026-12-17",
+   "note": "01 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23997",
+   "title_fr": "Ministère de l’Intérieur - Province de Fqih Ben Salah : Concours de recrutement d’un (01) ingénieur d’État de première classe. La date limite de candidature est le 3 janvier 2027."
+  },
+  {
+   "id": "wa-01adfce3d323ec7f",
+   "title": "وزارة الداخلية - إقليم الفقيه بن صالح: مباراة توظيف 02 تقنيان من الدرجة الثالثة. آخر أجل للترشيح هو 03 يناير 2027",
+   "org": "وزارة الداخلية - إقليم الفقيه بن صالح",
+   "deadline": "2027-01-03",
+   "exam": "2026-12-17",
+   "note": "02 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23995",
+   "title_fr": "Ministère de l'Intérieur - Province de Fqih Ben Salah : Concours de recrutement de 02 techniciens de grade 3. La date limite de candidature est le 3 janvier 2027."
+  },
+  {
+   "id": "wm-8a5e7f4d98a66b57",
+   "title": "Concours de Recrutement Collectivités Territoriales 2026",
+   "org": "",
+   "deadline": "2027-01-04",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2025/12/concours-de-recrutement-collectivites.html",
+   "title_ar": "مباراة توظيف الجماعات الترابية 2026"
   },
   {
    "id": "wa-f1d8a40c1ee56d93",
@@ -753,6 +793,30 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-16",
+   "title": "مباراة جديدة: الشركة الوطنية لتسويق البذور - سوناكوس: مباريات توظيف 03 مناصب في عدة تخصصات. آخر أجل للترشيح هو 31 دجنبر 2026 و07 يناير 2027",
+   "body": "الشركة الوطنية لتسويق البذور - سوناكوس — 03 منصب — آخر أجل: 2026-12-31",
+   "link": "https://alwadifa-maroc.com/offre/show/id/23998"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "مباراة جديدة: شركة الناظور غرب المتوسط: مبارتي توظيف تقنيا الصحة والسلامة والبيئة و01 مهندس الدراسات وتنسق الأشغال. آخر أجل للترشيح هو 31 دجنبر 2026",
+   "body": "شركة الناظور غرب المتوسط — 31 منصب — آخر أجل: 2026-12-31",
+   "link": "https://alwadifa-maroc.com/offre/show/id/23999"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "مباراة جديدة: وزارة الداخلية - إقليم الفقيه بن صالح: مباراة توظيف 01 مهندس الدولة من الدرجة الأولى. آخر أجل للترشيح هو 03 يناير 2027",
+   "body": "وزارة الداخلية - إقليم الفقيه بن صالح — 01 منصب — آخر أجل: 2027-01-03",
+   "link": "https://alwadifa-maroc.com/offre/show/id/23997"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "مباراة جديدة: وزارة الداخلية - إقليم الفقيه بن صالح: مباراة توظيف 02 تقنيان من الدرجة الثالثة. آخر أجل للترشيح هو 03 يناير 2027",
+   "body": "وزارة الداخلية - إقليم الفقيه بن صالح — 02 منصب — آخر أجل: 2027-01-03",
+   "link": "https://alwadifa-maroc.com/offre/show/id/23995"
+  },
   {
    "date": "2026-12-16",
    "title": "مباراة جديدة: بنك المغرب: مباريات توظيف 06 مكلفين في عدة تخصصات. آخر أجل للترشيح هو 29 دجنبر 2026",
@@ -968,30 +1032,6 @@
    "title": "مباراة جديدة: مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 08 مكونين منشطين. آخر أجل للترشيح هو 23 دجنبر 2026",
    "body": "مكتب التكوين المهني وإنعاش الشغل — 08 منصب — آخر أجل: 2026-12-23",
    "link": "https://alwadifa-maroc.com/offre/show/id/23943"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "مباراة جديدة: المجالس الإقليمية لجهة الشرق: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 51 منصب",
-   "body": "المجالس الإقليمية لجهة الشرق — 51 منصب — آخر أجل: 2026-12-18",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23940"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "مباراة جديدة: المجالس الإقليمية لجهة درعة تافيلالت: مباريات مشتركة لتوظيف أطباء عامين وأطباء بيطريين وممرضي وتقنيي الصحة - 57 منصب",
-   "body": "المجالس الإقليمية لجهة درعة تافيلالت — 57 منصب — آخر أجل: 2026-12-18",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23939"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "مباراة جديدة: المجالس الإقليمية لجهة بني ملال خنيفرة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة - 67 منصب",
-   "body": "المجالس الإقليمية لجهة بني ملال خنيفرة — 67 منصب — آخر أجل: 2026-12-18",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23938"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "مباراة جديدة: المجالس الإقليمية لجهة الدار البيضاء سطات: مباريات مشتركة لتوظيف أطباء عامين وبيطري وممرضي وتقنيي الصحة وتقني متخصص - 27 منصب",
-   "body": "المجالس الإقليمية لجهة الدار البيضاء سطات — 27 منصب — آخر أجل: 2026-12-21",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23937"
   }
  ],
  "updated": "2026-12-16",
@@ -1056,6 +1096,7 @@
   "019268673c2aff4c",
   "01961cb880c346b1",
   "01a21bcd05e8b0a9",
+  "01adfce3d323ec7f",
   "01bbea2adff8a669",
   "01bf7f24030b1577",
   "01cdb5ae1f51091f",
@@ -1984,6 +2025,7 @@
   "22f7b4ce11d922f0",
   "22fa9a8371ec6733",
   "2301ae39f7375c62",
+  "230291323621e442",
   "231d17a84200ae2a",
   "2320ff2869a7d1f0",
   "2325352ee1f484f0",
@@ -2550,6 +2592,7 @@
   "396ba47aca3dfa51",
   "397644ee21b547ab",
   "397d08a6e9703f3b",
+  "397de76b4d19e07a",
   "397e085cdfcaeb2c",
   "397fd27786c2f962",
   "39851ad21eb129fb",
@@ -3791,6 +3834,7 @@
   "666f782a828556d3",
   "6673c8f5d74e1a79",
   "667f7d1ad3e75f98",
+  "6686dba812d12f18",
   "668a42833aa71e86",
   "66a3ae510183d5d7",
   "66a56d6302247c02",
@@ -5152,6 +5196,7 @@
   "9869b7753b12ec58",
   "98736e8e1b599d89",
   "9878b320641a5e22",
+  "988bfc21ae768fdd",
   "98932f2d48e9b9c6",
   "98a28ba01afaebaf",
   "98aa544b71aae2af",
@@ -5916,6 +5961,7 @@
   "b366bd80fea43efb",
   "b37199418eb49f02",
   "b37b3d64401622f6",
+  "b39d796b13e5846c",
   "b3ae0f75fdcae130",
   "b3b5a0d3c12c4da8",
   "b3baa9f958870d52",
@@ -7532,6 +7578,7 @@
   "ed06c01f4f004e23",
   "ed0c267052faa881",
   "ed1054fba94438f3",
+  "ed145cd2abd97cdc",
   "ed2644580e269542",
   "ed36298f788f84ef",
   "ed383eac993a407a",
