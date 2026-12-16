@@ -407,6 +407,16 @@
    "title_fr": "Direction régionale de Béni Mellal-Khénifra : Concours de recrutement de 8 médecins généralistes de grade 1. La date limite de candidature est le 24 décembre 2026."
   },
   {
+   "id": "wa-9e39e20cf48c503e",
+   "title": "المكتب الوطني للهيدروكاربورات والمعادن: مباراة توظيف تقنيين (2) في الجيولوجيا. آخر أجل للترشيح هو 24 دجنبر 2026",
+   "org": "المكتب الوطني للهيدروكاربورات والمعادن",
+   "deadline": "2026-12-24",
+   "exam": "",
+   "note": "",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24001",
+   "title_fr": "Office national des hydrocarbures et des mines : Concours de recrutement de deux (2) techniciens en géologie. La date limite de candidature est le 24 décembre 2026."
+  },
+  {
    "id": "wa-d66e6e145ede5aad",
    "title": "مجموعة التهيئة العمران: مباريات توظيف 07 مناصب في عدة تخصصات. آخر أجل للترشيح هو 11، 12، 19 و24 دجنبر 2026",
    "org": "مجموعة التهيئة العمران",
@@ -576,6 +586,16 @@
    "note": "03 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/23998",
    "title_fr": "Société Nationale de Commercialisation des Semences - SONACOS : Concours de recrutement pour 03 postes dans plusieurs spécialités. La date limite de candidature est le 31 décembre 2026 et le 7 janvier 2027."
+  },
+  {
+   "id": "wa-85cfde46e2abb351",
+   "title": "المكتب الوطني للهيدروكاربورات والمعادن: مباراة توظيف تقني في الجيوفيزيك والجيولوجيا. آخر أجل للترشيح هو 31 دجنبر 2026",
+   "org": "المكتب الوطني للهيدروكاربورات والمعادن",
+   "deadline": "2026-12-31",
+   "exam": "",
+   "note": "",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24002",
+   "title_fr": "Office national des hydrocarbures et des mines : concours de recrutement d'un technicien en géophysique et en géologie. La date limite de candidature est le 31 décembre 2026."
   },
   {
    "id": "wa-6df2b059490dec11",
@@ -793,6 +813,18 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-16",
+   "title": "مباراة جديدة: المكتب الوطني للهيدروكاربورات والمعادن: مباراة توظيف تقنيين (2) في الجيولوجيا. آخر أجل للترشيح هو 24 دجنبر 2026",
+   "body": "المكتب الوطني للهيدروكاربورات والمعادن — آخر أجل: 2026-12-24",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24001"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "مباراة جديدة: المكتب الوطني للهيدروكاربورات والمعادن: مباراة توظيف تقني في الجيوفيزيك والجيولوجيا. آخر أجل للترشيح هو 31 دجنبر 2026",
+   "body": "المكتب الوطني للهيدروكاربورات والمعادن — آخر أجل: 2026-12-31",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24002"
+  },
   {
    "date": "2026-12-16",
    "title": "مباراة جديدة: الشركة الوطنية لتسويق البذور - سوناكوس: مباريات توظيف 03 مناصب في عدة تخصصات. آخر أجل للترشيح هو 31 دجنبر 2026 و07 يناير 2027",
@@ -1020,18 +1052,6 @@
    "title": "مباراة جديدة: مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين: مباراة توظيف 02 إطاران و01 إطار رئيسي. آخر أجل للترشيح هو 18 دجنبر 2026",
    "body": "02 منصب — آخر أجل: 2026-12-18",
    "link": "https://alwadifa-maroc.com/offre/show/id/23944"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "مباراة جديدة: المجالس الإقليمية لجهة طنجة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة من الدرجة الأولى - 35 منصب. آخر أجل هو 22 دجنبر ",
-   "body": "المجالس الإقليمية لجهة طنجة — 35 منصب — آخر أجل: 2026-12-22",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23945"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "مباراة جديدة: مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 08 مكونين منشطين. آخر أجل للترشيح هو 23 دجنبر 2026",
-   "body": "مكتب التكوين المهني وإنعاش الشغل — 08 منصب — آخر أجل: 2026-12-23",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23943"
   }
  ],
  "updated": "2026-12-16",
@@ -2384,6 +2404,7 @@
   "3134686ea6326911",
   "314e8012eeb9bb94",
   "314f56d1759103c8",
+  "31515a4a1c3de9d8",
   "31565ebcda70949b",
   "31672fdf94d002f4",
   "316acd834ed98ba9",
@@ -2537,6 +2558,7 @@
   "369abaaabe71f745",
   "369c18ade5e06780",
   "36b2400cd838c804",
+  "36bd2e2e867750a4",
   "36bd3091c088fd31",
   "36e6294fe7ebecbf",
   "36ee796a26cba97d",
@@ -4671,6 +4693,7 @@
   "85a8d6f876ff4537",
   "85b0c0faca87cbf7",
   "85be465f00ce98b1",
+  "85cfde46e2abb351",
   "85d46b55c2303e74",
   "85f4d563b6a34dfa",
   "85faafe83ab82c1d",
@@ -5353,6 +5376,7 @@
   "9e2cb56c3f55f617",
   "9e31ceab6a347c44",
   "9e3363e2432e6c29",
+  "9e39e20cf48c503e",
   "9e3c6cfbe82dbe35",
   "9e521b290991ab1c",
   "9e6eb6d03475af37",
