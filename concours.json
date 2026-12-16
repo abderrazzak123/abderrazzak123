@@ -1,26 +1,6 @@
 {
  "concours": [
   {
-   "id": "ep-ecd26729-860d-48b6-8e3d-16c755e9437d",
-   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Chichaoua - MAJJAT",
-   "org": "",
-   "deadline": "2026-12-15",
-   "exam": "2026-12-27",
-   "note": "2 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/ecd26729-860d-48b6-8e3d-16c755e9437d",
-   "title_ar": "مباراة توظيف تقني من الدرجة الثالثة - سلم 9 — إقليم شيشاوة - مجاط"
-  },
-  {
-   "id": "ep-73320000-eb0c-400c-acd4-13b6595c77be",
-   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Tétouan - ZAOUIAT SIDI KACEM",
-   "org": "",
-   "deadline": "2026-12-15",
-   "exam": "2027-01-31",
-   "note": "1 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/73320000-eb0c-400c-acd4-13b6595c77be",
-   "title_ar": "مباراة توظيف تقني من الدرجة الرابعة - سلم 8 — إقليم تطوان - زاوية سيدي قاسم"
-  },
-  {
    "id": "ep-cc465af9-684d-4b3c-b8c5-1ea6bf70e876",
    "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10 Province de Tata - TIZOUNINE",
    "org": "",
@@ -458,7 +438,7 @@
   },
   {
    "id": "wa-b106700db650712d",
-   "title": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية: مباراة توظيف 03 تقني مسابح. آخر أجل للترشيح هو 25 دجنبر 2026",
+   "title": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية: مباراة توظيف 03 تقنيي مسابح. آخر أجل للترشيح هو 25 دجنبر 2026",
    "org": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية",
    "deadline": "2026-12-25",
    "exam": "",
@@ -507,6 +487,16 @@
    "title_fr": "Ministère de la Famille, du Développement social et de l’Égalité : concours de recrutement d’un assistant technique de deuxième grade « chauffeur », date limite : 28 décembre 2026"
   },
   {
+   "id": "wa-a8c253c689023683",
+   "title": "بنك المغرب: مباريات توظيف 06 مكلفين في عدة تخصصات. آخر أجل للترشيح هو 29 دجنبر 2026",
+   "org": "بنك المغرب",
+   "deadline": "2026-12-29",
+   "exam": "",
+   "note": "06 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23991",
+   "title_fr": "Bank Al-Maghrib : Concours de recrutement de 6 collaborateurs dans plusieurs spécialités. La date limite de candidature est le 29 décembre 2026."
+  },
+  {
    "id": "wa-c6099cfd948e696c",
    "title": "مجموعة التهيئة العمران: مباريات توظيف 01 مهندس طبوغرافي، 01 إطار قانوني و02 تقنيان متخصصان في الهندسة المدنية. آخر أجل للترشيح هو 26 و29 دجن",
    "org": "مجموعة التهيئة العمران",
@@ -545,6 +535,16 @@
    "note": "1283 منصب",
    "apply": "https://www.alwadifa-mag.com/2026/11/concours-de-recrutement-ministere-de-la_01816152738.html",
    "title_ar": "مباراة توظيف وزارة الصحة 2027 (1267 منصب)"
+  },
+  {
+   "id": "wa-2dc059355d57e653",
+   "title": "شركة التنمية وجدة للتهيئة: مباراة توظيف 2 تقنيين متخصصين في الهندسة المدنية. آخر أجل للترشيح هو 30 دجنبر 2026",
+   "org": "شركة التنمية وجدة للتهيئة",
+   "deadline": "2026-12-30",
+   "exam": "",
+   "note": "2 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23993",
+   "title_fr": "Société de Développement et d'Aménagement de Oujda : Concours de recrutement de 2 techniciens spécialisés en génie civil. La date limite de candidature est le 30 décembre 2026."
   },
   {
    "id": "wm-5ce34391736d5e5e",
@@ -659,6 +659,16 @@
    "title_fr": "Direction régionale de la région de Guelmim-Oued Noun : Concours de recrutement de 8 médecins généralistes, 4 pharmaciens et 6 chirurgiens-dentistes de 1re classe. La date limite de candidature est le 4 janvier 2024."
   },
   {
+   "id": "wa-f3a9411ee1213b36",
+   "title": "جماعات ترابية: مباريات توظيف 2 ممرضي وتقنيي الصحة الدرجة الأولى، و20 تقنيي الدرجتين الثالثة والرابعة. آخر أجل هو 4، 7 يناير 2027",
+   "org": "جماعات ترابية",
+   "deadline": "2027-01-07",
+   "exam": "",
+   "note": "2 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/23990",
+   "title_fr": "Collectivités territoriales : Concours de recrutement de 2 infirmiers et techniciens de santé de grade 1 et de 20 techniciens de grades 3 et 4. La date limite est le 4 janvier 2027."
+  },
+  {
    "id": "wa-5bf82ef9d76a2f59",
    "title": "وزارة الصحة والحماية الاجتماعية: مباراة توظيف 70 متصرفا من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 13 يناير 2027",
    "org": "وزارة الصحة والحماية الاجتماعية",
@@ -743,6 +753,24 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-16",
+   "title": "مباراة جديدة: بنك المغرب: مباريات توظيف 06 مكلفين في عدة تخصصات. آخر أجل للترشيح هو 29 دجنبر 2026",
+   "body": "بنك المغرب — 06 منصب — آخر أجل: 2026-12-29",
+   "link": "https://alwadifa-maroc.com/offre/show/id/23991"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "مباراة جديدة: شركة التنمية وجدة للتهيئة: مباراة توظيف 2 تقنيين متخصصين في الهندسة المدنية. آخر أجل للترشيح هو 30 دجنبر 2026",
+   "body": "شركة التنمية وجدة للتهيئة — 2 منصب — آخر أجل: 2026-12-30",
+   "link": "https://alwadifa-maroc.com/offre/show/id/23993"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "مباراة جديدة: جماعات ترابية: مباريات توظيف 2 ممرضي وتقنيي الصحة الدرجة الأولى، و20 تقنيي الدرجتين الثالثة والرابعة. آخر أجل هو 4، 7 يناير 2027",
+   "body": "جماعات ترابية — 2 منصب — آخر أجل: 2027-01-07",
+   "link": "https://alwadifa-maroc.com/offre/show/id/23990"
+  },
   {
    "date": "2026-12-15",
    "title": "مباراة جديدة: Concours de Recrutement Nador West Med",
@@ -964,27 +992,9 @@
    "title": "مباراة جديدة: المجالس الإقليمية لجهة الدار البيضاء سطات: مباريات مشتركة لتوظيف أطباء عامين وبيطري وممرضي وتقنيي الصحة وتقني متخصص - 27 منصب",
    "body": "المجالس الإقليمية لجهة الدار البيضاء سطات — 27 منصب — آخر أجل: 2026-12-21",
    "link": "https://alwadifa-maroc.com/offre/show/id/23937"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "مباراة جديدة: المجالس الإقليمية لجهة فاس مكناس: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقني متخصص - 67 منصب",
-   "body": "المجالس الإقليمية لجهة فاس مكناس — 67 منصب — آخر أجل: 2026-12-21",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23936"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "مباراة جديدة: Concours de Recrutement SONARGES 2026",
-   "body": "آخر أجل: 2026-12-18",
-   "link": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-sonarges-2026.html"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "مباراة جديدة: الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية: مباريات توظيف 7 مناصب في عدة تخصصات وفي عدة مدن. آخر أجل هو 18 دجنبر 2026",
-   "body": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية — 7 منصب — آخر أجل: 2026-12-18",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23934"
   }
  ],
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -1553,6 +1563,7 @@
   "13b70173c71e011a",
   "13ccfdc950a83674",
   "13d1a492caf7c7ef",
+  "13e8a7244a46b1bd",
   "13f27ce084b1b51a",
   "13f5a5733f027a6c",
   "1407d8c22da384e9",
@@ -1864,6 +1875,7 @@
   "1eb7a7a657e0c1b1",
   "1ebe74a78e04d6ee",
   "1ec3e601cdfd90de",
+  "1ec668d361d7b4b5",
   "1ec98299ca4597bd",
   "1eca4eb2324476e8",
   "1ecc6b136e3c77df",
@@ -2228,6 +2240,7 @@
   "2d994d947d452e0d",
   "2d9bfd0725ab8049",
   "2dacf20c9dd549b1",
+  "2dc059355d57e653",
   "2dce8f864cb24792",
   "2dd230ca323dc6bc",
   "2dde006939e28207",
@@ -5606,6 +5619,7 @@
   "a895e53d009bb81c",
   "a8a0d36695de51f2",
   "a8a716affdaf0aa9",
+  "a8c253c689023683",
   "a8cc48745d85ee51",
   "a8dea066d8bb459f",
   "a8e793185d53380b",
@@ -6975,6 +6989,7 @@
   "d88da621facc0dc8",
   "d895a310e75b5cab",
   "d8965d4a78b5f668",
+  "d89b489695684d1e",
   "d8a82ff3dc37d94f",
   "d8ac339a500cbc6e",
   "d8afdf057f90b791",
@@ -7444,6 +7459,7 @@
   "ea2a473cfd8e4dad",
   "ea2ba384981a9fa9",
   "ea40a2ab7f1b58d1",
+  "ea4ef50e715ebd0b",
   "ea5539c2c09604dd",
   "ea68cdb488fa3734",
   "ea895886a7e38f9a",
@@ -7677,6 +7693,7 @@
   "f386cbf6e8fbf4e2",
   "f38c44b51d7d1966",
   "f398821bb6538ae1",
+  "f3a9411ee1213b36",
   "f3aa1c48bfcb3d89",
   "f3ae0a835fa5db3f",
   "f3b51b4bcd7fc1db",
@@ -7982,6 +7999,7 @@
   "fe37d9635e3d166f",
   "fe566e10ab4246a9",
   "fe5dfa45134ff8ee",
+  "fe60a6d6caa47fca",
   "fe616da7178434fa",
   "fe6179e615b06d0d",
   "fe74580eb43ce16b",
