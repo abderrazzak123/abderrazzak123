@@ -669,16 +669,6 @@
    "title_fr": "Ministère de l'Intérieur - Province de Fqih Ben Salah : Concours de recrutement de 02 techniciens de grade 3. La date limite de candidature est le 3 janvier 2027."
   },
   {
-   "id": "wm-8a5e7f4d98a66b57",
-   "title": "Concours de Recrutement Collectivités Territoriales 2026",
-   "org": "",
-   "deadline": "2027-01-04",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2025/12/concours-de-recrutement-collectivites.html",
-   "title_ar": "مباراة توظيف الجماعات الترابية 2026"
-  },
-  {
    "id": "wa-f1d8a40c1ee56d93",
    "title": "المديرية الجهوية بجهة كلميم - واد نون: مباراة توظيف 8 أطباء عامون، 4 صيادلة و6 جراحي أسنان من الدرجة الأولى. آخر أجل للترشيح هو 04 يناير 202",
    "org": "المديرية الجهوية بجهة كلميم - واد نون",
@@ -689,6 +679,16 @@
    "title_fr": "Direction régionale de la région de Guelmim-Oued Noun : Concours de recrutement de 8 médecins généralistes, 4 pharmaciens et 6 chirurgiens-dentistes de 1re classe. La date limite de candidature est le 4 janvier 2024."
   },
   {
+   "id": "wm-3b640368d8ccde42",
+   "title": "Concours Agence Nationale des Eaux et Forêts ANEF 2027",
+   "org": "",
+   "deadline": "2027-01-05",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-agence-nationale-des-eaux-et.html",
+   "title_ar": "مسابقة الوكالة الوطنية للمياه والغابات ANEF 2027"
+  },
+  {
    "id": "wa-f3a9411ee1213b36",
    "title": "جماعات ترابية: مباريات توظيف 2 ممرضي وتقنيي الصحة الدرجة الأولى، و20 تقنيي الدرجتين الثالثة والرابعة. آخر أجل هو 4، 7 يناير 2027",
    "org": "جماعات ترابية",
@@ -697,6 +697,26 @@
    "note": "2 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/23990",
    "title_fr": "Collectivités territoriales : Concours de recrutement de 2 infirmiers et techniciens de santé de grade 1 et de 20 techniciens de grades 3 et 4. La date limite est le 4 janvier 2027."
+  },
+  {
+   "id": "wm-d94a1e7c0c199d74",
+   "title": "Concours Conseil national des droits de l'Homme 2027",
+   "org": "",
+   "deadline": "2027-01-08",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-conseil-national-des-droits-de.html",
+   "title_ar": "المجلس القومي لحقوق الإنسان"
+  },
+  {
+   "id": "wm-8a5e7f4d98a66b57",
+   "title": "Concours de Recrutement Collectivités Territoriales 2026",
+   "org": "",
+   "deadline": "2027-01-08",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2025/12/concours-de-recrutement-collectivites.html",
+   "title_ar": "مباراة توظيف الجماعات الترابية 2026"
   },
   {
    "id": "wa-5bf82ef9d76a2f59",
@@ -783,6 +803,18 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-17",
+   "title": "مباراة جديدة: Concours Agence Nationale des Eaux et Forêts ANEF 2027",
+   "body": "آخر أجل: 2027-01-05",
+   "link": "https://www.alwadifa-mag.com/2026/12/concours-agence-nationale-des-eaux-et.html"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "مباراة جديدة: Concours Conseil national des droits de l'Homme 2027",
+   "body": "آخر أجل: 2027-01-08",
+   "link": "https://www.alwadifa-mag.com/2026/12/concours-conseil-national-des-droits-de.html"
+  },
   {
    "date": "2026-12-16",
    "title": "مباراة جديدة: المكتب الوطني للهيدروكاربورات والمعادن: مباراة توظيف تقنيين (2) في الجيولوجيا. آخر أجل للترشيح هو 24 دجنبر 2026",
@@ -1010,18 +1042,6 @@
    "title": "مباراة جديدة: المجالس الإقليمية لجهة الداخلة وادي الذهب: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة من الدرجة الأولى - 15 منصب",
    "body": "المجالس الإقليمية لجهة الداخلة وادي الذهب — 15 منصب — آخر أجل: 2026-12-22",
    "link": "https://alwadifa-maroc.com/offre/show/id/23946"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "مباراة جديدة: المجالس الإقليمية لجهة العيون: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 20 منصب. آخر أجل هو 21",
-   "body": "المجالس الإقليمية لجهة العيون — 20 منصب — آخر أجل: 2026-12-07",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23941"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "مباراة جديدة: مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين: مباراة توظيف 02 إطاران و01 إطار رئيسي. آخر أجل للترشيح هو 18 دجنبر 2026",
-   "body": "02 منصب — آخر أجل: 2026-12-18",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23944"
   }
  ],
  "updated": "2026-12-17",
@@ -2629,6 +2649,7 @@
   "3b18ffbc0f8b481b",
   "3b219b6ea6bbd61b",
   "3b5df7d669e0b1fa",
+  "3b640368d8ccde42",
   "3b652977e24abb20",
   "3b6d80dc2afeb3c7",
   "3b74ee1fed10ae0f",
@@ -7049,6 +7070,7 @@
   "d938a215372d99d6",
   "d93c0dc48fd7dced",
   "d93faedf2a361ce3",
+  "d94a1e7c0c199d74",
   "d94eefc6ef50f874",
   "d963f32c82afc0e4",
   "d9837e0473b43563",
