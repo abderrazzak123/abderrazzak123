@@ -1,36 +1,6 @@
 {
  "concours": [
   {
-   "id": "ep-cc465af9-684d-4b3c-b8c5-1ea6bf70e876",
-   "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10 Province de Tata - TIZOUNINE",
-   "org": "",
-   "deadline": "2026-12-16",
-   "exam": "2026-12-27",
-   "note": "1 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/cc465af9-684d-4b3c-b8c5-1ea6bf70e876",
-   "title_ar": "مباراة توظيف ممرض من الدرجة الأولى - سلم 10 — إقليم طاطا - تيزونين"
-  },
-  {
-   "id": "ep-f623f168-0cf9-4336-abb7-79c4f7fdb778",
-   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Tata - TIZOUNINE",
-   "org": "",
-   "deadline": "2026-12-16",
-   "exam": "2026-12-27",
-   "note": "2 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/f623f168-0cf9-4336-abb7-79c4f7fdb778",
-   "title_ar": "مباراة توظيف تقني من الدرجة الرابعة - سلم 8 — إقليم طاطا - تيزونين"
-  },
-  {
-   "id": "wm-11921abc78653024",
-   "title": "Concours de Recrutement Oriental Services 2027",
-   "org": "",
-   "deadline": "2026-12-16",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/11/concours-de-recrutement-oriental.html",
-   "title_ar": "مباراة توظيف أورينتال سيرفيسز 2027"
-  },
-  {
    "id": "wm-8c8e3ebc25c7ea76",
    "title": "Concours de Recrutement OFPPT 2027",
    "org": "",
@@ -1054,7 +1024,7 @@
    "link": "https://alwadifa-maroc.com/offre/show/id/23944"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -4408,6 +4378,7 @@
   "7badee8cfb47502c",
   "7bae5f6cc860f741",
   "7bb08ac85eb99991",
+  "7bb57cc36239a2db",
   "7bc5fe7b90f77058",
   "7bc9e5b3a0efd8a8",
   "7bd1eb58aadd1463",
