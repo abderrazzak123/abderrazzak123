@@ -638,6 +638,16 @@
    "title_fr": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville : Concours de recrutement de 10 maîtres de conférences de grade A dans plusieurs disciplines"
   },
   {
+   "id": "wa-cc4d7279f9809bcb",
+   "title": "وزارة التجهيز والماء والغابات: مباراة توظيف 10 تقنيين من الدرجة الثالثة في تخصص الأرصاد الجوية. آخر أجل للترشيح هو 31 دجنبر 2026",
+   "org": "وزارة التجهيز والماء والغابات",
+   "deadline": "2026-12-31",
+   "exam": "",
+   "note": "10 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24004",
+   "title_fr": "Ministère de l'Équipement, de l'Eau et des Forêts : Concours de recrutement de 10 techniciens de grade 3 dans la spécialité de la météorologie. La date limite de candidature est le 31 décembre 2026."
+  },
+  {
    "id": "wa-2610356541574c79",
    "title": "وزارة الصحة والحماية الاجتماعية: مباراة توظيف 100 متصرفا من الدرجة الثانية في عدة تخصصات. آخر أجل للترشيح هو 31 دجنبر 2026",
    "org": "وزارة الصحة والحماية الاجتماعية",
@@ -803,6 +813,12 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-17",
+   "title": "مباراة جديدة: وزارة التجهيز والماء والغابات: مباراة توظيف 10 تقنيين من الدرجة الثالثة في تخصص الأرصاد الجوية. آخر أجل للترشيح هو 31 دجنبر 2026",
+   "body": "وزارة التجهيز والماء والغابات — 10 منصب — آخر أجل: 2026-12-31",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24004"
+  },
   {
    "date": "2026-12-17",
    "title": "مباراة جديدة: Concours Agence Nationale des Eaux et Forêts ANEF 2027",
@@ -1036,12 +1052,6 @@
    "title": "مباراة جديدة: Concours de Recrutement Université Abdelmalek Essaâdi 2027",
    "body": "آخر أجل: 2026-12-23",
    "link": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-universite.html"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "مباراة جديدة: المجالس الإقليمية لجهة الداخلة وادي الذهب: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة من الدرجة الأولى - 15 منصب",
-   "body": "المجالس الإقليمية لجهة الداخلة وادي الذهب — 15 منصب — آخر أجل: 2026-12-22",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23946"
   }
  ],
  "updated": "2026-12-17",
@@ -6352,6 +6362,7 @@
   "c1029865ed16ac69",
   "c107ef6f1d04ad73",
   "c1088416f235477a",
+  "c1110191162290a9",
   "c11b7c878ff55751",
   "c121da7dd086b0ec",
   "c128d1d1e48658cd",
@@ -6696,6 +6707,7 @@
   "cc4bc1e19bc07f78",
   "cc4c24036b1e7def",
   "cc4c4da6d4fb4cd5",
+  "cc4d7279f9809bcb",
   "cc4e51b529b5a3f1",
   "cc61fa50deb01a94",
   "cc756e5f1e55b7b7",
