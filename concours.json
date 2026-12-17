@@ -517,6 +517,15 @@
    "title_fr": "Société de Développement et d'Aménagement de Oujda : Concours de recrutement de 2 techniciens spécialisés en génie civil. La date limite de candidature est le 30 décembre 2026."
   },
   {
+   "id": "wm-6f6b278e819c1938",
+   "title": "Concours Ministère de l’Equipement, de l’Eau et des Forêts 2027",
+   "org": "",
+   "deadline": "2026-12-31",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-ministere-de-lequipement-de.html"
+  },
+  {
    "id": "wm-5ce34391736d5e5e",
    "title": "Concours de Recrutement Nador West Med",
    "org": "",
@@ -729,16 +738,6 @@
    "title_ar": "مباراة توظيف الجماعات الترابية 2026"
   },
   {
-   "id": "wa-ee691d1937cd3318",
-   "title": "المجلس الوطني لحقوق الإنسان: مباراة توظيف 02 إطار التدبير والإشراف الدرجة أ. آخر أجل للترشيح هو 08 يناير 2027",
-   "org": "المجلس الوطني لحقوق الإنسان",
-   "deadline": "2027-01-08",
-   "exam": "",
-   "note": "02 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/24009",
-   "title_fr": "Conseil national des droits de l'homme : Concours de recrutement de 02 cadres de gestion et de supervision de grade A. La date limite de candidature est le 8 janvier 2027."
-  },
-  {
    "id": "wa-603bc5f359236eed",
    "title": "المجلس الوطني لحقوق الإنسان: مباراة توظيف 05 أطر التدبير والإشراف الدرجة ب. آخر أجل للترشيح هو 08 يناير 2027",
    "org": "المجلس الوطني لحقوق الإنسان",
@@ -747,6 +746,16 @@
    "note": "05 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/24008",
    "title_fr": "Conseil national des droits de l'homme : Concours de recrutement de 05 cadres de gestion et de supervision de grade B. La date limite de candidature est le 8 janvier 2027."
+  },
+  {
+   "id": "wa-ee691d1937cd3318",
+   "title": "المجلس الوطني لحقوق الإنسان: مباراة توظيف إطاري التدبير والإشراف الدرجة أ -منصبين اثنين. آخر أجل للترشيح هو 08 يناير 2027",
+   "org": "المجلس الوطني لحقوق الإنسان",
+   "deadline": "2027-01-08",
+   "exam": "",
+   "note": "",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24009",
+   "title_fr": "Conseil national des droits de l'homme : Concours de recrutement de 02 cadres de gestion et de supervision de grade A. La date limite de candidature est le 8 janvier 2027."
   },
   {
    "id": "wa-5bf82ef9d76a2f59",
@@ -842,6 +851,12 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-17",
+   "title": "مباراة جديدة: Concours Ministère de l’Equipement, de l’Eau et des Forêts 2027",
+   "body": "آخر أجل: 2026-12-31",
+   "link": "https://www.alwadifa-mag.com/2026/12/concours-ministere-de-lequipement-de.html"
+  },
   {
    "date": "2026-12-17",
    "title": "مباراة جديدة: جماعات ترابية: مباريات توظيف 29 منصبا في عدة درجات وتخصصات. آخر أجل للترشيح هو 04، 06، 07، 08 و15 يناير 2027",
@@ -1075,12 +1090,6 @@
    "title": "مباراة جديدة: جماعة مشور القصبة - عمالة مراكش: مباراة لتوظيف 23 في درجات وتخصصات مختلة في عدة تخصصات، آخر أجل هو 25 دجنبر 2026",
    "body": "جماعة مشور القصبة - عمالة مراكش — 23 منصب — آخر أجل: 2026-12-25",
    "link": "https://alwadifa-maroc.com/offre/show/id/23954"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "مباراة جديدة: الوكالة الحضرية لتارودانت - تزنيت - طاطا: مباراة توظيف 02 تقنيان متخصصان. آخر أجل للترشيح هو 31 دجنبر 2026",
-   "body": "الوكالة الحضرية لتارودانت - تزنيت - طاطا — 02 منصب — آخر أجل: 2026-12-31",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23951"
   }
  ],
  "updated": "2026-12-17",
@@ -4140,6 +4149,7 @@
   "6f359c3b9449e318",
   "6f3b1c599fe8b040",
   "6f6acab9dda3f49d",
+  "6f6b278e819c1938",
   "6f6e50c811e5a671",
   "6f7feb93ce24b9eb",
   "6f86d1d3f54bca89",
@@ -4319,6 +4329,7 @@
   "75eac649d029308e",
   "75f2fb9f60ed69d6",
   "7602392cff8f8b35",
+  "7606131f5dfd8f53",
   "761a7050204c9bbf",
   "761c70b99565d552",
   "76231d22262a6800",
@@ -6732,6 +6743,7 @@
   "cbc8c6271af0d6d2",
   "cbd785ab530d7972",
   "cbe2853bd3c0ff6b",
+  "cbf4d0c91457c9d5",
   "cbf56da1ac1917ce",
   "cbf795cdcf74459a",
   "cbfcb025e8652e38",
