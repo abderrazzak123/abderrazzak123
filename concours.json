@@ -1,36 +1,6 @@
 {
  "concours": [
   {
-   "id": "wm-8c8e3ebc25c7ea76",
-   "title": "Concours de Recrutement OFPPT 2027",
-   "org": "",
-   "deadline": "2026-12-17",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-ofppt.html",
-   "title_ar": "مسابقة التوظيف بمكتب التكوين المهني وإنعاش الشغل لسنة 2027"
-  },
-  {
-   "id": "wa-8e9dcb159e7d662d",
-   "title": "المختبر العمومي للتجارب والدراسات: مباراة توظيف 6 مناصب في عدة تخصصات. آخر أجل للترشيح هو 17 دجنبر 2026",
-   "org": "المختبر العمومي للتجارب والدراسات",
-   "deadline": "2026-12-17",
-   "exam": "",
-   "note": "6 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23950",
-   "title_fr": "Laboratoire public d'essais et d'études : concours de recrutement pour 6 postes dans plusieurs disciplines. La date limite de dépôt des candidatures est le 17 décembre 2026."
-  },
-  {
-   "id": "wa-118a84ad0e7ed07a",
-   "title": "المركز الاستشفائي الجامعي محمد السادس بوجدة: مباراة توظيف 81 منصبا من طبيب وصيادلة وممرضين وتقنيي الصحة، آخر أجل هو 17 دجنبر 2026",
-   "org": "المركز الاستشفائي الجامعي محمد السادس بوجدة",
-   "deadline": "2026-12-17",
-   "exam": "",
-   "note": "81 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23927",
-   "title_fr": "Centre hospitalier universitaire Mohammed VI de Oujda : concours de recrutement pour 81 postes de médecins, pharmaciens, infirmiers et techniciens de santé. Date limite : 17 décembre 2026."
-  },
-  {
    "id": "ep-25522f75-f8e0-4c7c-a1f5-53b57433d5c1",
    "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Sefrou - RAS TABOUDA",
    "org": "",
@@ -523,7 +493,8 @@
    "deadline": "2026-12-31",
    "exam": "",
    "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/12/concours-ministere-de-lequipement-de.html"
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-ministere-de-lequipement-de.html",
+   "title_ar": "مسابقة وزارة التجهيز والمياه والغابات 2027"
   },
   {
    "id": "wm-5ce34391736d5e5e",
@@ -672,7 +643,7 @@
    "title": "وزارة الداخلية - إقليم الفقيه بن صالح: مباراة توظيف 01 مهندس الدولة من الدرجة الأولى. آخر أجل للترشيح هو 03 يناير 2027",
    "org": "وزارة الداخلية - إقليم الفقيه بن صالح",
    "deadline": "2027-01-03",
-   "exam": "2026-12-17",
+   "exam": "",
    "note": "01 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/23997",
    "title_fr": "Ministère de l’Intérieur - Province de Fqih Ben Salah : Concours de recrutement d’un (01) ingénieur d’État de première classe. La date limite de candidature est le 3 janvier 2027."
@@ -682,7 +653,7 @@
    "title": "وزارة الداخلية - إقليم الفقيه بن صالح: مباراة توظيف 02 تقنيان من الدرجة الثالثة. آخر أجل للترشيح هو 03 يناير 2027",
    "org": "وزارة الداخلية - إقليم الفقيه بن صالح",
    "deadline": "2027-01-03",
-   "exam": "2026-12-17",
+   "exam": "",
    "note": "02 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/23995",
    "title_fr": "Ministère de l'Intérieur - Province de Fqih Ben Salah : Concours de recrutement de 02 techniciens de grade 3. La date limite de candidature est le 3 janvier 2027."
@@ -805,7 +776,8 @@
    "deadline": "2027-01-15",
    "exam": "",
    "note": "29 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/24010"
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24010",
+   "title_fr": "Collectivités territoriales : Concours de recrutement pour 29 postes dans plusieurs grades et spécialités. La date limite de candidature est le 4, 6, 7, 8 et 15 janvier 2027."
   },
   {
    "id": "wa-28c623d3526309ad",
@@ -1092,7 +1064,7 @@
    "link": "https://alwadifa-maroc.com/offre/show/id/23954"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -7672,6 +7644,7 @@
   "edf5ecdfb8c66446",
   "ee00701f91f78ce3",
   "ee0ea87d8b7bd4d5",
+  "ee0f8bf758a98b97",
   "ee0fafa490e96ba2",
   "ee1aa340add2167e",
   "ee2dfa43965fd0d0",
@@ -7768,6 +7741,7 @@
   "f1ab26a7b05b5558",
   "f1af556bf07f1eb1",
   "f1b0b009fab8683a",
+  "f1b29ea4fb9bf297",
   "f1b9947e0b98d9f8",
   "f1c0a9b508c4c88d",
   "f1c5c3bbff3a24d0",
