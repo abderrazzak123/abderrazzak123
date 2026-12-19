@@ -1,211 +1,6 @@
 {
  "concours": [
   {
-   "id": "ep-25522f75-f8e0-4c7c-a1f5-53b57433d5c1",
-   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Sefrou - RAS TABOUDA",
-   "org": "",
-   "deadline": "2026-12-18",
-   "exam": "2027-01-03",
-   "note": "1 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/25522f75-f8e0-4c7c-a1f5-53b57433d5c1",
-   "title_ar": "مباراة توظيف تقني من الدرجة الثالثة - سلم 9 — إقليم صفرو - راس تابودة"
-  },
-  {
-   "id": "wm-f89a055f16cd0684",
-   "title": "Concours Ministère de l'Aménagement 2027 (65 postes)",
-   "org": "",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "65 منصب",
-   "apply": "https://www.alwadifa-mag.com/2026/12/concours-ministere-de-lamenagement-65.html",
-   "title_ar": "مسابقة وزارة التجهيز 2027 (65 وظيفة)"
-  },
-  {
-   "id": "wm-bfd4ecf7bc8c2257",
-   "title": "Concours Secrétaire juridique CSPJ 2026 (300 postes)",
-   "org": "",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "300 منصب",
-   "apply": "https://www.alwadifa-mag.com/2026/11/concours-secretaire-juridique-cspj-2026.html",
-   "title_ar": "مباراة كاتب قضائي بالمجلس الأعلى للسلطة القضائية 2026 (300 منصب)"
-  },
-  {
-   "id": "wm-b4ac5dfea580b0e7",
-   "title": "Concours de Recrutement Agence Urbaine d’Al Hoceima 2026",
-   "org": "",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-agence-urbaine.html",
-   "title_ar": "مسابقة التوظيف بالوكالة الحضرية للحسيمة 2026"
-  },
-  {
-   "id": "wm-b770e1ba92770db5",
-   "title": "Concours de Recrutement CHU Mohammed VI Oujda 2026",
-   "org": "",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-chu-mohammed-vi.html",
-   "title_ar": "مباراة توظيف المركز الاستشفائي الجامعي محمد السادس بوجدة 2026"
-  },
-  {
-   "id": "wm-30fd5a3ff91fecbb",
-   "title": "Concours de Recrutement SONARGES 2026",
-   "org": "",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-sonarges-2026.html",
-   "title_ar": "مسابقة التوظيف في سونارجيس 2026"
-  },
-  {
-   "id": "wa-b08cb7b2a33ffa23",
-   "title": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية: مباريات توظيف 7 مناصب في عدة تخصصات وفي عدة مدن. آخر أجل هو 18 دجنبر 2026",
-   "org": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "7 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23934",
-   "title_fr": "Société nationale de réalisation et de gestion des installations sportives : concours de recrutement pour 7 postes dans plusieurs spécialités et dans plusieurs villes. La date limite est le 18 décembre 2026."
-  },
-  {
-   "id": "wa-47a2ce6890d52be0",
-   "title": "المجالس الإقليمية لجهة الشرق: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 51 منصب",
-   "org": "المجالس الإقليمية لجهة الشرق",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "51 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23940",
-   "title_fr": "Conseils régionaux de la région de l’Orient : concours communs de recrutement de médecins généralistes, de vétérinaires, d’infirmiers, de techniciens de santé et de techniciens de troisième grade - 51 postes"
-  },
-  {
-   "id": "wa-d6dd207f3942586f",
-   "title": "المجالس الإقليمية لجهة بني ملال خنيفرة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة - 67 منصب",
-   "org": "المجالس الإقليمية لجهة بني ملال خنيفرة",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "67 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23938",
-   "title_fr": "Conseils régionaux de la région de Béni Mellal-Khénifra : concours communs de recrutement de médecins généralistes, de vétérinaires, d’infirmiers et de techniciens de santé - 67 postes"
-  },
-  {
-   "id": "wa-5519b41ff484db9e",
-   "title": "المجالس الإقليمية لجهة درعة تافيلالت: مباريات مشتركة لتوظيف أطباء عامين وأطباء بيطريين وممرضي وتقنيي الصحة - 57 منصب",
-   "org": "المجالس الإقليمية لجهة درعة تافيلالت",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "57 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23939",
-   "title_fr": "Conseils régionaux de la région de Drâa-Tafilalet : concours communs de recrutement de médecins généralistes, de vétérinaires, d’infirmiers et de techniciens de santé - 57 postes"
-  },
-  {
-   "id": "wa-3e6df371fcbd3391",
-   "title": "المجالس الإقليمية لجهة كلميم واد نون: مباريات مشتركة لتوظيف أطباء عامين وأطباء بيطريين وتقنيي الصحة من الدرجة الأولى - 24 منصب",
-   "org": "المجالس الإقليمية لجهة كلميم واد نون",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "24 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23928",
-   "title_fr": "Conseils régionaux de la région de Guelmim-Oued Noun : concours communs de recrutement de médecins généralistes, de vétérinaires et de techniciens de santé de 1re grade - 24 postes"
-  },
-  {
-   "id": "wa-7aeb3ab8c91a0acd",
-   "title": "المجلس الأعلى للسلطة القضائية: مباراة توظيف 300 ملحق قضائي. آخر أجل للترشيح هو 18 دجنبر 2026",
-   "org": "المجلس الأعلى للسلطة القضائية",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "300 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23899",
-   "title_fr": "Conseil Supérieur du Pouvoir Judiciaire : concours de recrutement de 300 attachés judiciaires. Date limite : 18 décembre 2026",
-   "org_fr": "Conseil Supérieur du Pouvoir Judiciaire"
-  },
-  {
-   "id": "wa-2ef725a46f9908d2",
-   "title": "المركز الاستشفائي الجامعي محمد السادس بوجدة: مباراة توظيف 30 منصبا من متصرفين وملحقين علميين وتقنيين، آخر أجل هو 18 دجنبر 2026",
-   "org": "المركز الاستشفائي الجامعي محمد السادس بوجدة",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "30 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23929",
-   "title_fr": "Centre Hospitalier Universitaire Mohammed VI de Oujda : concours de recrutement pour 30 postes d’administrateurs et d’attachés scientifiques et techniques. Date limite : 18 décembre 2026."
-  },
-  {
-   "id": "wa-176b38811821bc95",
-   "title": "الوكالة الحضرية للحسيمة: مباراة توظيف 03 مهندسي دولة و01 تقني متخصص. آخر أجل للترشيح هو 18 دجنبر 2026",
-   "org": "الوكالة الحضرية للحسيمة",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "03 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23949",
-   "title_fr": "Agence urbaine d'Al Hoceima : Concours de recrutement de 03 ingénieurs d'État et de 01 technicien spécialisé. La date limite de dépôt des candidatures est le 18 décembre 2026."
-  },
-  {
-   "id": "wa-ac7f1891fda06b05",
-   "title": "جماعة ميسور - إقليم بولمان: مباريات توظيف 7 تقنيين من الدرجة الرابعة في عدة تخصصات، آخر أجل هو 18 دجنبر 2026",
-   "org": "جماعة ميسور - إقليم بولمان",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "7 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23913",
-   "title_fr": "Commune de Missour - Province de Boulemane : concours de recrutement de 7 techniciens 4e grade dans plusieurs spécialités. Date limite : 18 décembre 2026",
-   "org_fr": "Commune de Missour - Province de Boulemane"
-  },
-  {
-   "id": "wa-83d5f4a36cfb35c4",
-   "title": "غرفة التجارة والصناعة والخدمات لجهة فاس مكناس: مباراة توظيف 1 متصرف من الدرجة الثانية، آخر أجل هو 18 دجنبر 2026",
-   "org": "غرفة التجارة والصناعة والخدمات لجهة فاس مكناس",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "1 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23931",
-   "title_fr": "Chambre de commerce, d'industrie et de services de la région de Fès-Meknès : concours de recrutement d'1 administrateur de 2e grade. Date limite : 18 décembre 2026."
-  },
-  {
-   "id": "wa-c6f119c286012e7d",
-   "title": "مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين: مباراة توظيف 02 إطاران و01 إطار رئيسي. آخر أجل للترشيح هو 18 دجنبر 2026",
-   "org": "",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "02 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23944",
-   "title_fr": "Fondation Mohammed VI pour la promotion des œuvres sociales de l’éducation et de la formation : concours de recrutement de 2 cadres et 1 cadre principal. La date limite de candidature est le 18 décembre 2026."
-  },
-  {
-   "id": "rm-73eb9eb5124135b7",
-   "title": "مباراة 300 ملحق قضائي 2026: آخر أجل للترشيح 18 دجنبر",
-   "org": "مباراة 300 ملحق قضائي 2026",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.recrutements.ma/مباراة-توظيف-300-ملحق-قضائي-2026",
-   "title_fr": "Concours de 300 attachés judiciaires 2026 : date limite le 18 décembre",
-   "org_fr": "Concours de 300 attachés judiciaires 2026"
-  },
-  {
-   "id": "wa-951ad1e2bf94d197",
-   "title": "وزارة الصحة والحماية الاجتماعية: مباراة توظيف 74 طبيب عام من الدرجة الأولى. آخر أجل للترشيح هو 18 دجنبر 2026",
-   "org": "وزارة الصحة والحماية الاجتماعية",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "74 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23914",
-   "title_fr": "Ministère de la Santé et de la Protection Sociale : concours de recrutement de 74 médecins généralistes 1er grade. Date limite : 18 décembre 2026",
-   "org_fr": "Ministère de la Santé et de la Protection Sociale"
-  },
-  {
-   "id": "wa-e25f0848adbaca00",
-   "title": "وزارة الصحة والحماية الاجتماعية: مبارة لتوظيف 439 منصب من أطر هيئة الممرضين وتقنيي الصحة، آخر أجل هو 18 دجنبر 2026",
-   "org": "وزارة الصحة والحماية الاجتماعية",
-   "deadline": "2026-12-18",
-   "exam": "",
-   "note": "439 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23920",
-   "title_fr": "Ministère de la Santé et de la Protection Sociale : concours de recrutement de 439 postes du corps des infirmiers et techniciens de santé. Date limite : 18 décembre 2026",
-   "org_fr": "Ministère de la Santé et de la Protection Sociale"
-  },
-  {
    "id": "ep-95deaf9c-14a4-4c50-a851-a555e82eafdb",
    "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Moulay Yacoub - AIN CHKEF",
    "org": "",
@@ -275,6 +70,16 @@
    "note": "105 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/23952",
    "title_fr": "Conseils régionaux de la région de Marrakech-Safi : concours communs de recrutement de médecins généralistes, de vétérinaires, d’infirmiers, de techniciens de santé et de techniciens de troisième grade - 105 postes"
+  },
+  {
+   "id": "wa-f43057b7336f1248",
+   "title": "المنظمة الدولية للهجرة بالمغرب: توظيف 3 أطر في تخصصات مختلفة بمدينتي الرباط والدار البيضاء، آخر أجل للترشيح هو 21 دجنبر 2026",
+   "org": "المنظمة الدولية للهجرة بالمغرب",
+   "deadline": "2026-12-21",
+   "exam": "",
+   "note": "3 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24018",
+   "title_fr": "Organisation internationale pour les migrations au Maroc : recrutement de 3 cadres dans différentes spécialités à Rabat et Casablanca. Date limite de candidature : 21 décembre 2026."
   },
   {
    "id": "wa-1cd56a487ea60df3",
@@ -834,6 +639,12 @@
  ],
  "news": [
   {
+   "date": "2026-12-19",
+   "title": "مباراة جديدة: المنظمة الدولية للهجرة بالمغرب: توظيف 3 أطر في تخصصات مختلفة بمدينتي الرباط والدار البيضاء، آخر أجل للترشيح هو 21 دجنبر 2026",
+   "body": "المنظمة الدولية للهجرة بالمغرب — 3 منصب — آخر أجل: 2026-12-21",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24018"
+  },
+  {
    "date": "2026-12-18",
    "title": "مباراة جديدة: أطلس مولتي سيرفيس: الترشيح لتوظيف 115 تقني طيران. الترشيح قبل 1 يناير 2027",
    "body": "أطلس مولتي سيرفيس — 115 منصب — آخر أجل: 2027-01-01",
@@ -1066,15 +877,9 @@
    "title": "مباراة جديدة: المختبر العمومي للتجارب والدراسات: مباراة توظيف 6 مناصب في عدة تخصصات. آخر أجل للترشيح هو 17 دجنبر 2026",
    "body": "المختبر العمومي للتجارب والدراسات — 6 منصب — آخر أجل: 2026-12-17",
    "link": "https://alwadifa-maroc.com/offre/show/id/23950"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "مباراة جديدة: المجالس الإقليمية لجهة مراكش - آسفي: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 105 منصب",
-   "body": "المجالس الإقليمية لجهة مراكش - آسفي — 105 منصب — آخر أجل: 2026-12-21",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23952"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -2094,6 +1899,7 @@
   "2424e381ac5d39f6",
   "243c30c4e2b8769a",
   "2445ad3e721f2714",
+  "2447132432b3aefc",
   "245003d6eeaef8c1",
   "2464a811f12affd8",
   "24660e6fc96265a2",
@@ -7822,6 +7628,7 @@
   "f3f76a35103840c5",
   "f404966ff533be5a",
   "f42283caf67fafc6",
+  "f43057b7336f1248",
   "f43eec2863fa15d4",
   "f4439f4f758223b3",
   "f449f887826c2bdd",
