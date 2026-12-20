@@ -534,6 +534,16 @@
    "title_fr": "Conseil national des droits de l'homme : Concours de recrutement de 02 cadres de gestion et de supervision de grade A. La date limite de candidature est le 8 janvier 2027."
   },
   {
+   "id": "wa-346cc78082921338",
+   "title": "جماعة تيزنيت: مباراة لتوظيف 11 منصب من تقنيي الدرجة الثالثة والرابعة وتقني الصحة وطبيب عام وبيطري ومهندس معماري، آخر أجل هو 8 يناير 2027",
+   "org": "جماعة تيزنيت",
+   "deadline": "2027-01-08",
+   "exam": "",
+   "note": "11 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24021",
+   "title_fr": "Commune de Tiznit : concours de recrutement pour 11 postes de techniciens de 3e et 4e grades, de technicien de santé, de médecin généraliste, de vétérinaire et d’architecte. Date limite : 8 janvier 2027."
+  },
+  {
    "id": "wm-8a5e7f4d98a66b57",
    "title": "Concours de Recrutement Collectivités Territoriales 2026",
    "org": "",
@@ -638,6 +648,12 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-20",
+   "title": "مباراة جديدة: جماعة تيزنيت: مباراة لتوظيف 11 منصب من تقنيي الدرجة الثالثة والرابعة وتقني الصحة وطبيب عام وبيطري ومهندس معماري، آخر أجل هو 8 يناير 2027",
+   "body": "جماعة تيزنيت — 11 منصب — آخر أجل: 2027-01-08",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24021"
+  },
   {
    "date": "2026-12-19",
    "title": "مباراة جديدة: المنظمة الدولية للهجرة بالمغرب: توظيف 3 أطر في تخصصات مختلفة بمدينتي الرباط والدار البيضاء، آخر أجل للترشيح هو 21 دجنبر 2026",
@@ -871,12 +887,6 @@
    "title": "مباراة جديدة: جماعات ترابية: مباريات توظيف 1 طبيب من الدرجة الأولى، 1 ممرض من الدرجة الأولى، 20 تقنيا من الدرجة الثالثة و5 تقنيين من الدرجة الرابعة. آخر أ",
    "body": "جماعات ترابية — 1 منصب — آخر أجل: 2026-12-09",
    "link": "https://alwadifa-maroc.com/offre/show/id/23955"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "مباراة جديدة: المختبر العمومي للتجارب والدراسات: مباراة توظيف 6 مناصب في عدة تخصصات. آخر أجل للترشيح هو 17 دجنبر 2026",
-   "body": "المختبر العمومي للتجارب والدراسات — 6 منصب — آخر أجل: 2026-12-17",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23950"
   }
  ],
  "updated": "2026-12-20",
@@ -2316,6 +2326,7 @@
   "3457cd85b36386d6",
   "345dab62b327f77a",
   "346a054da4125781",
+  "346cc78082921338",
   "34731f3a30fead85",
   "34775e6dcdae8254",
   "348e1c8c9f22b101",
