@@ -1,37 +1,6 @@
 {
  "concours": [
   {
-   "id": "ep-95deaf9c-14a4-4c50-a851-a555e82eafdb",
-   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Moulay Yacoub - AIN CHKEF",
-   "org": "",
-   "deadline": "2026-12-20",
-   "exam": "2027-01-31",
-   "note": "2 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/95deaf9c-14a4-4c50-a851-a555e82eafdb",
-   "title_ar": "مباراة توظيف تقني من الدرجة الثالثة - سلم 9 — إقليم مولاي يعقوب - عين الشقف"
-  },
-  {
-   "id": "ep-3014e2dd-d9bf-4bfd-b622-3a6ceeead402",
-   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de Moulay Yacoub - AIN CHKEF",
-   "org": "",
-   "deadline": "2026-12-20",
-   "exam": "2027-01-31",
-   "note": "2 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/3014e2dd-d9bf-4bfd-b622-3a6ceeead402",
-   "title_ar": "مباراة توظيف تقني من الدرجة الرابعة - سلم 8 — إقليم مولاي يعقوب - عين الشقف"
-  },
-  {
-   "id": "wa-7480c455b04eb4ca",
-   "title": "جماعات ترابية: مباريات توظيف 38 منصبا في عدة درجات وتخصصات. آخر أجل للترشيح هو 27 و30 نونبر و4، 6، 11 و20 دجنبر 2026",
-   "org": "جماعات ترابية",
-   "deadline": "2026-12-20",
-   "exam": "",
-   "note": "38 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23856",
-   "title_fr": "Collectivités territoriales : concours de recrutement de 38 postes, grades et spécialités variés. Dates limites : 27 et 30 novembre et 4, 6, 11 et 20 décembre 2026",
-   "org_fr": "Collectivités territoriales"
-  },
-  {
    "id": "wa-004136b9a61817e2",
    "title": "المجالس الإقليمية لجهة الدار البيضاء سطات: مباريات مشتركة لتوظيف أطباء عامين وبيطري وممرضي وتقنيي الصحة وتقني متخصص - 27 منصب",
    "org": "المجالس الإقليمية لجهة الدار البيضاء سطات",
@@ -889,7 +858,7 @@
    "link": "https://alwadifa-maroc.com/offre/show/id/23955"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -7272,6 +7241,7 @@
   "e57542423059c09d",
   "e5ad7b5134cfa4d5",
   "e5b787cdd2d39ac2",
+  "e5c8d87af1ffdcd9",
   "e5ffa8d0dd2efbf8",
   "e6016535032592ae",
   "e6071b645925c28d",
