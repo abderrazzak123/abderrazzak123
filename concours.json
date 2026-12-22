@@ -423,6 +423,16 @@
    "title_ar": "مسابقة الوكالة الوطنية للمياه والغابات ANEF 2027"
   },
   {
+   "id": "wa-37e11b414fafc4bd",
+   "title": "مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 05 مكونين في عدة تخصصات. آخر أجل للترشيح هو 06 يناير 2027",
+   "org": "مكتب التكوين المهني وإنعاش الشغل",
+   "deadline": "2027-01-06",
+   "exam": "",
+   "note": "05 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24028",
+   "title_fr": "Office de la formation professionnelle et de la promotion du travail : concours de recrutement de 05 formateurs dans plusieurs disciplines. La date limite de candidature est le 6 janvier 2027."
+  },
+  {
    "id": "wa-f3a9411ee1213b36",
    "title": "جماعات ترابية: مباريات توظيف 2 ممرضي وتقنيي الصحة الدرجة الأولى، و20 تقنيي الدرجتين الثالثة والرابعة. آخر أجل هو 4، 7 يناير 2027",
    "org": "جماعات ترابية",
@@ -597,6 +607,12 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-22",
+   "title": "مباراة جديدة: مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 05 مكونين في عدة تخصصات. آخر أجل للترشيح هو 06 يناير 2027",
+   "body": "مكتب التكوين المهني وإنعاش الشغل — 05 منصب — آخر أجل: 2027-01-06",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24028"
+  },
   {
    "date": "2026-12-22",
    "title": "مباراة جديدة: Al Akhawayn University recrutement 2027",
@@ -830,12 +846,6 @@
    "title": "مباراة جديدة: Concours Agence Urbaine d'Ouarzazate-Zagora-Tinghir",
    "body": "آخر أجل: 2026-12-25",
    "link": "https://www.alwadifa-mag.com/2026/12/concours-agence-urbaine-douarzazate.html"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "مباراة جديدة: المجالس الإقليمية لجهة سوس ماسة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 83 منصب",
-   "body": "المجالس الإقليمية لجهة سوس ماسة — 83 منصب — آخر أجل: 2026-12-21",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23959"
   }
  ],
  "updated": "2026-12-22",
@@ -2370,6 +2380,7 @@
   "37c56c44c139bed2",
   "37cbad0b7ff246cf",
   "37d9660b48bf33ca",
+  "37e11b414fafc4bd",
   "37f0f42c9285bebb",
   "37f7851fe3aa39d8",
   "38016ba2f5bff8ac",
