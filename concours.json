@@ -423,6 +423,26 @@
    "title_ar": "مسابقة الوكالة الوطنية للمياه والغابات ANEF 2027"
   },
   {
+   "id": "wa-331d2d1d4ffe256c",
+   "title": "مراكش الجهة للرياضة: مباراة توظيف 01 إطار مكلف بالعشب. آخر أجل للترشيح هو 05 يناير 2027",
+   "org": "مراكش الجهة للرياضة",
+   "deadline": "2027-01-05",
+   "exam": "",
+   "note": "01 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24030",
+   "title_fr": "Région de Marrakech pour le sport : Concours de recrutement d'un (01) agent chargé de l'entretien du gazon. La date limite de candidature est le 5 janvier 2027."
+  },
+  {
+   "id": "wa-8b9f3f1f72b4bebe",
+   "title": "مراكش الجهة للرياضة: مباراة توظيف 01 مسؤول العمليات. آخر أجل للترشيح هو 05 يناير 2027",
+   "org": "مراكش الجهة للرياضة",
+   "deadline": "2027-01-05",
+   "exam": "",
+   "note": "01 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24029",
+   "title_fr": "Région de Marrakech pour le sport : Concours de recrutement d’un (01) responsable des opérations. La date limite de candidature est le 5 janvier 2027."
+  },
+  {
    "id": "wa-37e11b414fafc4bd",
    "title": "مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 05 مكونين في عدة تخصصات. آخر أجل للترشيح هو 06 يناير 2027",
    "org": "مكتب التكوين المهني وإنعاش الشغل",
@@ -607,6 +627,18 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-22",
+   "title": "مباراة جديدة: مراكش الجهة للرياضة: مباراة توظيف 01 إطار مكلف بالعشب. آخر أجل للترشيح هو 05 يناير 2027",
+   "body": "مراكش الجهة للرياضة — 01 منصب — آخر أجل: 2027-01-05",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24030"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "مباراة جديدة: مراكش الجهة للرياضة: مباراة توظيف 01 مسؤول العمليات. آخر أجل للترشيح هو 05 يناير 2027",
+   "body": "مراكش الجهة للرياضة — 01 منصب — آخر أجل: 2027-01-05",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24029"
+  },
   {
    "date": "2026-12-22",
    "title": "مباراة جديدة: مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 05 مكونين في عدة تخصصات. آخر أجل للترشيح هو 06 يناير 2027",
@@ -834,18 +866,6 @@
    "title": "نتائج ولوائح: نتائج الكتابي لمباراة أطر المختصين دجنبر 2026 – لوائح الناجحين للشفوي",
    "body": "recrutements.ma",
    "link": "https://www.recrutements.ma/resultats-ecrit-concours-cadres-specialistes-decembre-2026"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "مباراة جديدة: المديرية الجهوية بني ملال - خنيفرة: مباراة توظيف 08 أطباء عامون من الدرجة الأولى. آخر أجل للترشيح هو 24 دجنبر 2026",
-   "body": "المديرية الجهوية بني ملال - خنيفرة — 08 منصب — آخر أجل: 2026-12-24",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23960"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "مباراة جديدة: Concours Agence Urbaine d'Ouarzazate-Zagora-Tinghir",
-   "body": "آخر أجل: 2026-12-25",
-   "link": "https://www.alwadifa-mag.com/2026/12/concours-agence-urbaine-douarzazate.html"
   }
  ],
  "updated": "2026-12-22",
@@ -2254,6 +2274,7 @@
   "32f642c661994c68",
   "331532f30ba2f1c2",
   "331cd9955540dcf3",
+  "331d2d1d4ffe256c",
   "332196e3077d2b50",
   "3326311fee715e04",
   "33342c9770e53c78",
@@ -2714,6 +2735,7 @@
   "43c3527014b8c854",
   "43cb99440aa8965f",
   "43cf4de7a4c62018",
+  "43e0d6cca648cd99",
   "43e3106dddd1d269",
   "43ecf1b9eeaabb5f",
   "43eedbe773b53303",
@@ -4680,6 +4702,7 @@
   "8b7f0cef8a6a6b33",
   "8b845ab9425ce94f",
   "8b8cdbc0ed4fdac6",
+  "8b9f3f1f72b4bebe",
   "8b9f411013fb1360",
   "8ba52083fea3a303",
   "8bbd181ee3e9f114",
@@ -6082,6 +6105,7 @@
   "bd33d9149fa9fb9c",
   "bd357e239e5c368b",
   "bd41c63bb973b667",
+  "bd554646b66329f7",
   "bd69bfb6494930f9",
   "bd74b4aa23af225f",
   "bd7c0f9365c59f26",
@@ -6563,6 +6587,7 @@
   "cd5fc330a972a91d",
   "cd6a1d174d826ea7",
   "cd9869e9eca5bf7a",
+  "cda38c6e1e45ce55",
   "cdaa0e05f0c8497c",
   "cdae778175faeffb",
   "cdb82a4f7ffbc006",
