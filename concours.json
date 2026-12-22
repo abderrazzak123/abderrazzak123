@@ -1,66 +1,6 @@
 {
  "concours": [
   {
-   "id": "wa-004136b9a61817e2",
-   "title": "المجالس الإقليمية لجهة الدار البيضاء سطات: مباريات مشتركة لتوظيف أطباء عامين وبيطري وممرضي وتقنيي الصحة وتقني متخصص - 27 منصب",
-   "org": "المجالس الإقليمية لجهة الدار البيضاء سطات",
-   "deadline": "2026-12-21",
-   "exam": "",
-   "note": "27 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23937",
-   "title_fr": "Conseils régionaux de la région Casablanca-Settat : concours communs pour le recrutement de médecins généralistes, d’un vétérinaire, d’infirmiers, de techniciens de santé et d’un technicien spécialisé - 27 postes"
-  },
-  {
-   "id": "wa-4eee1cba357b1629",
-   "title": "المجالس الإقليمية لجهة سوس ماسة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 83 منصب",
-   "org": "المجالس الإقليمية لجهة سوس ماسة",
-   "deadline": "2026-12-21",
-   "exam": "",
-   "note": "83 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23959",
-   "title_fr": "Conseils régionaux de la région de Souss-Massa : concours communs de recrutement de médecins généralistes, de vétérinaires, d’infirmiers, de techniciens de santé et de techniciens de troisième grade - 83 postes"
-  },
-  {
-   "id": "wa-73b847aa45572330",
-   "title": "المجالس الإقليمية لجهة فاس مكناس: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقني متخصص - 67 منصب",
-   "org": "المجالس الإقليمية لجهة فاس مكناس",
-   "deadline": "2026-12-21",
-   "exam": "",
-   "note": "67 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23936",
-   "title_fr": "Conseils régionaux de la région de Fès-Meknès : concours communs pour le recrutement de médecins généralistes, de vétérinaires, d’infirmiers, de techniciens de santé et d’un technicien spécialisé - 67 postes"
-  },
-  {
-   "id": "wa-e44e3e81320d3dda",
-   "title": "المجالس الإقليمية لجهة مراكش - آسفي: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 105 منصب",
-   "org": "المجالس الإقليمية لجهة مراكش - آسفي",
-   "deadline": "2026-12-21",
-   "exam": "",
-   "note": "105 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23952",
-   "title_fr": "Conseils régionaux de la région de Marrakech-Safi : concours communs de recrutement de médecins généralistes, de vétérinaires, d’infirmiers, de techniciens de santé et de techniciens de troisième grade - 105 postes"
-  },
-  {
-   "id": "wa-f43057b7336f1248",
-   "title": "المنظمة الدولية للهجرة بالمغرب: توظيف 3 أطر في تخصصات مختلفة بمدينتي الرباط والدار البيضاء، آخر أجل للترشيح هو 21 دجنبر 2026",
-   "org": "المنظمة الدولية للهجرة بالمغرب",
-   "deadline": "2026-12-21",
-   "exam": "",
-   "note": "3 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/24018",
-   "title_fr": "Organisation internationale pour les migrations au Maroc : recrutement de 3 cadres dans différentes spécialités à Rabat et Casablanca. Date limite de candidature : 21 décembre 2026."
-  },
-  {
-   "id": "wa-1cd56a487ea60df3",
-   "title": "مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 14 منصبا في عدة تخصصات. آخر أجل للترشيح هو 17، 19 و21 دجنبر 2026",
-   "org": "مكتب التكوين المهني وإنعاش الشغل",
-   "deadline": "2026-12-21",
-   "exam": "",
-   "note": "14 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23935",
-   "title_fr": "Office de la formation professionnelle et de la promotion du travail : concours de recrutement pour 14 postes dans plusieurs spécialités. La date limite de candidature est le 17, le 19 et le 21 décembre 2026."
-  },
-  {
    "id": "ep-fc54fad0-7f8e-4e16-9734-e07cfd9b0320",
    "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Chichaoua - DOUIRANE",
    "org": "",
@@ -109,6 +49,15 @@
    "note": "08 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/23943",
    "title_fr": "Office de la formation professionnelle et de la promotion du travail : concours de recrutement de 8 formateurs-animateurs. La date limite de candidature est le 23 décembre 2026."
+  },
+  {
+   "id": "wm-15fcd47bc3102c41",
+   "title": "Al Akhawayn University recrutement 2027",
+   "org": "",
+   "deadline": "2026-12-24",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2026/12/al-akhawayn-university-recrutement-2027.html"
   },
   {
    "id": "wa-fefcc1a8527e0365",
@@ -523,6 +472,15 @@
    "title_fr": "Commune de Tiznit : concours de recrutement pour 11 postes de techniciens de 3e et 4e grades, de technicien de santé, de médecin généraliste, de vétérinaire et d’architecte. Date limite : 8 janvier 2027."
   },
   {
+   "id": "wa-cee2471548245b39",
+   "title": "جماعة تاسريرت - إقليم تيزنيت: مباراة توظيف 3 تقنيين من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 11 يناير 2027",
+   "org": "جماعة تاسريرت - إقليم تيزنيت",
+   "deadline": "2027-01-11",
+   "exam": "2027-01-30",
+   "note": "3 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24025"
+  },
+  {
    "id": "wm-8a5e7f4d98a66b57",
    "title": "Concours de Recrutement Collectivités Territoriales 2026",
    "org": "",
@@ -531,6 +489,15 @@
    "note": "",
    "apply": "https://www.alwadifa-mag.com/2025/12/concours-de-recrutement-collectivites.html",
    "title_ar": "مباراة توظيف الجماعات الترابية 2026"
+  },
+  {
+   "id": "wa-0239568ded3ed469",
+   "title": "جماعة ميكس - إقليم مولاي يعقوب: مباراة توظيف 3 تقنيين من الدرجة الثالثة و1 تقني من الدرجة الرابعة. آخر أجل للترشيح هو 13 يناير 2027",
+   "org": "جماعة ميكس - إقليم مولاي يعقوب",
+   "deadline": "2027-01-13",
+   "exam": "2027-01-24",
+   "note": "3 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24026"
   },
   {
    "id": "wa-5bf82ef9d76a2f59",
@@ -627,6 +594,24 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-22",
+   "title": "مباراة جديدة: Al Akhawayn University recrutement 2027",
+   "body": "آخر أجل: 2026-12-24",
+   "link": "https://www.alwadifa-mag.com/2026/12/al-akhawayn-university-recrutement-2027.html"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "مباراة جديدة: جماعة تاسريرت - إقليم تيزنيت: مباراة توظيف 3 تقنيين من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 11 يناير 2027",
+   "body": "جماعة تاسريرت - إقليم تيزنيت — 3 منصب — آخر أجل: 2027-01-11",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24025"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "مباراة جديدة: جماعة ميكس - إقليم مولاي يعقوب: مباراة توظيف 3 تقنيين من الدرجة الثالثة و1 تقني من الدرجة الرابعة. آخر أجل للترشيح هو 13 يناير 2027",
+   "body": "جماعة ميكس - إقليم مولاي يعقوب — 3 منصب — آخر أجل: 2027-01-13",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24026"
+  },
   {
    "date": "2026-12-21",
    "title": "مباراة جديدة: وكالات حضرية: مباريات توظيف 1 مهندس طبوغرافي، 1 مهندس معماري، 1 إطار عالي 2 تقنيان متخصصان و1 سائق. آخر أجل هو 25 دجنبر 2026 و04 يناير 2027",
@@ -848,27 +833,9 @@
    "title": "مباراة جديدة: المجالس الإقليمية لجهة سوس ماسة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة وتقنيي الدرجة الثالثة - 83 منصب",
    "body": "المجالس الإقليمية لجهة سوس ماسة — 83 منصب — آخر أجل: 2026-12-21",
    "link": "https://alwadifa-maroc.com/offre/show/id/23959"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "مباراة جديدة: مجموعة التهيئة العمران: مباريات توظيف 07 مناصب في عدة تخصصات. آخر أجل للترشيح هو 11، 12، 19 و24 دجنبر 2026",
-   "body": "مجموعة التهيئة العمران — 07 منصب — آخر أجل: 2026-12-24",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23957"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "مباراة جديدة: جماعات ترابية: مباريات توظيف 12 تقنيا من الدرجة الثالثة و03 تقنيين من الدرجة الرابعة. آخر أجل للترشيح هو 18، 23، 25، 28 و31 دجنبر 2026",
-   "body": "جماعات ترابية — 12 منصب — آخر أجل: 2026-12-31",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23956"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "مباراة جديدة: جماعات ترابية: مباريات توظيف 3 مهندسي الدولة من الدرجة الأولى، 1 ممرض من الدرجة الأولى، 25 تقنيا من الدرجة الثالثة و18 تقنيا من الدرجة الراب",
-   "body": "جماعات ترابية — 3 منصب — آخر أجل: 2027-01-15",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23958"
   }
  ],
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -941,6 +908,7 @@
   "01f975058eba64d3",
   "0205ea4d6bf98097",
   "021133a188f046ae",
+  "0239568ded3ed469",
   "02404ea4351223ac",
   "02782d6956000f62",
   "027e205ef063ceb2",
@@ -1489,6 +1457,7 @@
   "15ecd890a2f8d9ae",
   "15f1b9e814f838a9",
   "15f9adadda786cc0",
+  "15fcd47bc3102c41",
   "1603f34021d896f4",
   "161596be4876f073",
   "161d16225b3ceb76",
@@ -3013,6 +2982,7 @@
   "4e67648edac6fca4",
   "4e6928cc9deb1766",
   "4e6bc583f7747fb5",
+  "4e77beb9ce811d23",
   "4e7bb7e9318ca707",
   "4e838b27433e0165",
   "4e87f374dd3110e0",
@@ -4182,6 +4152,7 @@
   "79070a90ce27e2ad",
   "790ac31b29b1ce8d",
   "7916e001a34d06e0",
+  "7924498cb2febac6",
   "793bb4042e673997",
   "793f1e858f9e8479",
   "7946c933b28bbb20",
@@ -4497,6 +4468,7 @@
   "84e75ff103efde89",
   "84ef71f2456fba52",
   "84efe0f138ca717a",
+  "84fe98afa4277886",
   "85043f706e94158b",
   "8504cac212994b06",
   "8507948c164a784a",
@@ -5209,6 +5181,7 @@
   "9e39e20cf48c503e",
   "9e3c6cfbe82dbe35",
   "9e521b290991ab1c",
+  "9e52b278ce9a418e",
   "9e6eb6d03475af37",
   "9e771465789f5fad",
   "9e813e750d0b84a4",
@@ -6607,6 +6580,7 @@
   "ced6eb5dfd741964",
   "cedc81ed43936d52",
   "cedf7c59b3ab1d28",
+  "cee2471548245b39",
   "cee4b90e62c6ad4e",
   "cee4dae294004b1d",
   "ceeda4d4452c58c6",
