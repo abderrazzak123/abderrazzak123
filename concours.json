@@ -1,36 +1,6 @@
 {
  "concours": [
   {
-   "id": "ep-fc54fad0-7f8e-4e16-9734-e07cfd9b0320",
-   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de Chichaoua - DOUIRANE",
-   "org": "",
-   "deadline": "2026-12-22",
-   "exam": "2027-01-03",
-   "note": "2 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/fc54fad0-7f8e-4e16-9734-e07cfd9b0320",
-   "title_ar": "مباراة توظيف تقني من الدرجة الثالثة - سلم 9 — إقليم شيشاوة - دويران"
-  },
-  {
-   "id": "wa-fb4c712a1bbcd6e7",
-   "title": "المجالس الإقليمية لجهة الداخلة وادي الذهب: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة من الدرجة الأولى - 15 منصب",
-   "org": "المجالس الإقليمية لجهة الداخلة وادي الذهب",
-   "deadline": "2026-12-22",
-   "exam": "",
-   "note": "15 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23946",
-   "title_fr": "Conseils régionaux de la région de Dakhla-Oued Ed-Dahab : concours conjoints de recrutement de médecins généralistes, de vétérinaires, d’infirmiers et de techniciens de santé de 1re grade – 15 postes"
-  },
-  {
-   "id": "wa-81eac5f460a21892",
-   "title": "المجالس الإقليمية لجهة طنجة: مباريات مشتركة لتوظيف أطباء عامين وبيطريين وممرضي وتقنيي الصحة من الدرجة الأولى - 35 منصب. آخر أجل هو 22 دجنبر ",
-   "org": "المجالس الإقليمية لجهة طنجة",
-   "deadline": "2026-12-22",
-   "exam": "",
-   "note": "35 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23945",
-   "title_fr": "Conseils régionaux de la région de Tanger : concours conjoints de recrutement de médecins généralistes, de vétérinaires, d’infirmiers et de techniciens de santé de grade 1 - 35 postes. La date limite est le 22 décembre."
-  },
-  {
    "id": "wm-95982103b1b6d361",
    "title": "Concours de Recrutement Université Abdelmalek Essaâdi 2027",
    "org": "",
@@ -624,9 +594,25 @@
    "apply": "https://alwadifa-maroc.com/offre/show/id/23895",
    "title_fr": "Ministère de la Santé et de la Protection Sociale : concours de recrutement de 120 techniciens 3e grade dans plusieurs spécialités. Date limite : 19 février 2027",
    "org_fr": "Ministère de la Santé et de la Protection Sociale"
+  },
+  {
+   "id": "wa-af0f4d79c9fb2636",
+   "title": "وزارة الصحة والحماية الإجتماعية: مباراة توظيف 70 تقنيا من الدرجة الرابعة في عدة تخصصات. آخر أجل للترشيح هو 12 مارس 2027",
+   "org": "وزارة الصحة والحماية الإجتماعية",
+   "deadline": "2027-03-12",
+   "exam": "",
+   "note": "70 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24032",
+   "title_fr": "Ministère de la Santé et de la Protection Sociale : Concours de recrutement de 70 techniciens de grade 4 dans plusieurs spécialités. La date limite de candidature est le 12 mars 2027."
   }
  ],
  "news": [
+  {
+   "date": "2026-12-23",
+   "title": "مباراة جديدة: وزارة الصحة والحماية الإجتماعية: مباراة توظيف 70 تقنيا من الدرجة الرابعة في عدة تخصصات. آخر أجل للترشيح هو 12 مارس 2027",
+   "body": "وزارة الصحة والحماية الإجتماعية — 70 منصب — آخر أجل: 2027-03-12",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24032"
+  },
   {
    "date": "2026-12-22",
    "title": "مباراة جديدة: مراكش الجهة للرياضة: مباراة توظيف 01 إطار مكلف بالعشب. آخر أجل للترشيح هو 05 يناير 2027",
@@ -860,15 +846,9 @@
    "title": "مباراة جديدة: جماعات ترابية: مباريات توظيف 2 مهندسا دولة، 16 تقني الدرجة الثالثة و33 تقني الدرجة الرابعة. آخر أجل هو 25 و31 دجنبر 2026 و7 يناير 2027",
    "body": "جماعات ترابية — 2 منصب — آخر أجل: 2026-12-31",
    "link": "https://alwadifa-maroc.com/offre/show/id/23967"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "نتائج ولوائح: نتائج الكتابي لمباراة أطر المختصين دجنبر 2026 – لوائح الناجحين للشفوي",
-   "body": "recrutements.ma",
-   "link": "https://www.recrutements.ma/resultats-ecrit-concours-cadres-specialistes-decembre-2026"
   }
  ],
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -5701,6 +5681,7 @@
   "aef702becf184845",
   "aefa4419684c1f6e",
   "aefe884c668ee762",
+  "af0f4d79c9fb2636",
   "af12c4b26f68b6a4",
   "af13b7b42773de2f",
   "af1598a78d1f6425",
@@ -6406,6 +6387,7 @@
   "c78e47ff55dc1b84",
   "c7a711aed09dad16",
   "c7a76d3107685af7",
+  "c7aa9339cc08f0f8",
   "c7b6b8d8820a406c",
   "c7ba183077770b3e",
   "c7bc36eb7f0d10c1",
