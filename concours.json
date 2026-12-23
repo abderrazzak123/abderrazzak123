@@ -171,16 +171,6 @@
    "title_ar": "مباراة توظيف تقني من الدرجة الرابعة - سلم 8 — إقليم الخميسات - ازحيليكة"
   },
   {
-   "id": "wm-34c8f1363246ce64",
-   "title": "Concours de Recrutement Ministère de la Santé 2027 (1283 postes)",
-   "org": "",
-   "deadline": "2026-12-30",
-   "exam": "",
-   "note": "1283 منصب",
-   "apply": "https://www.alwadifa-mag.com/2026/11/concours-de-recrutement-ministere-de-la_01816152738.html",
-   "title_ar": "مباراة توظيف وزارة الصحة 2027 (1267 منصب)"
-  },
-  {
    "id": "wa-2dc059355d57e653",
    "title": "شركة التنمية وجدة للتهيئة: مباراة توظيف 2 تقنيين متخصصين في الهندسة المدنية. آخر أجل للترشيح هو 30 دجنبر 2026",
    "org": "شركة التنمية وجدة للتهيئة",
@@ -594,6 +584,16 @@
    "apply": "https://alwadifa-maroc.com/offre/show/id/23895",
    "title_fr": "Ministère de la Santé et de la Protection Sociale : concours de recrutement de 120 techniciens 3e grade dans plusieurs spécialités. Date limite : 19 février 2027",
    "org_fr": "Ministère de la Santé et de la Protection Sociale"
+  },
+  {
+   "id": "wm-34c8f1363246ce64",
+   "title": "Concours de Recrutement Ministère de la Santé 2027 (1353 postes)",
+   "org": "",
+   "deadline": "2027-03-12",
+   "exam": "",
+   "note": "1353 منصب",
+   "apply": "https://www.alwadifa-mag.com/2026/11/concours-de-recrutement-ministere-de-la_01816152738.html",
+   "title_ar": "مباراة توظيف وزارة الصحة 2027 (1267 منصب)"
   },
   {
    "id": "wa-af0f4d79c9fb2636",
@@ -6256,6 +6256,7 @@
   "c33adf7dbcd090de",
   "c33cb6842283d03a",
   "c34b27fa5c5acb57",
+  "c34db9856586c369",
   "c350270923beafe2",
   "c353fe3b3c8092c9",
   "c35d26f8486f285a",
