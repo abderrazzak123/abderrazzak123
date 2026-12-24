@@ -659,6 +659,12 @@
  "news": [
   {
    "date": "2026-12-24",
+   "title": "نتائج ولوائح: لوائح مباراة المنتدبين القضائيين 17 يناير 2027",
+   "body": "recrutements.ma",
+   "link": "https://www.recrutements.ma/concours-muntadab-judiciaire-3e-grade-2027"
+  },
+  {
+   "date": "2026-12-24",
    "title": "مباراة جديدة: Concours de recrutement (IRCAM) 2027",
    "body": "آخر أجل: 2027-01-18",
    "link": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-ircam-2027.html"
@@ -890,12 +896,6 @@
    "title": "مباراة جديدة: مجموعة التهيئة العمران: مباريات توظيف 01 مهندس طبوغرافي، 01 إطار قانوني و02 تقنيان متخصصان في الهندسة المدنية. آخر أجل للترشيح هو 26 و29 دجن",
    "body": "مجموعة التهيئة العمران — 01 منصب — آخر أجل: 2026-12-29",
    "link": "https://alwadifa-maroc.com/offre/show/id/23985"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "مباراة جديدة: المديرية الجهوية بجهة كلميم - واد نون: مباراة توظيف 8 أطباء عامون، 4 صيادلة و6 جراحي أسنان من الدرجة الأولى. آخر أجل للترشيح هو 04 يناير 202",
-   "body": "المديرية الجهوية بجهة كلميم - واد نون — 8 منصب — آخر أجل: 2027-01-04",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23983"
   }
  ],
  "updated": "2026-12-24",
@@ -903,6 +903,7 @@
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
   "https://www.maroc-concour.com/ar/outils/calcul-note-bac/",
+  "https://www.recrutements.ma/concours-muntadab-judiciaire-3e-grade-2027",
   "https://www.recrutements.ma/listes-candidats-concours-443-techniciens-finances-27-decembre-2026",
   "https://www.recrutements.ma/nataij-intiqaa-awali-mobara-al-otor-al-mokhtassa-2026",
   "https://www.recrutements.ma/resultats-concours-taalim",
@@ -4341,6 +4342,7 @@
   "7e24de0ab3e21534",
   "7e2b64bd6b561758",
   "7e2ed0263f88261d",
+  "7e33c3841b01a681",
   "7e33d48a4158a6be",
   "7e46f00e543d438e",
   "7e5aaf06a98e8369",
@@ -4856,6 +4858,7 @@
   "8fd3eb648a399c5d",
   "8fe29664fd685ae3",
   "8fe793d1790f9528",
+  "8feac6855786135b",
   "8feb42f2ea22c4dc",
   "8ff769a8ca95f21b",
   "8ffc99b1207e6be7",
@@ -5408,6 +5411,7 @@
   "a3d800d0469bdb49",
   "a3d8915dc695804d",
   "a3dd8445ebaa1ed1",
+  "a3df8cbacfe37cff",
   "a3e0e1dd4d2bb3fa",
   "a3ea9a75c0ed00c9",
   "a3ecff36b1c61128",
