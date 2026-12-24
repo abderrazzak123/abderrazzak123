@@ -1,26 +1,6 @@
 {
  "concours": [
   {
-   "id": "wm-95982103b1b6d361",
-   "title": "Concours de Recrutement Université Abdelmalek Essaâdi 2027",
-   "org": "",
-   "deadline": "2026-12-23",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-universite.html",
-   "title_ar": "مسابقة التوظيف بجامعة عبد المالك السعدي 2027"
-  },
-  {
-   "id": "wa-89e4dca489c1b98e",
-   "title": "مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 08 مكونين منشطين. آخر أجل للترشيح هو 23 دجنبر 2026",
-   "org": "مكتب التكوين المهني وإنعاش الشغل",
-   "deadline": "2026-12-23",
-   "exam": "",
-   "note": "08 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23943",
-   "title_fr": "Office de la formation professionnelle et de la promotion du travail : concours de recrutement de 8 formateurs-animateurs. La date limite de candidature est le 23 décembre 2026."
-  },
-  {
    "id": "wm-15fcd47bc3102c41",
    "title": "Al Akhawayn University recrutement 2027",
    "org": "",
@@ -564,6 +544,16 @@
    "title_fr": "Collectivités territoriales : concours de recrutement de 3 ingénieurs de l’État de 1re classe, 1 infirmier de 1re classe, 25 techniciens de 3e classe et 18 techniciens de 4e classe"
   },
   {
+   "id": "wa-a66f9eecc093bb24",
+   "title": "المعهد الملكي للثقافة الأمازيغية: مباراة توظيف 1 مساعد تقني من الدرجة الثانية لمهمة سائق. آخر أجل للترشيح هو 18 يناير 2027",
+   "org": "المعهد الملكي للثقافة الأمازيغية",
+   "deadline": "2027-01-18",
+   "exam": "",
+   "note": "1 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24037",
+   "title_fr": "Institut Royal de la Culture Amazighe : Concours de recrutement d’1 assistant technique de deuxième grade pour le poste de chauffeur. La date limite de candidature est le 18 janvier 2027."
+  },
+  {
    "id": "wa-db1ca3d2c23b8c21",
    "title": "المعهد الملكي للثقافة الأمازيغية: مباراة توظيف 3 تقنيين من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 18 يناير 2027",
    "org": "المعهد الملكي للثقافة الأمازيغية",
@@ -637,6 +627,12 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-24",
+   "title": "مباراة جديدة: المعهد الملكي للثقافة الأمازيغية: مباراة توظيف 1 مساعد تقني من الدرجة الثانية لمهمة سائق. آخر أجل للترشيح هو 18 يناير 2027",
+   "body": "المعهد الملكي للثقافة الأمازيغية — 1 منصب — آخر أجل: 2027-01-18",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24037"
+  },
   {
    "date": "2026-12-23",
    "title": "مباراة جديدة: Concours Ministère de la Santé 2027 : 702 postes",
@@ -870,15 +866,9 @@
    "title": "مباراة جديدة: المنظمة العربية للتنمية الصناعية والتقييس والتعدين: توظيف 2 إطاران في عدة تخصصات، آخر أجل للترشيح هو 31 دجنبر 2026",
    "body": "المنظمة العربية للتنمية الصناعية والتقييس والتعدين — 2 منصب — آخر أجل: 2026-12-31",
    "link": "https://alwadifa-maroc.com/offre/show/id/23974"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "نتائج ولوائح: لوائح مرشحي مباراة توظيف 443 تقنيا للمالية الدرجة الثالثة 27 دجنبر 2026",
-   "body": "recrutements.ma",
-   "link": "https://www.recrutements.ma/listes-candidats-concours-443-techniciens-finances-27-decembre-2026"
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -5456,6 +5446,7 @@
   "a66014d5c1364a32",
   "a66c3424730ab1b0",
   "a66c961f1cebcb63",
+  "a66f9eecc093bb24",
   "a6900f47304c33a1",
   "a691c4d9c8d5826b",
   "a69c432b6e9c2a9b",
@@ -6328,6 +6319,7 @@
   "c4c950572b44fdb7",
   "c4d009eef7299b6a",
   "c4d20957e7fd27b0",
+  "c4dcfc72dc1dea68",
   "c4e2de4787d5cc3f",
   "c4e4b65fbce49669",
   "c4e8244d44639989",
@@ -7252,6 +7244,7 @@
   "e48b7d9979bdd7d1",
   "e4906fe1b5913a45",
   "e497a37f6c302ad3",
+  "e4b0272a91b471cb",
   "e4b22dc25eed0d5d",
   "e4bb0b1a1e76a49f",
   "e4d533248714a7e0",
