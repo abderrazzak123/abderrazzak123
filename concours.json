@@ -544,6 +544,16 @@
    "title_fr": "Collectivités territoriales : concours de recrutement de 3 ingénieurs de l’État de 1re classe, 1 infirmier de 1re classe, 25 techniciens de 3e classe et 18 techniciens de 4e classe"
   },
   {
+   "id": "wm-1a79c922f44fadc8",
+   "title": "Concours de recrutement (IRCAM) 2027",
+   "org": "",
+   "deadline": "2027-01-18",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-ircam-2027.html",
+   "title_ar": "مسابقة التوظيف (معهد العالم العربي) 2027"
+  },
+  {
    "id": "wa-a66f9eecc093bb24",
    "title": "المعهد الملكي للثقافة الأمازيغية: مباراة توظيف 1 مساعد تقني من الدرجة الثانية لمهمة سائق. آخر أجل للترشيح هو 18 يناير 2027",
    "org": "المعهد الملكي للثقافة الأمازيغية",
@@ -647,6 +657,12 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-24",
+   "title": "مباراة جديدة: Concours de recrutement (IRCAM) 2027",
+   "body": "آخر أجل: 2027-01-18",
+   "link": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-ircam-2027.html"
+  },
   {
    "date": "2026-12-24",
    "title": "مباراة جديدة: صندوق التجهيز الجماعي: مباريات توظيف 06 مناصب في عدة تخصصات. آخر أجل للترشيح هو 18 يناير 2027",
@@ -880,12 +896,6 @@
    "title": "مباراة جديدة: المديرية الجهوية بجهة كلميم - واد نون: مباراة توظيف 8 أطباء عامون، 4 صيادلة و6 جراحي أسنان من الدرجة الأولى. آخر أجل للترشيح هو 04 يناير 202",
    "body": "المديرية الجهوية بجهة كلميم - واد نون — 8 منصب — آخر أجل: 2027-01-04",
    "link": "https://alwadifa-maroc.com/offre/show/id/23983"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "مباراة جديدة: جماعة مراكش: مباراة لتوظيف 42 منصب من مهندسي الدولة وتقنيين من الدرجتين الثالثة والرابعة في مجال الإعلاميات، آخر أجل هو 25 دجنبر",
-   "body": "جماعة مراكش — 42 منصب — آخر أجل: 2026-12-14",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23981"
   }
  ],
  "updated": "2026-12-24",
@@ -1246,6 +1256,7 @@
   "0c5132337192c0a9",
   "0c55bb587fe9dddd",
   "0c5760de1e11e995",
+  "0c5b8e50b3110618",
   "0c66d55298bf76b0",
   "0c7241736a2954ac",
   "0c726ef3e46722e9",
@@ -1659,6 +1670,7 @@
   "1a4eedf2544aa345",
   "1a61a6c5109be1b9",
   "1a64dc968aae61ff",
+  "1a79c922f44fadc8",
   "1a8274c6d5b7c186",
   "1a940ed197776565",
   "1aa2931b718bb54a",
@@ -6939,6 +6951,7 @@
   "d850c6aa7213ab1a",
   "d86b1100ac545f58",
   "d8719e9f6044bc70",
+  "d879a911102adcf6",
   "d87a45e6dacb961e",
   "d88da621facc0dc8",
   "d895a310e75b5cab",
