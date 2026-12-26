@@ -1,56 +1,6 @@
 {
  "concours": [
   {
-   "id": "wm-7bae5f6cc860f741",
-   "title": "Concours Agence Urbaine d'Ouarzazate-Zagora-Tinghir",
-   "org": "",
-   "deadline": "2026-12-25",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/12/concours-agence-urbaine-douarzazate.html",
-   "title_ar": "مسابقة الوكالة الحضرية لورزازات-زاكورة-تينغير"
-  },
-  {
-   "id": "wa-b106700db650712d",
-   "title": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية: مباراة توظيف 03 تقنيي مسابح. آخر أجل للترشيح هو 25 دجنبر 2026",
-   "org": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية",
-   "deadline": "2026-12-25",
-   "exam": "",
-   "note": "03 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23986",
-   "title_fr": "Société Nationale de Réalisation et de Gestion des Installations Sportives : concours de recrutement de 03 techniciens de piscines. La date limite de candidature est le 25 décembre 2026."
-  },
-  {
-   "id": "wa-e840dc2e86979cf1",
-   "title": "جماعة سيدي الطيبي - عمالة القنيطرة: مباريات لتوظيف 17 منصبا من تقنيي الدرجين الثالثة والرابعة وطبيب وممرض من الدرجة الأولى",
-   "org": "جماعة سيدي الطيبي - عمالة القنيطرة",
-   "deadline": "2026-12-25",
-   "exam": "",
-   "note": "17 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23987",
-   "title_fr": "Commune de Sidi El Ayachi - Préfecture de Kénitra : Concours de recrutement pour 17 postes de techniciens de troisième et quatrième grades, un médecin et un infirmier de premier grade"
-  },
-  {
-   "id": "wa-525788899834e162",
-   "title": "جماعة مشور القصبة - عمالة مراكش: مباراة لتوظيف 23 منصبا في عدة درجات وتخصصات، آخر أجل هو 25 دجنبر 2026",
-   "org": "جماعة مشور القصبة - عمالة مراكش",
-   "deadline": "2026-12-25",
-   "exam": "",
-   "note": "23 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23954",
-   "title_fr": "Commune de Mechouar-Kasbah - Préfecture de Marrakech : concours de recrutement de 23 personnes dans différents grades et spécialités. Date limite : 25 décembre 2026."
-  },
-  {
-   "id": "wa-e3701be6de2d0938",
-   "title": "وكالات حضرية: مباريات توظيف 1 مهندس طبوغرافي، 1 مهندس معماري، 1 إطار عالي 2 تقنيان متخصصان و1 سائق. آخر أجل هو 25 دجنبر 2026 و04 يناير 2027",
-   "org": "وكالات حضرية",
-   "deadline": "2026-12-25",
-   "exam": "",
-   "note": "1 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/24023",
-   "title_fr": "Agences urbaines : concours de recrutement de 1 ingénieur topographe, 1 architecte, 1 cadre supérieur, 2 techniciens spécialisés et 1 chauffeur. Les dates limites sont le 25 décembre 2026 et le 4 janvier 2027."
-  },
-  {
    "id": "wa-41a297ba49e1324e",
    "title": "مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 33 منصبا في عدة تخصصات. آخر أجل للترشيح هو 17، 19، 21، 23 و26 دجنبر 2026",
    "org": "مكتب التكوين المهني وإنعاش الشغل",
@@ -898,7 +848,7 @@
    "link": "https://alwadifa-maroc.com/offre/show/id/23990"
   }
  ],
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -4450,6 +4400,7 @@
   "81b65aa948d812f3",
   "81bf1a814414f4ef",
   "81c461169ac5f0e1",
+  "81c572eac119328a",
   "81c596f7652e35fb",
   "81cb99906e0b18ab",
   "81cc7dc26b4dde34",
