@@ -1,16 +1,6 @@
 {
  "concours": [
   {
-   "id": "wa-41a297ba49e1324e",
-   "title": "مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 33 منصبا في عدة تخصصات. آخر أجل للترشيح هو 17، 19، 21، 23 و26 دجنبر 2026",
-   "org": "مكتب التكوين المهني وإنعاش الشغل",
-   "deadline": "2026-12-26",
-   "exam": "",
-   "note": "33 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23966",
-   "title_fr": "Office de la formation professionnelle et de la promotion du travail : concours de recrutement pour 33 postes dans plusieurs spécialités. La date limite de candidature est le 17, le 19, le 21, le 23 et le 26 décembre 2026."
-  },
-  {
    "id": "wa-8923d54f42361536",
    "title": "وزارة الأسرة والتنمية الاجتماعية والمساواة: مباراة لتوظيف مساعد تقني من الدرجة الثانية \"سائق\"، آخر أجل هو 28 دجنبر 2026",
    "org": "وزارة الأسرة والتنمية الاجتماعية والمساواة",
@@ -848,7 +838,7 @@
    "link": "https://alwadifa-maroc.com/offre/show/id/23990"
   }
  ],
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
