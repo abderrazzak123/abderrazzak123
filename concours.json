@@ -554,6 +554,16 @@
    "title_fr": "Commune de Ouasslalt - Province de Ouarzazate : Concours de recrutement de 2 techniciens de grade 4. La date limite de candidature est le 22 janvier 2027."
   },
   {
+   "id": "wa-0cbbfe168da9bcfc",
+   "title": "مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين: الترشيح لتوظيف 3 أطر رئيسية و1 إطار. آخر أجل للترشيح هو 22 يناير 2027",
+   "org": "",
+   "deadline": "2027-01-22",
+   "exam": "",
+   "note": "3 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24056",
+   "title_fr": "Fondation Mohammed VI pour la promotion des œuvres sociales de l’éducation et de la formation : appel à candidatures pour le recrutement de 3 cadres supérieurs et de 1 cadre. La date limite de candidature est le 22 janvier 2027."
+  },
+  {
    "id": "wm-03aa05346265cf26",
    "title": "Concours de Recrutement Ministère de la Santé 2027",
    "org": "",
@@ -607,6 +617,12 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-27",
+   "title": "مباراة جديدة: مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين: الترشيح لتوظيف 3 أطر رئيسية و1 إطار. آخر أجل للترشيح هو 22 يناير 2027",
+   "body": "3 منصب — آخر أجل: 2027-01-22",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24056"
+  },
   {
    "date": "2026-12-27",
    "title": "مباراة جديدة: المجموعة الصحية الترابية فاس مكناس: مباريات توظيف 69 منصبا من أطباء ومهندسين ومتصرفين وتقنيي الدرجة الثالثة، آخر أجل هو 11 يناير 2027",
@@ -840,12 +856,6 @@
    "title": "مباراة جديدة: بنك المغرب: مباريات توظيف 06 مكلفين في عدة تخصصات. آخر أجل للترشيح هو 29 دجنبر 2026",
    "body": "بنك المغرب — 06 منصب — آخر أجل: 2026-12-29",
    "link": "https://alwadifa-maroc.com/offre/show/id/23991"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "مباراة جديدة: شركة التنمية وجدة للتهيئة: مباراة توظيف 2 تقنيين متخصصين في الهندسة المدنية. آخر أجل للترشيح هو 30 دجنبر 2026",
-   "body": "شركة التنمية وجدة للتهيئة — 2 منصب — آخر أجل: 2026-12-30",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23993"
   }
  ],
  "updated": "2026-12-27",
@@ -1218,6 +1228,7 @@
   "0c8a54033e3629cb",
   "0caa6a2ca1a199db",
   "0cb1890b1b4e8f53",
+  "0cbbfe168da9bcfc",
   "0cc296aea38f7042",
   "0cc50aedbca50f3e",
   "0cd238e698982ba1",
