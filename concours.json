@@ -293,6 +293,16 @@
    "title_fr": "Office de la formation professionnelle et de la promotion du travail : concours de recrutement de 05 formateurs dans plusieurs disciplines. La date limite de candidature est le 6 janvier 2027."
   },
   {
+   "id": "wa-93dd2a10ab942797",
+   "title": "الحرس الملكي: مباراة الانخراط في درجة تقنيين متخصصين- وجنود موسقيين وجنود الصف - ذكور وإناث. الترشيح إلى غاية 7 يناير 2027",
+   "org": "الحرس الملكي",
+   "deadline": "2027-01-07",
+   "exam": "",
+   "note": "",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24057",
+   "title_fr": "Garde royale : Concours de recrutement au grade de techniciens spécialisés, de musiciens militaires et de soldats du rang - hommes et femmes. Candidatures jusqu’au 7 janvier 2027"
+  },
+  {
    "id": "wa-f3a9411ee1213b36",
    "title": "جماعات ترابية: مباريات توظيف 2 ممرضي وتقنيي الصحة الدرجة الأولى، و20 تقنيي الدرجتين الثالثة والرابعة. آخر أجل هو 4، 7 يناير 2027",
    "org": "جماعات ترابية",
@@ -618,6 +628,12 @@
  ],
  "news": [
   {
+   "date": "2026-12-28",
+   "title": "مباراة جديدة: الحرس الملكي: مباراة الانخراط في درجة تقنيين متخصصين- وجنود موسقيين وجنود الصف - ذكور وإناث. الترشيح إلى غاية 7 يناير 2027",
+   "body": "الحرس الملكي — آخر أجل: 2027-01-07",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24057"
+  },
+  {
    "date": "2026-12-27",
    "title": "مباراة جديدة: مؤسسة محمد السادس للنهوض بالأعمال الاجتماعية للتربية والتكوين: الترشيح لتوظيف 3 أطر رئيسية و1 إطار. آخر أجل للترشيح هو 22 يناير 2027",
    "body": "3 منصب — آخر أجل: 2027-01-22",
@@ -850,15 +866,9 @@
    "title": "مباراة جديدة: وزارة الداخلية - إقليم الفقيه بن صالح: مباراة توظيف 02 تقنيان من الدرجة الثالثة. آخر أجل للترشيح هو 03 يناير 2027",
    "body": "وزارة الداخلية - إقليم الفقيه بن صالح — 02 منصب — آخر أجل: 2027-01-03",
    "link": "https://alwadifa-maroc.com/offre/show/id/23995"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "مباراة جديدة: بنك المغرب: مباريات توظيف 06 مكلفين في عدة تخصصات. آخر أجل للترشيح هو 29 دجنبر 2026",
-   "body": "بنك المغرب — 06 منصب — آخر أجل: 2026-12-29",
-   "link": "https://alwadifa-maroc.com/offre/show/id/23991"
   }
  ],
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -2874,6 +2884,7 @@
   "4880344527acb513",
   "4882e2da3d2221e3",
   "488e30c7def64f46",
+  "4891a19da5831d72",
   "489820ece261b86b",
   "4899014ada74b4d7",
   "48a299b32e72c3b9",
@@ -4528,6 +4539,7 @@
   "853eabe49c1e694d",
   "853efbf4686c3fe8",
   "854056c82e77bf60",
+  "85444eeb98f7c11f",
   "8553f1301b2d5860",
   "8554d03556fdde2f",
   "855dff0c27e500f3",
@@ -4940,6 +4952,7 @@
   "93d1b3b28b9a72a9",
   "93d4306da6bd2bc6",
   "93d63c190c069a43",
+  "93dd2a10ab942797",
   "93e9bb6541975cd2",
   "93eb50dea1043ab5",
   "94131112b35111fc",
