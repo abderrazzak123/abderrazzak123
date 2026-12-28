@@ -669,6 +669,12 @@
  "news": [
   {
    "date": "2026-12-28",
+   "title": "نتائج ولوائح: لوائح مباريات وزارة العدل 31 يناير 2027",
+   "body": "recrutements.ma",
+   "link": "https://www.recrutements.ma/listes-concours-justice-31-janvier-2027"
+  },
+  {
+   "date": "2026-12-28",
    "title": "مباراة جديدة: Concours de Recrutement Université Ibn Tofail 2027",
    "body": "آخر أجل: 2027-01-12",
    "link": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-universite-ibn.html"
@@ -900,12 +906,6 @@
    "title": "مباراة جديدة: المكتب الوطني للهيدروكاربورات والمعادن: مباراة توظيف تقنيين (2) في الجيولوجيا. آخر أجل للترشيح هو 24 دجنبر 2026",
    "body": "المكتب الوطني للهيدروكاربورات والمعادن — آخر أجل: 2026-12-24",
    "link": "https://alwadifa-maroc.com/offre/show/id/24001"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "مباراة جديدة: المكتب الوطني للهيدروكاربورات والمعادن: مباراة توظيف تقني في الجيوفيزيك والجيولوجيا. آخر أجل للترشيح هو 31 دجنبر 2026",
-   "body": "المكتب الوطني للهيدروكاربورات والمعادن — آخر أجل: 2026-12-31",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24002"
   }
  ],
  "updated": "2026-12-28",
@@ -915,6 +915,7 @@
   "https://www.maroc-concour.com/ar/outils/calcul-note-bac/",
   "https://www.recrutements.ma/concours-muntadab-judiciaire-3e-grade-2027",
   "https://www.recrutements.ma/listes-candidats-concours-443-techniciens-finances-27-decembre-2026",
+  "https://www.recrutements.ma/listes-concours-justice-31-janvier-2027",
   "https://www.recrutements.ma/nataij-intiqaa-awali-mobara-al-otor-al-mokhtassa-2026",
   "https://www.recrutements.ma/resultats-concours-taalim",
   "https://www.recrutements.ma/resultats-ecrit-concours-cadres-specialistes-decembre-2026",
