@@ -1,16 +1,6 @@
 {
  "concours": [
   {
-   "id": "wa-8923d54f42361536",
-   "title": "وزارة الأسرة والتنمية الاجتماعية والمساواة: مباراة لتوظيف مساعد تقني من الدرجة الثانية \"سائق\"، آخر أجل هو 28 دجنبر 2026",
-   "org": "وزارة الأسرة والتنمية الاجتماعية والمساواة",
-   "deadline": "2026-12-28",
-   "exam": "",
-   "note": "",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23972",
-   "title_fr": "Ministère de la Famille, du Développement social et de l’Égalité : concours de recrutement d’un assistant technique de deuxième grade « chauffeur », date limite : 28 décembre 2026"
-  },
-  {
    "id": "wa-a8c253c689023683",
    "title": "بنك المغرب: مباريات توظيف 06 مكلفين في عدة تخصصات. آخر أجل للترشيح هو 29 دجنبر 2026",
    "org": "بنك المغرب",
@@ -403,6 +393,15 @@
    "title_ar": "مسابقة وزارة الصناعة 2027 (35 وظيفة)"
   },
   {
+   "id": "wa-97ba6825ace19c12",
+   "title": "جامعة سيدي محمد بن عبد الله بفاس: مباريات توظيف 4 تقنيين من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 13 يناير 2027",
+   "org": "جامعة سيدي محمد بن عبد الله بفاس",
+   "deadline": "2027-01-13",
+   "exam": "",
+   "note": "4 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24063"
+  },
+  {
    "id": "wa-0239568ded3ed469",
    "title": "جماعة ميكس - إقليم مولاي يعقوب: مباراة توظيف 3 تقنيين من الدرجة الثالثة و1 تقني من الدرجة الرابعة. آخر أجل للترشيح هو 13 يناير 2027",
    "org": "جماعة ميكس - إقليم مولاي يعقوب",
@@ -668,6 +667,12 @@
  ],
  "news": [
   {
+   "date": "2026-12-29",
+   "title": "مباراة جديدة: جامعة سيدي محمد بن عبد الله بفاس: مباريات توظيف 4 تقنيين من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 13 يناير 2027",
+   "body": "جامعة سيدي محمد بن عبد الله بفاس — 4 منصب — آخر أجل: 2027-01-13",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24063"
+  },
+  {
    "date": "2026-12-28",
    "title": "نتائج ولوائح: لوائح مباريات وزارة العدل 31 يناير 2027",
    "body": "recrutements.ma",
@@ -900,15 +905,9 @@
    "title": "مباراة جديدة: Concours Conseil national des droits de l'Homme 2027",
    "body": "آخر أجل: 2027-01-08",
    "link": "https://www.alwadifa-mag.com/2026/12/concours-conseil-national-des-droits-de.html"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "مباراة جديدة: المكتب الوطني للهيدروكاربورات والمعادن: مباراة توظيف تقنيين (2) في الجيولوجيا. آخر أجل للترشيح هو 24 دجنبر 2026",
-   "body": "المكتب الوطني للهيدروكاربورات والمعادن — آخر أجل: 2026-12-24",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24001"
   }
  ],
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -2548,6 +2547,7 @@
   "3baafc3dd0641779",
   "3badcefc113e1820",
   "3bae0b61e710c581",
+  "3bc39aa9f2e15cfe",
   "3bc6bb20ded750c5",
   "3bcbfbd2dccc725c",
   "3bd08ce716e22532",
@@ -5111,6 +5111,7 @@
   "97a8ffaa4b6dd04f",
   "97b05ee135e54d9e",
   "97b54f7de211f0e8",
+  "97ba6825ace19c12",
   "97bbddc0d8192dc8",
   "97c4329a1c907936",
   "97cfbbeebddca6b2",
