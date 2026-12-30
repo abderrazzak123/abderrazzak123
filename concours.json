@@ -1,26 +1,6 @@
 {
  "concours": [
   {
-   "id": "wa-a8c253c689023683",
-   "title": "بنك المغرب: مباريات توظيف 06 مكلفين في عدة تخصصات. آخر أجل للترشيح هو 29 دجنبر 2026",
-   "org": "بنك المغرب",
-   "deadline": "2026-12-29",
-   "exam": "",
-   "note": "06 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23991",
-   "title_fr": "Bank Al-Maghrib : Concours de recrutement de 6 collaborateurs dans plusieurs spécialités. La date limite de candidature est le 29 décembre 2026."
-  },
-  {
-   "id": "wa-c6099cfd948e696c",
-   "title": "مجموعة التهيئة العمران: مباريات توظيف 01 مهندس طبوغرافي، 01 إطار قانوني و02 تقنيان متخصصان في الهندسة المدنية. آخر أجل للترشيح هو 26 و29 دجن",
-   "org": "مجموعة التهيئة العمران",
-   "deadline": "2026-12-29",
-   "exam": "",
-   "note": "01 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23985",
-   "title_fr": "Groupe Al-Imrane : Concours de recrutement d'un (01) ingénieur topographe, d'un (01) juriste et de deux (02) techniciens spécialisés en génie civil. La date limite de candidature est le 26 et le 29 décembre."
-  },
-  {
    "id": "ep-c7259a97-09c2-4050-893a-c2226569266d",
    "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de khemisset - EZZHILIGA",
    "org": "",
@@ -480,7 +460,8 @@
    "deadline": "2027-01-14",
    "exam": "",
    "note": "08 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/24066"
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24066",
+   "title_fr": "Agence du bassin hydraulique d'Oum Er-Rbia : 8 concours de recrutement à différents grades. La date limite de candidature est le 14 janvier 2027."
   },
   {
    "id": "ep-3d0d7c43-34b5-4e4b-ba57-02da6200dbd0",
@@ -531,15 +512,6 @@
    "note": "03 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/24050",
    "title_fr": "Commune de Ras El Oued - Province d'El Hajeb : Concours de recrutement de 3 techniciens de grade 3 et d'1 technicien de grade 4. La date limite de dépôt des candidatures est le 15 janvier 2027."
-  },
-  {
-   "id": "wa-81badbf810c902df",
-   "title": "وكالات حضرية: مباريات توظيف 05 مهندسين معماريين، 03 مهندسي الدولة و02 تقنيان متخصصان. آخر أجل للترشيح هو 08، 13 و15 يناير 2027",
-   "org": "وكالات حضرية",
-   "deadline": "2027-01-15",
-   "exam": "",
-   "note": "05 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/24065"
   },
   {
    "id": "wm-1a79c922f44fadc8",
@@ -598,7 +570,8 @@
    "deadline": "2027-01-22",
    "exam": "",
    "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-abhsm-2027.html"
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-abhsm-2027.html",
+   "title_ar": "مسابقة التوظيف (ABHSM) 2027"
   },
   {
    "id": "wa-97cfbbeebddca6b2",
@@ -639,6 +612,16 @@
    "note": "3 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/24056",
    "title_fr": "Fondation Mohammed VI pour la promotion des œuvres sociales de l’éducation et de la formation : appel à candidatures pour le recrutement de 3 cadres supérieurs et de 1 cadre. La date limite de candidature est le 22 janvier 2027."
+  },
+  {
+   "id": "wa-81badbf810c902df",
+   "title": "وكالات حضرية: مباريات توظيف 05 مهندسين معماريين، 03 مهندسي الدولة، 01 إطار و02 تقنيان متخصصان. آخر أجل للترشيح هو 08، 13، 15 و22 يناير 2027",
+   "org": "وكالات حضرية",
+   "deadline": "2027-01-22",
+   "exam": "",
+   "note": "05 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24065",
+   "title_fr": "Agences urbaines : concours de recrutement de 05 architectes, 03 ingénieurs d'État, 01 cadre et 02 techniciens spécialisés. Les dates limites de candidature sont les 8, 13, 15 et 22 janvier 2027."
   },
   {
    "id": "wm-03aa05346265cf26",
@@ -935,7 +918,7 @@
    "link": "https://alwadifa-maroc.com/offre/show/id/24008"
   }
  ],
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -3195,6 +3178,7 @@
   "514add3c0ddd82fc",
   "514cf1b04cb1adcb",
   "514e0d168160057d",
+  "515f9646140d18da",
   "5165984fb9869035",
   "516e65082c8e7752",
   "517beaa21dafd733",
@@ -5638,6 +5622,7 @@
   "a8a0d36695de51f2",
   "a8a716affdaf0aa9",
   "a8c253c689023683",
+  "a8c5854f1a5f996f",
   "a8cc48745d85ee51",
   "a8dea066d8bb459f",
   "a8e793185d53380b",
@@ -5705,6 +5690,7 @@
   "ab7a35d22909842e",
   "ab7cb5d09e5e3afe",
   "ab83bfc4fe405988",
+  "ab8722a2de9e7657",
   "ab8b819ec75a68c4",
   "ab95fff3df091a90",
   "ab9cb6570d9f0fea",
@@ -7013,6 +6999,7 @@
   "d7da744b38b93efa",
   "d7db8572b573becf",
   "d7e44bf6d859519b",
+  "d7e9178bbb7f1b01",
   "d7eb3bd8af790f53",
   "d806400467cf88d6",
   "d80bd6df0b90e842",
