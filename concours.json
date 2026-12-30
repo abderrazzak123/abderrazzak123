@@ -383,6 +383,16 @@
    "title_ar": "مسابقة التوظيف بوزارة الاقتصاد والمالية 2027 (25 وظيفة)"
   },
   {
+   "id": "wm-83bf8644c34a1dd1",
+   "title": "Concours de Recrutement SNTL 2027",
+   "org": "",
+   "deadline": "2027-01-13",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-sntl-2027.html",
+   "title_ar": "مسابقة التوظيف في المكتب الوطني للنقل البري 2027"
+  },
+  {
    "id": "wa-97ba6825ace19c12",
    "title": "جامعة سيدي محمد بن عبد الله بفاس: مباريات توظيف 4 تقنيين من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 13 يناير 2027",
    "org": "جامعة سيدي محمد بن عبد الله بفاس",
@@ -594,6 +604,16 @@
    "title_fr": "Caisse d'équipement collectif : concours de recrutement pour 6 postes dans plusieurs spécialités. La date limite de dépôt des candidatures est le 18 janvier 2027."
   },
   {
+   "id": "wa-402dd19037cf3ed8",
+   "title": "المديرية الجهوية للصحة والحماية الاجتماعية بجهة مراكش - آسفي: مباراة توظيف 25 طبيبا عاما من الدرجة الأولى. آخر أجل للترشيح هو 21 يناير 2027",
+   "org": "المديرية الجهوية للصحة والحماية الاجتماعية بجهة مراكش - آسفي",
+   "deadline": "2027-01-21",
+   "exam": "",
+   "note": "25 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24074",
+   "title_fr": "Direction régionale de la santé et de la protection sociale de la région de Marrakech-Safi : concours de recrutement de 25 médecins généralistes de grade 1. La date limite de candidature est le 21 janvier 2027."
+  },
+  {
    "id": "wm-2cc210fa5f5078b9",
    "title": "Concours de Recrutement Fondation Mohammed VI",
    "org": "",
@@ -727,6 +747,18 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-30",
+   "title": "مباراة جديدة: Concours de Recrutement SNTL 2027",
+   "body": "آخر أجل: 2027-01-13",
+   "link": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-sntl-2027.html"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "مباراة جديدة: المديرية الجهوية للصحة والحماية الاجتماعية بجهة مراكش - آسفي: مباراة توظيف 25 طبيبا عاما من الدرجة الأولى. آخر أجل للترشيح هو 21 يناير 2027",
+   "body": "المديرية الجهوية للصحة والحماية الاجتماعية بجهة مراكش - آسفي — 25 منصب — آخر أجل: 2027-01-21",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24074"
+  },
   {
    "date": "2026-12-30",
    "title": "مباراة جديدة: Concours Recrutement Ministère de l’Economie et des Finances 2027 (25 Postes)",
@@ -954,18 +986,6 @@
    "title": "مباراة جديدة: وكالات حضرية: مباريات توظيف 1 مهندس طبوغرافي، 1 مهندس معماري، 1 إطار عالي 2 تقنيان متخصصان و1 سائق. آخر أجل هو 25 دجنبر 2026 و04 يناير 2027",
    "body": "وكالات حضرية — 1 منصب — آخر أجل: 2026-12-25",
    "link": "https://alwadifa-maroc.com/offre/show/id/24023"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "مباراة جديدة: جماعة تيزنيت: مباراة لتوظيف 11 منصب من تقنيي الدرجة الثالثة والرابعة وتقني الصحة وطبيب عام وبيطري ومهندس معماري، آخر أجل هو 8 يناير 2027",
-   "body": "جماعة تيزنيت — 11 منصب — آخر أجل: 2027-01-08",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24021"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "مباراة جديدة: المنظمة الدولية للهجرة بالمغرب: توظيف 3 أطر في تخصصات مختلفة بمدينتي الرباط والدار البيضاء، آخر أجل للترشيح هو 21 دجنبر 2026",
-   "body": "المنظمة الدولية للهجرة بالمغرب — 3 منصب — آخر أجل: 2026-12-21",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24018"
   }
  ],
  "updated": "2026-12-30",
@@ -2740,6 +2760,7 @@
   "401beb2d2ac5f932",
   "401ec93d0a775dec",
   "4024d0f4c69e2628",
+  "402dd19037cf3ed8",
   "4032f96364b1e8e9",
   "404c77e0c65f9c2b",
   "404cf7b8c9140f0e",
@@ -4599,6 +4620,7 @@
   "83a55845a42994ce",
   "83b0d4ed3930ca42",
   "83ba1073efe0b440",
+  "83bf8644c34a1dd1",
   "83cbc96e391eb6eb",
   "83ccb7d9b56ac143",
   "83d5c8ac82d95c7d",
