@@ -494,6 +494,16 @@
    "title_fr": "Commune de Fnideq - Préfecture de M'diq-Fnideq : Concours de recrutement de 15 techniciens de grade 4. La date limite de candidature est le 14 janvier 2027."
   },
   {
+   "id": "wm-fcf9905e4e482d70",
+   "title": "مباراة مهنية للتعيين في الدرجة الأولى من إطار أستاذ التعليم الثانوي التأهيلي",
+   "org": "",
+   "deadline": "2027-01-14",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2026/12/blog-post.html",
+   "title_fr": "Concours professionnel pour le recrutement au premier grade du corps des professeurs de l’enseignement secondaire qualifiant"
+  },
+  {
    "id": "wa-ef7987e01981c7b3",
    "title": "وزارة الاقتصاد والمالية والنجاعة العمومية: مباراة توظيف 100 مساعد إداري للمالية من الدرجة الثانية. آخر أجل للترشيح هو 14 يناير 2027",
    "org": "وزارة الاقتصاد والمالية والنجاعة العمومية",
@@ -769,6 +779,12 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "مباراة جديدة: مباراة مهنية للتعيين في الدرجة الأولى من إطار أستاذ التعليم الثانوي التأهيلي",
+   "body": "آخر أجل: 2027-01-14",
+   "link": "https://www.alwadifa-mag.com/2026/12/blog-post.html"
+  },
+  {
+   "date": "2026-12-31",
    "title": "مباراة جديدة: Concours SRM Casablanca 2027 (+300 postes)",
    "body": "300 منصب — آخر أجل: 2027-01-03",
    "link": "https://www.alwadifa-mag.com/2026/12/concours-srm-casablanca-2027-300-postes.html"
@@ -1000,12 +1016,6 @@
    "title": "مباراة جديدة: جماعة وسلسات - إقليم ورزازات: مباراة توظيف 02 تقنيان من الدرجة الرابعة. آخر أجل للترشيح هو 22 يناير 2027",
    "body": "جماعة وسلسات - إقليم ورزازات — 02 منصب — آخر أجل: 2027-01-22",
    "link": "https://alwadifa-maroc.com/offre/show/id/24034"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "مباراة جديدة: وزارة الصحة والحماية الإجتماعية: مباراة توظيف 70 تقنيا من الدرجة الرابعة في عدة تخصصات. آخر أجل للترشيح هو 12 مارس 2027",
-   "body": "وزارة الصحة والحماية الإجتماعية — 70 منصب — آخر أجل: 2027-03-12",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24032"
   }
  ],
  "updated": "2026-12-31",
@@ -8124,6 +8134,7 @@
   "fc9effdd0b52eda5",
   "fca649186c7d1ce9",
   "fcb2ef1b25d46a11",
+  "fcf9905e4e482d70",
   "fd00736912667bcb",
   "fd123bad86d044dd",
   "fd183d266b7ff93d",
