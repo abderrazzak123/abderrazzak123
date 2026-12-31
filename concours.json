@@ -163,6 +163,16 @@
    "title_fr": "Atlas Multiservices : Candidatures pour le recrutement de 115 techniciens aéronautiques. Candidatures avant le 1er janvier 2027"
   },
   {
+   "id": "wm-c601cb897031ac17",
+   "title": "Concours SRM Casablanca 2027 (+300 postes)",
+   "org": "",
+   "deadline": "2027-01-03",
+   "exam": "",
+   "note": "300 منصب",
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-srm-casablanca-2027-300-postes.html",
+   "title_ar": "مسابقة المدرسة العليا للمهندسين بالدار البيضاء 2027 (أكثر من 300 منصب)"
+  },
+  {
    "id": "wa-397de76b4d19e07a",
    "title": "وزارة الداخلية - إقليم الفقيه بن صالح: مباراة توظيف 01 مهندس الدولة من الدرجة الأولى. آخر أجل للترشيح هو 03 يناير 2027",
    "org": "وزارة الداخلية - إقليم الفقيه بن صالح",
@@ -434,6 +444,16 @@
    "title_fr": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Insertion économique : Concours de recrutement de 35 postes d’ingénieurs, d’administrateurs, de techniciens et d’assistants techniques dans plusieurs spécialités"
   },
   {
+   "id": "wm-7a8624b9f92e18f9",
+   "title": "Concours Ministère de l’Intérieur 2027 (160 postes)",
+   "org": "",
+   "deadline": "2027-01-14",
+   "exam": "",
+   "note": "160 منصب",
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-ministere-de-linterieur-2027.html",
+   "title_ar": "مسابقة وزارة الداخلية 2027 (160 وظيفة)"
+  },
+  {
    "id": "wm-27bf12a938f0a805",
    "title": "Concours Recrutement Ministère de l’Economie et des Finances 2027 (125 Postes)",
    "org": "",
@@ -482,6 +502,16 @@
    "note": "100 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/24078",
    "title_fr": "Ministère de l'Économie, des Finances et de l'Efficacité Publique : Concours de recrutement de 100 assistants administratifs des finances de grade 2. La date limite de candidature est le 14 janvier 2027."
+  },
+  {
+   "id": "wa-73b0699793bf17ef",
+   "title": "وزارة الداخلية: مباراة توظيف 120 تقنيا من الدرجة الثالثة تخصص الهندسة المدنية. آخر أجل هو 14 يناير 2027",
+   "org": "وزارة الداخلية",
+   "deadline": "2027-01-14",
+   "exam": "2026-12-31",
+   "note": "120 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24079",
+   "title_fr": "Ministère de l'Intérieur : Concours de recrutement de 120 techniciens de grade 3, spécialité génie civil. La date limite est le 14 janvier 2027."
   },
   {
    "id": "wa-989fd63a837c261a",
@@ -739,6 +769,24 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "مباراة جديدة: Concours SRM Casablanca 2027 (+300 postes)",
+   "body": "300 منصب — آخر أجل: 2027-01-03",
+   "link": "https://www.alwadifa-mag.com/2026/12/concours-srm-casablanca-2027-300-postes.html"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "مباراة جديدة: Concours Ministère de l’Intérieur 2027 (160 postes)",
+   "body": "160 منصب — آخر أجل: 2027-01-14",
+   "link": "https://www.alwadifa-mag.com/2026/12/concours-ministere-de-linterieur-2027.html"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "مباراة جديدة: وزارة الداخلية: مباراة توظيف 120 تقنيا من الدرجة الثالثة تخصص الهندسة المدنية. آخر أجل هو 14 يناير 2027",
+   "body": "وزارة الداخلية — 120 منصب — آخر أجل: 2027-01-14",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24079"
+  },
+  {
+   "date": "2026-12-31",
    "title": "مباراة جديدة: وزارة الاقتصاد والمالية والنجاعة العمومية: مباراة توظيف 100 مساعد إداري للمالية من الدرجة الثانية. آخر أجل للترشيح هو 14 يناير 2027",
    "body": "وزارة الاقتصاد والمالية والنجاعة العمومية — 100 منصب — آخر أجل: 2027-01-14",
    "link": "https://alwadifa-maroc.com/offre/show/id/24078"
@@ -958,24 +1006,6 @@
    "title": "مباراة جديدة: وزارة الصحة والحماية الإجتماعية: مباراة توظيف 70 تقنيا من الدرجة الرابعة في عدة تخصصات. آخر أجل للترشيح هو 12 مارس 2027",
    "body": "وزارة الصحة والحماية الإجتماعية — 70 منصب — آخر أجل: 2027-03-12",
    "link": "https://alwadifa-maroc.com/offre/show/id/24032"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "مباراة جديدة: مراكش الجهة للرياضة: مباراة توظيف 01 إطار مكلف بالعشب. آخر أجل للترشيح هو 05 يناير 2027",
-   "body": "مراكش الجهة للرياضة — 01 منصب — آخر أجل: 2027-01-05",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24030"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "مباراة جديدة: مراكش الجهة للرياضة: مباراة توظيف 01 مسؤول العمليات. آخر أجل للترشيح هو 05 يناير 2027",
-   "body": "مراكش الجهة للرياضة — 01 منصب — آخر أجل: 2027-01-05",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24029"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "مباراة جديدة: مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 05 مكونين في عدة تخصصات. آخر أجل للترشيح هو 06 يناير 2027",
-   "body": "مكتب التكوين المهني وإنعاش الشغل — 05 منصب — آخر أجل: 2027-01-06",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24028"
   }
  ],
  "updated": "2026-12-31",
@@ -4185,6 +4215,7 @@
   "737fd33559629c3a",
   "73a353061cd8d153",
   "73afb0b6778f4d04",
+  "73b0699793bf17ef",
   "73b303ac60975230",
   "73b7a5d1b4c74650",
   "73b847aa45572330",
@@ -4357,6 +4388,7 @@
   "7a6217df6892d6aa",
   "7a69056eb0e2665e",
   "7a726a02601768e8",
+  "7a8624b9f92e18f9",
   "7a8a8298194ba99b",
   "7a9549f8ccff6e08",
   "7a955cfed12d6216",
@@ -6524,6 +6556,7 @@
   "c5ed6128889dc8aa",
   "c5efaf4015b7fd9f",
   "c5f52a711224c6e4",
+  "c601cb897031ac17",
   "c60716acd53e2420",
   "c6099cfd948e696c",
   "c61166052d99d4b3",
