@@ -474,6 +474,15 @@
    "title_fr": "Commune de Fnideq - Préfecture de M'diq-Fnideq : Concours de recrutement de 15 techniciens de grade 4. La date limite de candidature est le 14 janvier 2027."
   },
   {
+   "id": "wa-ef7987e01981c7b3",
+   "title": "وزارة الاقتصاد والمالية والنجاعة العمومية: مباراة توظيف 100 مساعد إداري للمالية من الدرجة الثانية. آخر أجل للترشيح هو 14 يناير 2027",
+   "org": "وزارة الاقتصاد والمالية والنجاعة العمومية",
+   "deadline": "2027-01-14",
+   "exam": "",
+   "note": "100 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24078"
+  },
+  {
    "id": "wa-989fd63a837c261a",
    "title": "وكالة الحوض المائي لأم الربيع: مباريات توظيف 08 في عدة درجات. آخر أجل للترشيح هو 14 يناير 2027",
    "org": "وكالة الحوض المائي لأم الربيع",
@@ -729,6 +738,12 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "مباراة جديدة: وزارة الاقتصاد والمالية والنجاعة العمومية: مباراة توظيف 100 مساعد إداري للمالية من الدرجة الثانية. آخر أجل للترشيح هو 14 يناير 2027",
+   "body": "وزارة الاقتصاد والمالية والنجاعة العمومية — 100 منصب — آخر أجل: 2027-01-14",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24078"
+  },
+  {
+   "date": "2026-12-31",
    "title": "نتائج ولوائح: نتائج مباراة الأطر المختصة 2026 النهائية ولوائح الانتظار PDF حسب الجهات",
    "body": "recrutements.ma",
    "link": "https://www.recrutements.ma/resultats-concours-cadres-specialises-2026"
@@ -960,12 +975,6 @@
    "title": "مباراة جديدة: مكتب التكوين المهني وإنعاش الشغل: مباريات توظيف 05 مكونين في عدة تخصصات. آخر أجل للترشيح هو 06 يناير 2027",
    "body": "مكتب التكوين المهني وإنعاش الشغل — 05 منصب — آخر أجل: 2027-01-06",
    "link": "https://alwadifa-maroc.com/offre/show/id/24028"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "مباراة جديدة: Al Akhawayn University recrutement 2027",
-   "body": "آخر أجل: 2026-12-24",
-   "link": "https://www.alwadifa-mag.com/2026/12/al-akhawayn-university-recrutement-2027.html"
   }
  ],
  "updated": "2026-12-31",
@@ -7698,6 +7707,7 @@
   "ef675068dc5924d8",
   "ef6880a2147c6a6b",
   "ef6ec97109963995",
+  "ef7987e01981c7b3",
   "ef99095395869221",
   "efa4cb36ba6b946f",
   "efabf8e20218677a",
