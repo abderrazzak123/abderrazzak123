@@ -1,36 +1,6 @@
 {
  "concours": [
   {
-   "id": "ep-c7259a97-09c2-4050-893a-c2226569266d",
-   "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9 Province de khemisset - EZZHILIGA",
-   "org": "",
-   "deadline": "2026-12-30",
-   "exam": "2027-01-31",
-   "note": "4 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/c7259a97-09c2-4050-893a-c2226569266d",
-   "title_ar": "مباراة توظيف تقني من الدرجة الثالثة - سلم 9 — إقليم الخميسات - ازحيليكة"
-  },
-  {
-   "id": "ep-35a928ed-d8e5-4555-8daf-fa89a806a698",
-   "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8 Province de khemisset - EZZHILIGA",
-   "org": "",
-   "deadline": "2026-12-30",
-   "exam": "2027-01-31",
-   "note": "2 منصب",
-   "apply": "https://www.emploi-public.ma/fr/concours/details/35a928ed-d8e5-4555-8daf-fa89a806a698",
-   "title_ar": "مباراة توظيف تقني من الدرجة الرابعة - سلم 8 — إقليم الخميسات - ازحيليكة"
-  },
-  {
-   "id": "wa-2dc059355d57e653",
-   "title": "شركة التنمية وجدة للتهيئة: مباراة توظيف 2 تقنيين متخصصين في الهندسة المدنية. آخر أجل للترشيح هو 30 دجنبر 2026",
-   "org": "شركة التنمية وجدة للتهيئة",
-   "deadline": "2026-12-30",
-   "exam": "",
-   "note": "2 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/23993",
-   "title_fr": "Société de Développement et d'Aménagement de Oujda : Concours de recrutement de 2 techniciens spécialisés en génie civil. La date limite de candidature est le 30 décembre 2026."
-  },
-  {
    "id": "wm-6f6b278e819c1938",
    "title": "Concours Ministère de l’Equipement, de l’Eau et des Forêts 2027",
    "org": "",
@@ -393,6 +363,16 @@
    "title_ar": "مسابقة التوظيف في المكتب الوطني للنقل البري 2027"
   },
   {
+   "id": "wa-4b205f9da2d0e1e1",
+   "title": "الشركة الوطنية للنقل والوسائل اللوجيستيكية: مباراة توظيف 3 أطر عليا في المعلوميات. آخر أجل للترشيح هو 13 يناير 2027",
+   "org": "الشركة الوطنية للنقل والوسائل اللوجيستيكية",
+   "deadline": "2027-01-13",
+   "exam": "",
+   "note": "3 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24076",
+   "title_fr": "Société Nationale de Transport et de Logistique : concours de recrutement de 3 cadres supérieurs en informatique. La date limite de candidature est le 13 janvier 2027."
+  },
+  {
    "id": "wa-97ba6825ace19c12",
    "title": "جامعة سيدي محمد بن عبد الله بفاس: مباريات توظيف 4 تقنيين من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 13 يناير 2027",
    "org": "جامعة سيدي محمد بن عبد الله بفاس",
@@ -748,6 +728,24 @@
  ],
  "news": [
   {
+   "date": "2026-12-31",
+   "title": "نتائج ولوائح: نتائج مباراة الأطر المختصة 2026 النهائية ولوائح الانتظار PDF حسب الجهات",
+   "body": "recrutements.ma",
+   "link": "https://www.recrutements.ma/resultats-concours-cadres-specialises-2026"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "نتائج ولوائح: نتائج مباراة التعليم 2026 النهائية ولوائح الانتظار PDF حسب الجهات",
+   "body": "recrutements.ma",
+   "link": "https://www.recrutements.ma/resultats-concours-enseignement-2026"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "مباراة جديدة: الشركة الوطنية للنقل والوسائل اللوجيستيكية: مباراة توظيف 3 أطر عليا في المعلوميات. آخر أجل للترشيح هو 13 يناير 2027",
+   "body": "الشركة الوطنية للنقل والوسائل اللوجيستيكية — 3 منصب — آخر أجل: 2027-01-13",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24076"
+  },
+  {
    "date": "2026-12-30",
    "title": "مباراة جديدة: Concours de Recrutement SNTL 2027",
    "body": "آخر أجل: 2027-01-13",
@@ -968,27 +966,9 @@
    "title": "مباراة جديدة: Al Akhawayn University recrutement 2027",
    "body": "آخر أجل: 2026-12-24",
    "link": "https://www.alwadifa-mag.com/2026/12/al-akhawayn-university-recrutement-2027.html"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "مباراة جديدة: جماعة تاسريرت - إقليم تيزنيت: مباراة توظيف 3 تقنيين من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 11 يناير 2027",
-   "body": "جماعة تاسريرت - إقليم تيزنيت — 3 منصب — آخر أجل: 2027-01-11",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24025"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "مباراة جديدة: جماعة ميكس - إقليم مولاي يعقوب: مباراة توظيف 3 تقنيين من الدرجة الثالثة و1 تقني من الدرجة الرابعة. آخر أجل للترشيح هو 13 يناير 2027",
-   "body": "جماعة ميكس - إقليم مولاي يعقوب — 3 منصب — آخر أجل: 2027-01-13",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24026"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "مباراة جديدة: وكالات حضرية: مباريات توظيف 1 مهندس طبوغرافي، 1 مهندس معماري، 1 إطار عالي 2 تقنيان متخصصان و1 سائق. آخر أجل هو 25 دجنبر 2026 و04 يناير 2027",
-   "body": "وكالات حضرية — 1 منصب — آخر أجل: 2026-12-25",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24023"
   }
  ],
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -997,6 +977,8 @@
   "https://www.recrutements.ma/listes-candidats-concours-443-techniciens-finances-27-decembre-2026",
   "https://www.recrutements.ma/listes-concours-justice-31-janvier-2027",
   "https://www.recrutements.ma/nataij-intiqaa-awali-mobara-al-otor-al-mokhtassa-2026",
+  "https://www.recrutements.ma/resultats-concours-cadres-specialises-2026",
+  "https://www.recrutements.ma/resultats-concours-enseignement-2026",
   "https://www.recrutements.ma/resultats-concours-taalim",
   "https://www.recrutements.ma/resultats-ecrit-concours-cadres-specialistes-decembre-2026",
   "https://www.recrutements.ma/نتائج-مباراة-ادارة-السجون",
@@ -3073,6 +3055,7 @@
   "4af891ee3baba258",
   "4b00e23f59d953e2",
   "4b0ba02a5797a6c8",
+  "4b205f9da2d0e1e1",
   "4b2d36dcc435bc06",
   "4b47953f3e777e31",
   "4b5670d2c74ca267",
@@ -6216,6 +6199,7 @@
   "bae83d28faf28dbe",
   "baed3f99240aeceb",
   "baf8d038f80d014b",
+  "bb0a546d1265f969",
   "bb15ff4550997bdb",
   "bb1b33eed6aa7bdd",
   "bb26eaaeec3af9ee",
@@ -6795,6 +6779,7 @@
   "ce74d60cdb8496a0",
   "ce812abbf4e2d0fb",
   "ce83ec3d405b7c0b",
+  "ce84e07f198077e8",
   "ce92bbf69f346624",
   "ce9ac5f4d24dbeb0",
   "cec6bdf80ba5e7b8",
@@ -6812,6 +6797,7 @@
   "cf054dfc78552881",
   "cf0bb79313803e36",
   "cf1089a9d8e79766",
+  "cf31af3678f3b2fd",
   "cf3c1243b65c6997",
   "cf3e0972ceba1d07",
   "cf40107ffc29aa75",
