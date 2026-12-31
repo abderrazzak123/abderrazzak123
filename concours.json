@@ -343,16 +343,6 @@
    "title_ar": "مسابقة وزارة الصناعة 2027 (35 وظيفة)"
   },
   {
-   "id": "wm-27bf12a938f0a805",
-   "title": "Concours Recrutement Ministère de l’Economie et des Finances 2027 (25 Postes)",
-   "org": "",
-   "deadline": "2027-01-13",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2026/12/concours-recrutement-ministere-de.html",
-   "title_ar": "مسابقة التوظيف بوزارة الاقتصاد والمالية 2027 (25 وظيفة)"
-  },
-  {
    "id": "wm-83bf8644c34a1dd1",
    "title": "Concours de Recrutement SNTL 2027",
    "org": "",
@@ -444,6 +434,16 @@
    "title_fr": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Insertion économique : Concours de recrutement de 35 postes d’ingénieurs, d’administrateurs, de techniciens et d’assistants techniques dans plusieurs spécialités"
   },
   {
+   "id": "wm-27bf12a938f0a805",
+   "title": "Concours Recrutement Ministère de l’Economie et des Finances 2027 (125 Postes)",
+   "org": "",
+   "deadline": "2027-01-14",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2026/12/concours-recrutement-ministere-de.html",
+   "title_ar": "مسابقة التوظيف بوزارة الاقتصاد والمالية 2027 (25 وظيفة)"
+  },
+  {
    "id": "wm-8a5e7f4d98a66b57",
    "title": "Concours de Recrutement Collectivités Territoriales 2026",
    "org": "",
@@ -480,7 +480,8 @@
    "deadline": "2027-01-14",
    "exam": "",
    "note": "100 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/24078"
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24078",
+   "title_fr": "Ministère de l'Économie, des Finances et de l'Efficacité Publique : Concours de recrutement de 100 assistants administratifs des finances de grade 2. La date limite de candidature est le 14 janvier 2027."
   },
   {
    "id": "wa-989fd63a837c261a",
