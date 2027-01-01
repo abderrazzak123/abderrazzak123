@@ -442,6 +442,16 @@
    "title_ar": "مباراة توظيف تقني من الدرجة الرابعة - سلم 8 — إقليم برشيد - برشيد"
   },
   {
+   "id": "wm-c548b71b39319e16",
+   "title": "Concours de Recrutement ONCF 2027",
+   "org": "",
+   "deadline": "2027-01-15",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2027/01/concours-de-recrutement-oncf-2027.html",
+   "title_ar": "مسابقة التوظيف بالمكتب الوطني للسكك الحديدية 2027"
+  },
+  {
    "id": "wm-2b9dbf4ee06bfe69",
    "title": "Concours de Recrutement Université Ibn Zohr 2027",
    "org": "",
@@ -633,6 +643,16 @@
    "org_fr": "Ministère de la Santé et de la Protection Sociale"
   },
   {
+   "id": "wm-0101f60967c075b1",
+   "title": "Concours Agence du Bassin Hydraulique Maroc 2027",
+   "org": "",
+   "deadline": "2027-01-29",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2027/01/concours-agence-du-bassin-hydraulique.html",
+   "title_ar": "مسابقة وكالة حوض الوادي بالمغرب 2027"
+  },
+  {
    "id": "wm-25b03d29279dcb17",
    "title": "Concours de Recrutement AMMPS 2027",
    "org": "",
@@ -685,6 +705,18 @@
   }
  ],
  "news": [
+  {
+   "date": "2027-01-01",
+   "title": "مباراة جديدة: Concours de Recrutement ONCF 2027",
+   "body": "آخر أجل: 2027-01-15",
+   "link": "https://www.alwadifa-mag.com/2027/01/concours-de-recrutement-oncf-2027.html"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "مباراة جديدة: Concours Agence du Bassin Hydraulique Maroc 2027",
+   "body": "آخر أجل: 2027-01-29",
+   "link": "https://www.alwadifa-mag.com/2027/01/concours-agence-du-bassin-hydraulique.html"
+  },
   {
    "date": "2027-01-01",
    "title": "مباراة جديدة: توظيف SRM الدار البيضاء سطات 2027: +300 منصب",
@@ -912,18 +944,6 @@
    "title": "مباراة جديدة: جماعة أولاد حمدان - إقليم الجديدة: مباراة توظيف 04 تقنيين من الدرجة الثالثة. 22 يناير 2027",
    "body": "جماعة أولاد حمدان - إقليم الجديدة — 04 منصب — آخر أجل: 2027-01-22",
    "link": "https://alwadifa-maroc.com/offre/show/id/24049"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "نتائج ولوائح: لوائح مباراة المنتدبين القضائيين 17 يناير 2027",
-   "body": "recrutements.ma",
-   "link": "https://www.recrutements.ma/concours-muntadab-judiciaire-3e-grade-2027"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "مباراة جديدة: Concours de recrutement (IRCAM) 2027",
-   "body": "آخر أجل: 2027-01-18",
-   "link": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-ircam-2027.html"
   }
  ],
  "updated": "2027-01-01",
@@ -980,6 +1000,7 @@
   "00f15f23bb5b881b",
   "00f23ce0081da67a",
   "00feb7d3ea7f96ec",
+  "0101f60967c075b1",
   "010fa427cce308fb",
   "0110cf4bf73d6884",
   "0111f47b7a06b559",
@@ -3492,6 +3513,7 @@
   "5b118121cf3dd0fa",
   "5b153235ddeede2d",
   "5b17f3974073b02a",
+  "5b19173fa3f4fb7e",
   "5b23881b9dd19b7b",
   "5b29c25fc7d19567",
   "5b2da0d45384953d",
@@ -4701,6 +4723,7 @@
   "87fe734cc7191211",
   "8800697eaddea2ce",
   "880357e38c87df8f",
+  "88046513a7cdbdd1",
   "881b3288d4c5e290",
   "8821e2533f8002cf",
   "883231a05a78c5ec",
@@ -6460,6 +6483,7 @@
   "c533e5103ec67626",
   "c53b26bb2d5fcedc",
   "c53cc20bffe6b3d8",
+  "c548b71b39319e16",
   "c54a84aee055d30f",
   "c54f17c65b7c469e",
   "c55868c3c9111729",
