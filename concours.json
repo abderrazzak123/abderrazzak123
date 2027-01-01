@@ -231,6 +231,16 @@
    "title_fr": "Société Nationale de Transport et de Logistique : concours de recrutement de 3 cadres supérieurs en informatique. La date limite de candidature est le 13 janvier 2027."
   },
   {
+   "id": "rm-5a31f26030720158",
+   "title": "توظيف SRM الدار البيضاء سطات 2027: +300 منصب",
+   "org": "توظيف SRM الدار البيضاء سطات 2027",
+   "deadline": "2027-01-13",
+   "exam": "",
+   "note": "300 منصب",
+   "apply": "https://www.recrutements.ma/concours-srm-casablanca-settat-2027",
+   "title_fr": "Recrutement SRM Casablanca-Settat 2027 : plus de 300 postes"
+  },
+  {
    "id": "wa-97ba6825ace19c12",
    "title": "جامعة سيدي محمد بن عبد الله بفاس: مباريات توظيف 4 تقنيين من الدرجة الثالثة في عدة تخصصات. آخر أجل للترشيح هو 13 يناير 2027",
    "org": "جامعة سيدي محمد بن عبد الله بفاس",
@@ -677,6 +687,12 @@
  "news": [
   {
    "date": "2027-01-01",
+   "title": "مباراة جديدة: توظيف SRM الدار البيضاء سطات 2027: +300 منصب",
+   "body": "توظيف SRM الدار البيضاء سطات 2027 — 300 منصب — آخر أجل: 2027-01-13",
+   "link": "https://www.recrutements.ma/concours-srm-casablanca-settat-2027"
+  },
+  {
+   "date": "2027-01-01",
    "title": "مباراة جديدة: الشركة الجهوية متعددة الخدمات الدار البيضاء-سطات: توظيف أكثر من 300 منصب من أطر وتقنيين ومؤهلين في عدة تخصصات، آخر أجل هو 13 يناير 2027",
    "body": "الشركة الجهوية متعددة الخدمات الدار البيضاء-سطات — 300 منصب — آخر أجل: 2027-01-13",
    "link": "https://alwadifa-maroc.com/offre/show/id/24082"
@@ -908,12 +924,6 @@
    "title": "مباراة جديدة: Concours de recrutement (IRCAM) 2027",
    "body": "آخر أجل: 2027-01-18",
    "link": "https://www.alwadifa-mag.com/2026/12/concours-de-recrutement-ircam-2027.html"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "مباراة جديدة: صندوق التجهيز الجماعي: مباريات توظيف 06 مناصب في عدة تخصصات. آخر أجل للترشيح هو 18 يناير 2027",
-   "body": "صندوق التجهيز الجماعي — 06 منصب — آخر أجل: 2027-01-18",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24043"
   }
  ],
  "updated": "2027-01-01",
@@ -3449,6 +3459,7 @@
   "5a178395e8858a8d",
   "5a261d5743e6502c",
   "5a3013ed844d3c5e",
+  "5a31f26030720158",
   "5a434b911678351b",
   "5a49c07124b50653",
   "5a53d042c6ac1d0d",
