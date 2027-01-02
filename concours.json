@@ -322,16 +322,6 @@
    "title_ar": "مسابقة التوظيف بوزارة الاقتصاد والمالية 2027 (25 وظيفة)"
   },
   {
-   "id": "wm-8a5e7f4d98a66b57",
-   "title": "Concours de Recrutement Collectivités Territoriales 2026",
-   "org": "",
-   "deadline": "2027-01-14",
-   "exam": "",
-   "note": "",
-   "apply": "https://www.alwadifa-mag.com/2025/12/concours-de-recrutement-collectivites.html",
-   "title_ar": "مباراة توظيف الجماعات الترابية 2026"
-  },
-  {
    "id": "wa-c031569c30ab837c",
    "title": "جامعة ابن زهر: مباراة توظيف 04 أساتذة محاضرين. آخر أجل للترشيح قبل 14 يناير 2027",
    "org": "جامعة ابن زهر",
@@ -530,6 +520,16 @@
    "note": "06 منصب",
    "apply": "https://alwadifa-maroc.com/offre/show/id/24043",
    "title_fr": "Caisse d'équipement collectif : concours de recrutement pour 6 postes dans plusieurs spécialités. La date limite de dépôt des candidatures est le 18 janvier 2027."
+  },
+  {
+   "id": "wm-8a5e7f4d98a66b57",
+   "title": "Concours de Recrutement Collectivités Territoriales 2026",
+   "org": "",
+   "deadline": "2027-01-19",
+   "exam": "",
+   "note": "",
+   "apply": "https://www.alwadifa-mag.com/2025/12/concours-de-recrutement-collectivites.html",
+   "title_ar": "مباراة توظيف الجماعات الترابية 2026"
   },
   {
    "id": "wa-402dd19037cf3ed8",
@@ -4033,6 +4033,7 @@
   "6eac8cebf0cbcd54",
   "6eb2e805fb8cc48f",
   "6eb3a203f8ac2362",
+  "6eb3adf9d4129665",
   "6eb509e7b5739aed",
   "6ecb5b314beed6c3",
   "6ecba12bd59af068",
@@ -7434,6 +7435,7 @@
   "e56fc5d492712fcc",
   "e571652c621745b5",
   "e57542423059c09d",
+  "e577e40e7a673e8b",
   "e5ad7b5134cfa4d5",
   "e5b787cdd2d39ac2",
   "e5c8d87af1ffdcd9",
