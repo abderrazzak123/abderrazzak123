@@ -1,16 +1,6 @@
 {
  "concours": [
   {
-   "id": "wa-cfced833048fefe8",
-   "title": "أطلس مولتي سيرفيس: الترشيح لتوظيف 115 تقني طيران. الترشيح قبل 1 يناير 2027",
-   "org": "أطلس مولتي سيرفيس",
-   "deadline": "2027-01-01",
-   "exam": "",
-   "note": "115 منصب",
-   "apply": "https://alwadifa-maroc.com/offre/show/id/24015",
-   "title_fr": "Atlas Multiservices : Candidatures pour le recrutement de 115 techniciens aéronautiques. Candidatures avant le 1er janvier 2027"
-  },
-  {
    "id": "wm-c601cb897031ac17",
    "title": "Concours SRM Casablanca 2027 (+300 postes)",
    "org": "",
@@ -462,6 +452,15 @@
    "title_ar": "مسابقة التوظيف بجامعة ابن زهر 2027"
   },
   {
+   "id": "wa-f0899263e4e0c1dd",
+   "title": "المكتب الوطني للسكك الحديدية: الترشيح لتوظيف 3 تقنيين طبوغرافيين، آخر أجل هو 15 يناير 2027",
+   "org": "المكتب الوطني للسكك الحديدية",
+   "deadline": "2027-01-15",
+   "exam": "",
+   "note": "3 منصب",
+   "apply": "https://alwadifa-maroc.com/offre/show/id/24084"
+  },
+  {
    "id": "wa-c707ccf5aee46b16",
    "title": "جماعات ترابية: مباريات توظيف 29 منصبا في عدة درجات وتخصصات. آخر أجل للترشيح هو 04، 06، 07، 08 و15 يناير 2027",
    "org": "جماعات ترابية",
@@ -706,6 +705,12 @@
  ],
  "news": [
   {
+   "date": "2027-01-02",
+   "title": "مباراة جديدة: المكتب الوطني للسكك الحديدية: الترشيح لتوظيف 3 تقنيين طبوغرافيين، آخر أجل هو 15 يناير 2027",
+   "body": "المكتب الوطني للسكك الحديدية — 3 منصب — آخر أجل: 2027-01-15",
+   "link": "https://alwadifa-maroc.com/offre/show/id/24084"
+  },
+  {
    "date": "2027-01-01",
    "title": "مباراة جديدة: Concours de Recrutement ONCF 2027",
    "body": "آخر أجل: 2027-01-15",
@@ -938,15 +943,9 @@
    "title": "مباراة جديدة: جماعة راس إيجيري - إقليم الحاجب: مباراة توظيف 03 تقنيين من الدرجة الثالثة و01 تقني من الدرجة الرابعة. آخر أجل للترشيح هو 15 يناير 2027",
    "body": "جماعة راس إيجيري - إقليم الحاجب — 03 منصب — آخر أجل: 2027-01-15",
    "link": "https://alwadifa-maroc.com/offre/show/id/24050"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "مباراة جديدة: جماعة أولاد حمدان - إقليم الجديدة: مباراة توظيف 04 تقنيين من الدرجة الثالثة. 22 يناير 2027",
-   "body": "جماعة أولاد حمدان - إقليم الجديدة — 04 منصب — آخر أجل: 2027-01-22",
-   "link": "https://alwadifa-maroc.com/offre/show/id/24049"
   }
  ],
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "sources_seen": [
   "https://www.maroc-concour.com/ar/concours/enseignants-aref/",
   "https://www.maroc-concour.com/ar/guides/cursus-sup-inscription/",
@@ -2156,6 +2155,7 @@
   "2b62df73afc7fd8e",
   "2b724811b05fd102",
   "2b8145fb0315a302",
+  "2b8515b0a74d0543",
   "2b86860a8800418b",
   "2b9dbf4ee06bfe69",
   "2ba7a4b8b3725d0f",
@@ -7720,6 +7720,7 @@
   "f063fed29c84d158",
   "f075a39473d5b7c2",
   "f07a01d2b57c6083",
+  "f0899263e4e0c1dd",
   "f097f709f3d9b0a9",
   "f09acbe24241a3b4",
   "f0a7e09a96c565d3",
